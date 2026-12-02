@@ -54,3 +54,53 @@
         p{
             text-align: justify !important;
         }
+
+        /* Animated Mobile Hamburger Toggler */
+        .hamburger-box {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+        }
+
+        .hamburger-line {
+            position: absolute;
+            left: 2px;
+            width: 20px;
+            height: 2px;
+            background-color: currentColor;
+            border-radius: 9999px;
+            transform-origin: center;
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease;
+        }
+
+        .hamburger-line-top {
+            transform: translateY(-6px);
+        }
+
+        .hamburger-line-middle {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .hamburger-line-bottom {
+            transform: translateY(6px);
+        }
+
+        #mobile-menu-btn.active .hamburger-line-top,
+        #mobile-menu-btn.open .hamburger-line-top {
+            transform: translateY(0) rotate(45deg);
+        }
+
+        #mobile-menu-btn.active .hamburger-line-middle,
+        #mobile-menu-btn.open .hamburger-line-middle {
+            opacity: 0;
+            transform: scaleX(0);
+        }
+
+        #mobile-menu-btn.active .hamburger-line-bottom,
+        #mobile-menu-btn.open .hamburger-line-bottom {
+            transform: translateY(0) rotate(-45deg);
+        }

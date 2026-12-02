@@ -296,9 +296,14 @@
           <button
             id="mobile-menu-btn"
             aria-label="Toggle Menu"
-            class="lg:hidden p-2 rounded-lg bg-slate-900/80 border border-white/10 text-slate-300 hover:text-white"
+            aria-expanded="false"
+            class="lg:hidden p-2 rounded-lg bg-slate-900/80 border border-white/10 text-slate-300 hover:text-white transition-colors"
           >
-            <i data-lucide="menu" class="w-6 h-6"></i>
+            <span class="hamburger-box" aria-hidden="true">
+              <span class="hamburger-line hamburger-line-top"></span>
+              <span class="hamburger-line hamburger-line-middle"></span>
+              <span class="hamburger-line hamburger-line-bottom"></span>
+            </span>
           </button>
         </div>
       </div>
@@ -885,6 +890,148 @@
                 </button>
                 <span class="text-[10px] font-mono text-slate-500"
                   >Zero Friction Onboarding</span
+                >
+              </div>
+            </div>
+
+            <!-- Arithmo Edge -->
+            <div
+              class="glass-card p-8 rounded-2xl flex flex-col justify-between border border-blue-500/20 hover:border-blue-500/50 transition-all"
+            >
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <div class="p-3 rounded-xl bg-blue-500/10 text-blue-400">
+                      <i data-lucide="swords" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                      <h4 class="text-xl font-bold text-white">
+                        Arithmo Edge
+                      </h4>
+                      <span class="text-xs font-mono text-blue-400"
+                        >Competitive Math Colosseum • Federated Arenas</span
+                      >
+                    </div>
+                  </div>
+                  <span
+                    class="px-2.5 py-1 rounded-full text-[10px] font-mono bg-blue-500/10 text-blue-400 border border-blue-500/30"
+                    >42 AI Engines</span
+                  >
+                </div>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                  Globally federated competitive mathematics colosseum
+                  engineered for high-speed analytical battles. Features
+                  real-time ELO matchmaking across 5 Core Arenas, 1v1 Bullet
+                  Blitz, and Codeforces-style rated contests.
+                </p>
+                <ul class="text-xs text-slate-400 space-y-2 font-mono">
+                  <li class="flex items-center gap-2">
+                    <i
+                      data-lucide="zap"
+                      class="w-3.5 h-3.5 text-blue-400"
+                    ></i>
+                    Real-time ELO matchmaking &amp; 1v1 Bullet Blitz
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i
+                      data-lucide="shield"
+                      class="w-3.5 h-3.5 text-blue-400"
+                    ></i>
+                    Live rated contests with post-contest peer-hacking
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i
+                      data-lucide="cpu"
+                      class="w-3.5 h-3.5 text-blue-400"
+                    ></i>
+                    42 hybrid AI engines across 14 federated portals
+                  </li>
+                </ul>
+              </div>
+              <div
+                class="pt-6 mt-6 border-t border-white/10 flex justify-between items-center"
+              >
+                <button
+                  onclick="openModal('arithmo-modal')"
+                  class="text-xs font-mono text-blue-400 hover:text-blue-300 flex items-center gap-1"
+                >
+                  Explore Arenas
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </button>
+                <span class="text-[10px] font-mono text-slate-500"
+                  >14 Federated Portals</span
+                >
+              </div>
+            </div>
+
+            <!-- Plantipedia (v5.2) -->
+            <div
+              class="glass-card p-8 rounded-2xl flex flex-col justify-between border border-emerald-500/20 hover:border-emerald-500/50 transition-all"
+            >
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="p-3 rounded-xl bg-emerald-500/10 text-emerald-400"
+                    >
+                      <i data-lucide="leaf" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                      <h4 class="text-xl font-bold text-white">
+                        Plantipedia (v5.2)
+                      </h4>
+                      <span class="text-xs font-mono text-emerald-400"
+                        >Botanical Encyclopedia • Open Flora Archive</span
+                      >
+                    </div>
+                  </div>
+                  <span
+                    class="px-2.5 py-1 rounded-full text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/30"
+                    >16M+ Records</span
+                  >
+                </div>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                  Digital botanical encyclopedia and open-source flora archive
+                  with zero paywalls. Powered by an Autonomous Gardening AI, an
+                  offline-first PWA architecture, and a 99% accurate Botanical
+                  Akinator.
+                </p>
+                <ul class="text-xs text-slate-400 space-y-2 font-mono">
+                  <li class="flex items-center gap-2">
+                    <i
+                      data-lucide="sparkles"
+                      class="w-3.5 h-3.5 text-emerald-400"
+                    ></i>
+                    Autonomous Gardening AI &amp; 99% accurate Botanical Akinator
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i
+                      data-lucide="database"
+                      class="w-3.5 h-3.5 text-emerald-400"
+                    ></i>
+                    16M+ flora records via live Wikimedia &amp; GBIF pipelines
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <i
+                      data-lucide="check-circle"
+                      class="w-3.5 h-3.5 text-emerald-400"
+                    ></i>
+                    Offline-first PWA supporting 50 complete monographs
+                  </li>
+                </ul>
+              </div>
+              <div
+                class="pt-6 mt-6 border-t border-white/10 flex justify-between items-center"
+              >
+                <button
+                  onclick="openModal('plantipedia-modal')"
+                  class="text-xs font-mono text-emerald-400 hover:text-emerald-300 flex items-center gap-1"
+                >
+                  Inspect Archive
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </button>
+                <span class="text-[10px] font-mono text-slate-500"
+                  >Zero Paywalls • Open Flora</span
                 >
               </div>
             </div>
@@ -2363,6 +2510,118 @@
             class="px-4 py-2 rounded-xl bg-cyan-500 text-black font-bold text-xs"
           >
             Close Roadmap
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Arithmo Edge Modal -->
+    <div
+      id="arithmo-modal"
+      class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 modal-blur bg-black/60"
+    >
+      <div
+        class="glass-card max-w-2xl w-full p-6 sm:p-8 rounded-3xl border border-blue-500/40 space-y-4 max-h-[90vh] overflow-y-auto"
+      >
+        <div
+          class="flex items-center justify-between border-b border-white/10 pb-4"
+        >
+          <div class="flex items-center gap-3">
+            <i data-lucide="swords" class="w-6 h-6 text-blue-400"></i>
+            <h3 class="text-xl font-bold text-white">
+              Arithmo Edge Architecture
+            </h3>
+          </div>
+          <button
+            onclick="closeModal('arithmo-modal')"
+            class="p-1 text-slate-400 hover:text-white"
+          >
+            <i data-lucide="x" class="w-6 h-6"></i>
+          </button>
+        </div>
+        <p class="text-slate-300 text-sm leading-relaxed">
+          A globally federated competitive mathematics platform combining
+          real-time ELO rating systems with symbolic verification.
+        </p>
+        <div
+          class="space-y-2 text-xs font-mono text-slate-300 bg-slate-950 p-4 rounded-xl border border-white/10"
+        >
+          <div>
+            <strong class="text-blue-400">5 Core Arenas &amp; 1v1 Bullet Blitz:</strong>
+            High-velocity head-to-head mathematical duels.
+          </div>
+          <div>
+            <strong class="text-purple-400">Peer-Hacking Phase:</strong>
+            Post-contest analytical verification modeled after Codeforces.
+          </div>
+          <div>
+            <strong class="text-cyan-400">42 Hybrid AI Engines:</strong>
+            Automated symbolic math verification deployed across 14 federated
+            portals.
+          </div>
+        </div>
+        <div class="pt-4 flex justify-end">
+          <button
+            onclick="closeModal('arithmo-modal')"
+            class="px-4 py-2 rounded-xl bg-blue-500 text-black font-bold text-xs"
+          >
+            Close Architecture
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Plantipedia Modal -->
+    <div
+      id="plantipedia-modal"
+      class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 modal-blur bg-black/60"
+    >
+      <div
+        class="glass-card max-w-2xl w-full p-6 sm:p-8 rounded-3xl border border-emerald-500/40 space-y-4 max-h-[90vh] overflow-y-auto"
+      >
+        <div
+          class="flex items-center justify-between border-b border-white/10 pb-4"
+        >
+          <div class="flex items-center gap-3">
+            <i data-lucide="leaf" class="w-6 h-6 text-emerald-400"></i>
+            <h3 class="text-xl font-bold text-white">
+              Plantipedia v5.2 Specifications
+            </h3>
+          </div>
+          <button
+            onclick="closeModal('plantipedia-modal')"
+            class="p-1 text-slate-400 hover:text-white"
+          >
+            <i data-lucide="x" class="w-6 h-6"></i>
+          </button>
+        </div>
+        <p class="text-slate-300 text-sm leading-relaxed">
+          An open-access digital botanical archive and intelligent gardening
+          assistant built as an offline-first Progressive Web App.
+        </p>
+        <div
+          class="space-y-2 text-xs font-mono text-slate-300 bg-slate-950 p-4 rounded-xl border border-white/10"
+        >
+          <div>
+            <strong class="text-emerald-400">Botanical Akinator:</strong>
+            Diagnostic identification engine achieving 99% accuracy.
+          </div>
+          <div>
+            <strong class="text-cyan-400">16M+ Flora Records:</strong>
+            Real-time data ingestion pipeline synced with Wikimedia and GBIF.
+          </div>
+          <div>
+            <strong class="text-purple-400">Offline-First PWA:</strong> Full
+            offline access to 50 detailed botanical monographs and split-screen
+            comparison tools.
+          </div>
+        </div>
+        <div class="pt-4 flex justify-end">
+          <button
+            onclick="closeModal('plantipedia-modal')"
+            class="px-4 py-2 rounded-xl bg-emerald-500 text-black font-bold text-xs"
+          >
+            Close Spec
           </button>
         </div>
       </div>
