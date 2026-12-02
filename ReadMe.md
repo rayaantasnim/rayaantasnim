@@ -13,13 +13,13 @@
 <div align="center">
 
 <!-- Custom Animated Quantum Hero Banner -->
-<img src="../banner.svg" alt="Rayaan Tasnim Quantum Banner" width="100%" />
+<img src="banner.svg" alt="Rayaan Tasnim Quantum Banner" width="100%" />
 
 <!-- Hanging Developer ID Card -->
-<img src="../lanyard.svg" alt="Rayaan Tasnim ID Card" width="240" />
+<img src="lanyard.svg" alt="Rayaan Tasnim ID Card" width="240" />
 
 <br /><br />
-
+</div>
 
 
 <!-- Social & Live GitHub Badges -->
