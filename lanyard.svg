@@ -1,0 +1,76 @@
+<svg width="260" height="330" viewBox="0 0 260 330" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="strapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Lanyard Ribbon -->
+  <rect x="116" y="0" width="28" height="65" fill="url(#strapGrad)"/>
+  <text x="130" y="32" fill="#070B14" font-family="monospace" font-size="8.5" font-weight="900" transform="rotate(90 130 32)" text-anchor="middle" letter-spacing="1">RAYAAN • DEV</text>
+
+  <!-- Metal Clip -->
+  <rect x="112" y="60" width="36" height="14" rx="4" fill="#64748B" stroke="#94A3B8" stroke-width="1"/>
+  <circle cx="130" cy="67" r="3" fill="#0F172A"/>
+
+  <!-- ID Card Body -->
+  <g filter="url(#dropShadow)">
+    <rect x="25" y="72" width="210" height="240" rx="16" fill="url(#cardBg)" stroke="#38BDF8" stroke-width="1.5"/>
+    
+    <!-- Card Slot Hole -->
+    <rect x="108" y="82" width="44" height="6" rx="3" fill="#070B14" stroke="#334155" stroke-width="1"/>
+
+    <!-- Stylized Cyber Avatar Circle -->
+    <circle cx="130" cy="135" r="36" fill="#0F172A" stroke="#A855F7" stroke-width="2.5"/>
+    <circle cx="130" cy="135" r="30" fill="#1E293B"/>
+    <text x="130" y="143" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="24" font-weight="900">&lt;RT/&gt;</text>
+
+    <!-- Live Status Dot -->
+    <circle cx="156" cy="158" r="6" fill="#10B981" stroke="#0B1120" stroke-width="2">
+      <animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Developer Details -->
+    <text x="130" y="194" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="800">Rayaan Tasnim</text>
+    <text x="130" y="212" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="bold">Founder @ IDAI Universe</text>
+    <text x="130" y="228" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="10.5">CF: 1655 • Age: 13 • BD</text>
+
+    <!-- Divider Line -->
+    <line x1="45" y1="242" x2="215" y2="242" stroke="#334155" stroke-width="1"/>
+
+    <!-- Simulated Barcode -->
+    <g transform="translate(55, 254)">
+      <rect x="0" y="0" width="150" height="36" rx="4" fill="#F8FAFC"/>
+      <g fill="#0F172A">
+        <rect x="12" y="6" width="3" height="24"/>
+        <rect x="18" y="6" width="1.5" height="24"/>
+        <rect x="23" y="6" width="4" height="24"/>
+        <rect x="31" y="6" width="2" height="24"/>
+        <rect x="37" y="6" width="1.5" height="24"/>
+        <rect x="42" y="6" width="3.5" height="24"/>
+        <rect x="50" y="6" width="2" height="24"/>
+        <rect x="56" y="6" width="4" height="24"/>
+        <rect x="64" y="6" width="1.5" height="24"/>
+        <rect x="70" y="6" width="3" height="24"/>
+        <rect x="77" y="6" width="2" height="24"/>
+        <rect x="83" y="6" width="4" height="24"/>
+        <rect x="91" y="6" width="1.5" height="24"/>
+        <rect x="97" y="6" width="3" height="24"/>
+        <rect x="104" y="6" width="2" height="24"/>
+        <rect x="110" y="6" width="3.5" height="24"/>
+        <rect x="118" y="6" width="1.5" height="24"/>
+        <rect x="123" y="6" width="4" height="24"/>
+        <rect x="131" y="6" width="2.5" height="24"/>
+      </g>
+    </g>
+  </g>
+</svg>

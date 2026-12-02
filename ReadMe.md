@@ -10,6 +10,18 @@
 
 <br />
 
+<div align="center">
+
+<!-- Custom Animated Quantum Hero Banner -->
+<img src="../banner.svg" alt="Rayaan Tasnim Quantum Banner" width="100%" />
+
+<!-- Hanging Developer ID Card -->
+<img src="../lanyard.svg" alt="Rayaan Tasnim ID Card" width="240" />
+
+<br /><br />
+
+
+
 <!-- Social & Live GitHub Badges -->
 <p>
   <a href="mailto:rayaantasnim@gmail.com">
