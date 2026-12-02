@@ -1,0 +1,100 @@
+<svg width="540" height="310" viewBox="0 0 540 310" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="iu-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#0F1E36"/>
+    </linearGradient>
+    <linearGradient id="iu-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="iu-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <pattern id="iu-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#38BDF8" stroke-width="0.5" stroke-opacity="0.07"/>
+    </pattern>
+    <style type="text/css"><![CDATA[
+      @keyframes iuPulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.25); }
+      }
+      @keyframes iuBorder {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 0.9; }
+      }
+      @keyframes iuSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .iu-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: iuPulse 2.1s ease-in-out infinite;
+      }
+      .iu-border {
+        animation: iuBorder 4s ease-in-out infinite;
+      }
+      .iu-orbit {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: iuSpin 22s linear infinite;
+      }
+    ]]></style>
+  </defs>
+
+  <rect x="2" y="2" width="536" height="306" rx="16" fill="url(#iu-bg)"/>
+  <rect x="2" y="2" width="536" height="306" rx="16" fill="url(#iu-grid)"/>
+  <rect x="2" y="2" width="536" height="306" rx="16" fill="none" stroke="url(#iu-accent)" stroke-width="1.8" class="iu-border"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="445" cy="70" r="70" fill="#38BDF8" opacity="0.12" filter="url(#iu-glow)"/>
+  <circle cx="95" cy="260" r="65" fill="#A855F7" opacity="0.1" filter="url(#iu-glow)"/>
+
+  <!-- Status Badge -->
+  <rect x="22" y="20" width="154" height="24" rx="12" fill="#090D16" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+  <circle cx="37" cy="32" r="4" fill="#10B981" class="iu-dot"/>
+  <text x="48" y="36" fill="#38BDF8" font-family="monospace" font-size="10" font-weight="700">ACTIVE • SOVEREIGN</text>
+
+  <rect x="372" y="20" width="146" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="445" y="36" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10" font-weight="700">1,42,00,000 km²</text>
+
+  <!-- Polar Grid Emblem (Top Right Below Badge) -->
+  <g transform="translate(462, 102)">
+    <circle cx="0" cy="0" r="40" fill="#060911" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#A855F7" stroke-width="1.2" stroke-dasharray="8 5" class="iu-orbit"/>
+    <polygon points="0,-18 16,-9 16,9 0,18 -16,9 -16,-9" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="4.5" fill="#10B981" class="iu-dot"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="22" y="82" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">
+    🏔️ IDAI Universe
+  </text>
+  <text x="22" y="106" fill="#38BDF8" font-family="monospace" font-size="11.5" font-weight="700">
+    Sovereign Digital Mothership &amp; Distributed Systems Empire
+  </text>
+
+  <!-- Spec Rows -->
+  <g font-family="monospace" font-size="11.5">
+    <rect x="22" y="152" width="496" height="40" rx="9" fill="#0B1120" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="38" cy="172" r="3.5" fill="#38BDF8"/>
+    <text x="50" y="176" fill="#E2E8F0">
+      Antarctica <tspan fill="#38BDF8" font-weight="700">1,42,00,000 km²</tspan> conceptual terrain ops
+    </text>
+
+    <rect x="22" y="200" width="496" height="40" rx="9" fill="#0B1120" stroke="#A855F7" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="38" cy="220" r="3.5" fill="#A855F7"/>
+    <text x="50" y="224" fill="#E2E8F0">
+      <tspan fill="#A855F7" font-weight="700">Distributed state machines</tspan>, serverless &amp; cognitive pipelines
+    </text>
+
+    <rect x="22" y="248" width="496" height="40" rx="9" fill="#0B1120" stroke="#10B981" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="38" cy="268" r="3.5" fill="#10B981"/>
+    <text x="50" y="272" fill="#E2E8F0">
+      <tspan fill="#10B981" font-weight="700">Zero-trust cloud sync</tspan> &amp; unified persistence layer control
+    </text>
+  </g>
+</svg>

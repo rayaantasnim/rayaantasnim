@@ -1,0 +1,41 @@
+<svg width="1100" height="24" viewBox="0 0 1100 24" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="div-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.9"/>
+      <stop offset="80%" stop-color="#10B981" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="div-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <style type="text/css"><![CDATA[
+      @keyframes divTravel {
+        0% { transform: translateX(-220px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(1120px); opacity: 0; }
+      }
+      @keyframes divNodePulse {
+        0%, 100% { opacity: 0.7; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.18); }
+      }
+      .div-beam {
+        animation: divTravel 4.5s ease-in-out infinite;
+      }
+      .div-node {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: divNodePulse 2.4s ease-in-out infinite;
+      }
+    ]]></style>
+  </defs>
+
+  <line x1="0" y1="12" x2="1100" y2="12" stroke="url(#div-line)" stroke-width="1.5"/>
+  <rect x="0" y="10.5" width="180" height="3" rx="1.5" fill="url(#div-beam)" class="div-beam"/>
+  <polygon points="550,4 558,12 550,20 542,12" fill="#0B0F17" stroke="#38BDF8" stroke-width="1.5" class="div-node"/>
+  <circle cx="550" cy="12" r="2.2" fill="#10B981"/>
+</svg>

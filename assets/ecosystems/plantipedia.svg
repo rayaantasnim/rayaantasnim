@@ -1,0 +1,103 @@
+<svg width="540" height="310" viewBox="0 0 540 310" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pl-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#082420"/>
+    </linearGradient>
+    <linearGradient id="pl-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="pl-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <pattern id="pl-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#10B981" stroke-width="0.5" stroke-opacity="0.08"/>
+    </pattern>
+    <style type="text/css"><![CDATA[
+      @keyframes plPulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.25); }
+      }
+      @keyframes plBorder {
+        0%, 100% { stroke-opacity: 0.48; }
+        50% { stroke-opacity: 0.92; }
+      }
+      @keyframes plFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .pl-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: plPulse 2s ease-in-out infinite;
+      }
+      .pl-border {
+        animation: plBorder 4s ease-in-out infinite;
+      }
+      .pl-leaf {
+        animation: plFloat 4s ease-in-out infinite;
+      }
+    ]]></style>
+  </defs>
+
+  <rect x="2" y="2" width="536" height="306" rx="16" fill="url(#pl-bg)"/>
+  <rect x="2" y="2" width="536" height="306" rx="16" fill="url(#pl-grid)"/>
+  <rect x="2" y="2" width="536" height="306" rx="16" fill="none" stroke="url(#pl-accent)" stroke-width="1.8" class="pl-border"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="450" cy="80" r="75" fill="#10B981" opacity="0.14" filter="url(#pl-glow)"/>
+  <circle cx="90" cy="255" r="65" fill="#38BDF8" opacity="0.1" filter="url(#pl-glow)"/>
+
+  <!-- Top Badges -->
+  <rect x="22" y="20" width="142" height="24" rx="12" fill="#090D16" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
+  <circle cx="37" cy="32" r="4" fill="#10B981" class="pl-dot"/>
+  <text x="48" y="36" fill="#A7F3D0" font-family="monospace" font-size="10" font-weight="700">LIVE • v5.2 PWA</text>
+
+  <rect x="372" y="20" width="146" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="445" y="36" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="10" font-weight="700">16M+ FLORA RECORDS</text>
+
+  <!-- Cyber-Botanical Circuit Emblem (Top Right) -->
+  <g transform="translate(464, 102)" class="pl-leaf">
+    <circle cx="0" cy="0" r="38" fill="#060911" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M 0,-22 C 16,-18 22,-4 12,14 C 4,22 -4,22 -12,14 C -22,-4 -16,-18 0,-22 Z" fill="#0F172A" stroke="#10B981" stroke-width="1.8"/>
+    <line x1="0" y1="-16" x2="0" y2="18" stroke="#38BDF8" stroke-width="1.4"/>
+    <line x1="0" y1="-4" x2="9" y2="-10" stroke="#38BDF8" stroke-width="1.2"/>
+    <line x1="0" y1="4" x2="-9" y2="-2" stroke="#38BDF8" stroke-width="1.2"/>
+    <circle cx="0" cy="-16" r="2.5" fill="#10B981"/>
+    <circle cx="9" cy="-10" r="2.2" fill="#38BDF8"/>
+    <circle cx="-9" cy="-2" r="2.2" fill="#A855F7"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="22" y="82" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">
+    🌿 Plantipedia (v5.2)
+  </text>
+  <text x="22" y="106" fill="#10B981" font-family="monospace" font-size="11.5" font-weight="700">
+    Digital Botanical Encyclopedia &amp; Open Flora Archive
+  </text>
+
+  <!-- Feature Rows -->
+  <g font-family="monospace" font-size="11.5">
+    <rect x="22" y="152" width="496" height="40" rx="9" fill="#0B1120" stroke="#10B981" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="38" cy="172" r="3.5" fill="#10B981"/>
+    <text x="50" y="176" fill="#E2E8F0">
+      <tspan fill="#10B981" font-weight="700">Autonomous Gardening AI</tspan> &amp; <tspan fill="#38BDF8" font-weight="700">99% accuracy</tspan> Botanical Akinator
+    </text>
+
+    <rect x="22" y="200" width="496" height="40" rx="9" fill="#0B1120" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="38" cy="220" r="3.5" fill="#38BDF8"/>
+    <text x="50" y="224" fill="#E2E8F0">
+      <tspan fill="#38BDF8" font-weight="700">16M+ flora records</tspan>, offline-first PWA (<tspan fill="#FFFFFF" font-weight="700">50 monographs</tspan>)
+    </text>
+
+    <rect x="22" y="248" width="496" height="40" rx="9" fill="#0B1120" stroke="#A855F7" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="38" cy="268" r="3.5" fill="#A855F7"/>
+    <text x="50" y="272" fill="#E2E8F0">
+      Live <tspan fill="#A855F7" font-weight="700">Wikimedia &amp; GBIF</tspan> pipeline • zero paywalls
+    </text>
+  </g>
+</svg>

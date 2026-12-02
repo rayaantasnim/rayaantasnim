@@ -1,0 +1,101 @@
+<svg width="540" height="310" viewBox="0 0 540 310" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#1E1B3A"/>
+    </linearGradient>
+    <linearGradient id="pf-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="pf-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <pattern id="pf-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#38BDF8" stroke-width="0.5" stroke-opacity="0.07"/>
+    </pattern>
+    <style type="text/css"><![CDATA[
+      @keyframes pfPulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.4; transform: scale(1.25); }
+      }
+      @keyframes pfBorder {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 0.9; }
+      }
+      @keyframes pfSweep {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .pf-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pfPulse 1.9s ease-in-out infinite;
+      }
+      .pf-border {
+        animation: pfBorder 4s ease-in-out infinite;
+      }
+      .pf-sweep {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pfSweep 8s linear infinite;
+      }
+    ]]></style>
+  </defs>
+
+  <rect x="2" y="2" width="536" height="306" rx="16" fill="url(#pf-bg)"/>
+  <rect x="2" y="2" width="536" height="306" rx="16" fill="url(#pf-grid)"/>
+  <rect x="2" y="2" width="536" height="306" rx="16" fill="none" stroke="url(#pf-accent)" stroke-width="1.8" class="pf-border"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="450" cy="80" r="70" fill="#F59E0B" opacity="0.11" filter="url(#pf-glow)"/>
+  <circle cx="100" cy="255" r="65" fill="#38BDF8" opacity="0.1" filter="url(#pf-glow)"/>
+
+  <!-- Top Badges -->
+  <rect x="22" y="20" width="144" height="24" rx="12" fill="#090D16" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="37" cy="32" r="4" fill="#10B981" class="pf-dot"/>
+  <text x="48" y="36" fill="#FDE68A" font-family="monospace" font-size="10" font-weight="700">ACTIVE • ESM</text>
+
+  <rect x="358" y="20" width="160" height="24" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="438" y="36" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="10" font-weight="700">ZERO SERVER OVERHEAD</text>
+
+  <!-- Sub-second Radar Ring (Top Right) -->
+  <g transform="translate(464, 102)">
+    <circle cx="0" cy="0" r="38" fill="#060911" stroke="#334155" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="32 14" class="pf-sweep"/>
+    <text x="0" y="-2" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="900">p₁·p₂</text>
+    <text x="0" y="13" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="8.5" font-weight="700">&lt;1s LAB</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="22" y="82" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">
+    🧮 PrimeFactor.app
+  </text>
+  <text x="22" y="106" fill="#FBBF24" font-family="monospace" font-size="11.5" font-weight="700">
+    Zero-Server-Overhead Prime &amp; Math Training Lab
+  </text>
+
+  <!-- Feature Rows -->
+  <g font-family="monospace" font-size="11.5">
+    <rect x="22" y="152" width="496" height="40" rx="9" fill="#0B1120" stroke="#F59E0B" stroke-opacity="0.3" stroke-width="1"/>
+    <circle cx="38" cy="172" r="3.5" fill="#F59E0B"/>
+    <text x="50" y="176" fill="#E2E8F0">
+      Timed <tspan fill="#FBBF24" font-weight="700">10-question drills</tspan> with strict countdown telemetry
+    </text>
+
+    <rect x="22" y="200" width="496" height="40" rx="9" fill="#0B1120" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1"/>
+    <circle cx="38" cy="220" r="3.5" fill="#38BDF8"/>
+    <text x="50" y="224" fill="#E2E8F0">
+      Client-side <tspan fill="#38BDF8" font-weight="700">Miller-Rabin</tspan> &amp; <tspan fill="#A855F7" font-weight="700">Pollard's Rho</tspan> via ES Modules
+    </text>
+
+    <rect x="22" y="248" width="496" height="40" rx="9" fill="#0B1120" stroke="#10B981" stroke-opacity="0.3" stroke-width="1"/>
+    <circle cx="38" cy="268" r="3.5" fill="#10B981"/>
+    <text x="50" y="272" fill="#E2E8F0">
+      ELO tracking • <tspan fill="#10B981" font-weight="700">Grandmaster</tspan> / <tspan fill="#FBBF24" font-weight="700">Sub-Second Lightning</tspan>
+    </text>
+  </g>
+</svg>

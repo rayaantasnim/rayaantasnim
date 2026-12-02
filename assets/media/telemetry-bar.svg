@@ -1,0 +1,29 @@
+<svg width="1100" height="44" viewBox="0 0 1100 44" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tb-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <style type="text/css"><![CDATA[
+      @keyframes tbPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .tb-dot {
+        animation: tbPulse 1.8s ease-in-out infinite;
+      }
+    ]]></style>
+  </defs>
+  <rect x="1" y="1" width="1098" height="42" rx="12" fill="url(#tb-bg)" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="24" cy="22" r="4.5" fill="#10B981" class="tb-dot"/>
+  <text x="38" y="26" fill="#10B981" font-family="monospace" font-size="11.5" font-weight="700">SYS.ONLINE</text>
+  <text x="150" y="26" fill="#64748B" font-family="monospace" font-size="11.5">|</text>
+  <text x="172" y="26" fill="#CBD5E1" font-family="monospace" font-size="11.5">ARCH: <tspan fill="#38BDF8" font-weight="700">IDAI UNIVERSE</tspan></text>
+  <text x="370" y="26" fill="#64748B" font-family="monospace" font-size="11.5">|</text>
+  <text x="392" y="26" fill="#CBD5E1" font-family="monospace" font-size="11.5">ARENA: <tspan fill="#A855F7" font-weight="700">ARITHMO &amp; OLYMPIAD EDGE</tspan></text>
+  <text x="680" y="26" fill="#64748B" font-family="monospace" font-size="11.5">|</text>
+  <text x="702" y="26" fill="#CBD5E1" font-family="monospace" font-size="11.5">CF RATING: <tspan fill="#F59E0B" font-weight="700">1655 (EXPERT)</tspan></text>
+  <text x="920" y="26" fill="#64748B" font-family="monospace" font-size="11.5">|</text>
+  <text x="1076" y="26" text-anchor="end" fill="#10B981" font-family="monospace" font-size="11.5" font-weight="700">NHSPC • IOI • MIT</text>
+</svg>

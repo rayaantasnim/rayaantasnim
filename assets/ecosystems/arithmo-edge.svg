@@ -1,0 +1,159 @@
+<svg width="1100" height="320" viewBox="0 0 1100 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ae-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#17153B"/>
+    </linearGradient>
+    <linearGradient id="ae-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="ae-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0.96"/>
+    </linearGradient>
+    <filter id="ae-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="22" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <pattern id="ae-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#38BDF8" stroke-width="0.5" stroke-opacity="0.07"/>
+    </pattern>
+    <style type="text/css"><![CDATA[
+      @keyframes aePulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.4; transform: scale(1.25); }
+      }
+      @keyframes aeBorderGlow {
+        0%, 100% { stroke-opacity: 0.55; }
+        50% { stroke-opacity: 0.95; }
+      }
+      @keyframes aeOrbitSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes aeOrbitReverse {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes aeNodeBeat {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      .ae-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: aePulseDot 2s ease-in-out infinite;
+      }
+      .ae-border {
+        animation: aeBorderGlow 4s ease-in-out infinite;
+      }
+      .ae-spin {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: aeOrbitSpin 24s linear infinite;
+      }
+      .ae-spin-rev {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: aeOrbitReverse 16s linear infinite;
+      }
+      .ae-beat {
+        animation: aeNodeBeat 3s ease-in-out infinite;
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Base Frame -->
+  <rect x="2" y="2" width="1096" height="316" rx="18" fill="url(#ae-bg)"/>
+  <rect x="2" y="2" width="1096" height="316" rx="18" fill="url(#ae-grid)"/>
+  <rect x="2" y="2" width="1096" height="316" rx="18" fill="none" stroke="url(#ae-accent)" stroke-width="2" class="ae-border"/>
+
+  <!-- Ambient Orbs -->
+  <circle cx="180" cy="70" r="95" fill="#38BDF8" opacity="0.11" filter="url(#ae-glow)"/>
+  <circle cx="930" cy="240" r="110" fill="#A855F7" opacity="0.14" filter="url(#ae-glow)"/>
+  <circle cx="620" cy="40" r="65" fill="#10B981" opacity="0.09" filter="url(#ae-glow)"/>
+
+  <!-- Top Header Bar -->
+  <rect x="28" y="22" width="230" height="28" rx="14" fill="#090D16" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="46" cy="36" r="4.5" fill="#10B981" class="ae-dot"/>
+  <text x="60" y="40" fill="#10B981" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.2">LIVE • FLAGSHIP COLOSSEUM</text>
+
+  <rect x="270" y="22" width="180" height="28" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="360" y="40" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">14 FEDERATED PORTALS</text>
+
+  <rect x="462" y="22" width="176" height="28" rx="14" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="550" y="40" text-anchor="middle" fill="#E9D5FF" font-family="monospace" font-size="11" font-weight="700">42 HYBRID AI ENGINES</text>
+
+  <!-- Title & Subtitle -->
+  <text x="28" y="96" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.5">
+    ⚡ Arithmo Edge
+  </text>
+  <text x="30" y="124" fill="#38BDF8" font-family="monospace" font-size="14" font-weight="700">
+    Globally Federated Competitive Mathematics Colosseum
+  </text>
+
+  <!-- Feature Cards Row -->
+  <g font-family="monospace">
+    <!-- Highlight 1 -->
+    <rect x="28" y="146" width="648" height="42" rx="10" fill="url(#ae-card)" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1"/>
+    <circle cx="48" cy="167" r="4" fill="#38BDF8"/>
+    <text x="62" y="171" fill="#E2E8F0" font-size="12.5" font-weight="600">
+      Real-time <tspan fill="#38BDF8" font-weight="700">ELO matchmaking</tspan> across <tspan fill="#FFFFFF" font-weight="700">5 Core Arenas</tspan> &amp; <tspan fill="#A855F7" font-weight="700">1v1 Bullet Blitz</tspan>
+    </text>
+
+    <!-- Highlight 2 -->
+    <rect x="28" y="198" width="648" height="42" rx="10" fill="url(#ae-card)" stroke="#A855F7" stroke-opacity="0.3" stroke-width="1"/>
+    <circle cx="48" cy="219" r="4" fill="#A855F7"/>
+    <text x="62" y="223" fill="#E2E8F0" font-size="12.5" font-weight="600">
+      Live Codeforces-style <tspan fill="#A855F7" font-weight="700">rated contests</tspan> &amp; post-contest <tspan fill="#10B981" font-weight="700">peer-hacking</tspan> arenas
+    </text>
+
+    <!-- Highlight 3 -->
+    <rect x="28" y="250" width="648" height="42" rx="10" fill="url(#ae-card)" stroke="#10B981" stroke-opacity="0.3" stroke-width="1"/>
+    <circle cx="48" cy="271" r="4" fill="#10B981"/>
+    <text x="62" y="275" fill="#E2E8F0" font-size="12.5" font-weight="600">
+      <tspan fill="#10B981" font-weight="700">42 hybrid AI engines</tspan> for symbolic verification across <tspan fill="#38BDF8" font-weight="700">14 federated portals</tspan>
+    </text>
+  </g>
+
+  <!-- Right Side: 5-Arena Colosseum Telemetry Matrix -->
+  <g transform="translate(890, 162)">
+    <rect x="-175" y="-132" width="350" height="264" rx="16" fill="#060A13" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="-155" y="-108" fill="#64748B" font-family="monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">ARENA TELEMETRY</text>
+    <text x="155" y="-108" text-anchor="end" fill="#10B981" font-family="monospace" font-size="10.5" font-weight="700">1v1 BLITZ</text>
+
+    <!-- Outer Federated Ring -->
+    <circle cx="0" cy="4" r="96" fill="none" stroke="url(#ae-accent)" stroke-width="1.5" stroke-dasharray="10 6" opacity="0.7" class="ae-spin"/>
+    <circle cx="0" cy="4" r="70" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="28 12 4 12" opacity="0.65" class="ae-spin-rev"/>
+
+    <!-- Pentagon 5 Core Arenas -->
+    <polygon points="0,-54 51,-17 32,43 -32,43 -51,-17" fill="#0F172A" fill-opacity="0.85" stroke="#A855F7" stroke-width="2" class="ae-beat"/>
+    <line x1="0" y1="-54" x2="0" y2="4" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="51" y1="-17" x2="0" y2="4" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="32" y1="43" x2="0" y2="4" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="-32" y1="43" x2="0" y2="4" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="-51" y1="-17" x2="0" y2="4" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- 5 Arena Nodes -->
+    <circle cx="0" cy="-54" r="5" fill="#38BDF8" class="ae-dot"/>
+    <circle cx="51" cy="-17" r="5" fill="#A855F7"/>
+    <circle cx="32" cy="43" r="5" fill="#10B981"/>
+    <circle cx="-32" cy="43" r="5" fill="#38BDF8"/>
+    <circle cx="-51" cy="-17" r="5" fill="#F59E0B"/>
+
+    <!-- Center Emblem -->
+    <circle cx="0" cy="4" r="24" fill="#090D16" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="0" y="1" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="900">ELO</text>
+    <text x="0" y="14" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="8.5" font-weight="700">5 ARENAS</text>
+
+    <!-- Bottom Mini Metric Bar -->
+    <rect x="-155" y="102" width="146" height="20" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="-82" y="115" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="9.5" font-weight="700">42 AI VERIFIERS</text>
+
+    <rect x="9" y="102" width="146" height="20" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+    <text x="82" y="115" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="9.5" font-weight="700">PEER HACKING ON</text>
+  </g>
+</svg>
