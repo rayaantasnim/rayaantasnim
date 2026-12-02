@@ -33,11 +33,11 @@ To blend **science, creativity, and faith** into innovations that inspire humani
 
 ---<br><br>
 
-## 🔑 Platforms & Ecosystems
+# 🔑 Platforms & Ecosystems
 
 <br>
 
-### ⚡ Arithmo Edge
+## ⚡ Arithmo Edge
 
 ![Arithmo Edge Badge](https://img.shields.io/badge/Arithmo%20Edge-Real--Time%20ELO%20Mathematics-cyan?style=flat-square&logo=academia)
 
@@ -55,9 +55,9 @@ For decades, competitive programming flourished through instant ratings, global 
 Designed as a **zero-to-low-cost global platform**, it transforms elite mathematical training into an accessible, transparent, and  discipline, empowering learners through real-time competition, objective skill assessment, and globally recognized mathematical credentials.
 
 --- 
-<br>
 
-### 🏔️ IDAI Universe
+
+## 🏔️ IDAI Universe
 
 ![Empire Badge](https://img.shields.io/badge/Digital%20Empire-Antarctica-lightblue?style=flat-square&logo=cloud)  
 A **technological superpower** rooted in Antarctica’s 1,42,00,000 km² terrain.  
@@ -66,7 +66,7 @@ Ensures **zero-trust cloud synchronization**, **hyper-fast structural velocity**
 
 ---
 
-### ⚡ Olympiad Edge
+## ⚡ Olympiad Edge
 
 ![Contest Badge](https://img.shields.io/badge/High--Velocity-Contest%20Layer-purple?style=flat-square&logo=fastapi)  
 A **request orchestration layer** engineered for competitive programming supremacy.
@@ -81,7 +81,7 @@ A **request orchestration layer** engineered for competitive programming suprema
 
 ---
 
-### 🧮 PrimeFactor.app
+## 🧮 PrimeFactor.app
 
 ![Math Badge](https://img.shields.io/badge/Prime-Factorization%20Lab-yellow?style=flat-square&logo=calculator)  
 A **privacy-first training laboratory** for competitive mathematics.
@@ -90,6 +90,25 @@ A **privacy-first training laboratory** for competitive mathematics.
 - Client-side **Miller-Rabin** & **Pollard’s Rho** algorithms
 - Zero server dependencies via **ECMAScript Modules**
 - Tracks **ELO-style ratings**, solving latencies, and unlocks honors like _Grandmaster_ & _Sub-Second Lightning_.
+
+---
+
+## Plantipedia (v5.2)
+
+![Plantipedia](https://img.shields.io/badge/Plantipedia-v5.2-2E8B57?style=for-the-badge&logo=leaflet&logoColor=white)
+
+### Digital Botanical Encyclopedia and Flora Archive
+
+- **Autonomous Gardening AI:** Intelligent chatbot assistant providing real-time plant care and botanical guidance.
+- **Botanical Akinator Engine:** High-precision (99% accuracy) interactive specimen identification system.
+- **Massive Global Archive:** Worldwide database cataloging over 16 million flora records.
+- **Offline-First PWA:** Full Progressive Web App support featuring 50 curated botanical monographs offline.
+- **Interactive Discovery Tools:** Side-by-side Split Comparison View paired with a "Surprise Specimen" explorer.
+- **Authoritative Data Pipeline:** Powered by live integrations with Wikimedia and GBIF global biodiversity networks& Open-Source:** Completely accessible community-driven platform with zero paywalls.
+
+---
+
+<br><br>
 
 ---
 
