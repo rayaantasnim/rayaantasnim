@@ -5,7 +5,7 @@
 ```text
 ├── .github/
 │   ├── workflows/
-│   │   ├── deploy-portfolio.yml     # Automated Vite build & GitHub Pages deployment
+│   │   ├── deploy.yml               # Automated Vite build & GitHub Pages deployment
 │   │   ├── snake-animation.yml      # Scheduled 12h contribution snake generator
 │   │   └── code-quality.yml         # TypeScript & production build CI check
 │   └── ISSUE_TEMPLATE/
