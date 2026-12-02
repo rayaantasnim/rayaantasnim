@@ -225,7 +225,8 @@
 
 <br />
 
-<!-- Contribution Graph Snake Placeholder -->
-<img src="https://raw.githubusercontent.com/rayaantasnim/rayaantasnim/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/rayaantasnim/rayaantasnim/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
 
 </div>
