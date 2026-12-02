@@ -1,7 +1,12 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Send } from 'lucide-react';
+import { Command, Send } from 'lucide-react';
 import { useScrollProgress } from '../../hooks/useScrollProgress';
+import { MagneticElement } from '../ui/MagneticElement';
+
+interface FloatingNavbarProps {
+  onOpenCommandPalette: () => void;
+}
 
 const NAV_LINKS = [
   { id: 'identity', label: 'Identity' },
@@ -21,9 +26,9 @@ const MOBILE_LINKS = [
   { id: 'contact', label: 'Transmission Channel' },
 ];
 
-export function FloatingNavbar() {
+export function FloatingNavbar({ onOpenCommandPalette }: FloatingNavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const { scrolled, activeSection, progress } = useScrollProgress([
+  const { scrolled, activeSection } = useScrollProgress([
     'identity',
     'overview',
     'ecosystems',
@@ -62,7 +67,7 @@ export function FloatingNavbar() {
             href="#identity"
             className="flex items-center gap-2.5 whitespace-nowrap shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] rounded-full pr-2"
           >
-            <span className="w-8 h-8 rounded-full bg-gradient-to-br from-[#38BDF8] via-[#A855F7] to-[#10B981] p-[1px] shrink-0">
+            <span className="w-8 h-8 rounded-full bg-gradient-to-br from-[#38BDF8] via-[#A855F7] to-[#10B981] p-[1px] shrink-0 transition-transform duration-300 group-hover:scale-105">
               <span className="w-full h-full rounded-full bg-[#05070D] flex items-center justify-center font-mono text-xs font-bold text-[#38BDF8] group-hover:text-white transition-colors">
                 RT
               </span>
@@ -102,15 +107,30 @@ export function FloatingNavbar() {
             })}
           </nav>
 
-          {/* Zone 3: Primary CTA + Mobile Animated Toggler */}
+          {/* Zone 3: Command Palette Shortcut + Magnetic Primary CTA + Mobile Animated Toggler */}
           <div className="flex items-center gap-2 shrink-0">
-            <a
-              href="#contact"
-              className="hidden sm:inline-flex items-center gap-2 px-4 py-2 min-h-[36px] text-xs font-semibold rounded-full bg-white text-[#05070D] hover:bg-[#38BDF8] transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
+            <button
+              type="button"
+              onClick={onOpenCommandPalette}
+              aria-label="Open Command Palette (Cmd+K or Ctrl+K)"
+              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 min-h-[36px] rounded-full bg-[#05070D]/80 border border-white/10 text-xs font-mono text-slate-300 hover:text-[#38BDF8] hover:border-[#38BDF8]/40 transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
             >
-              <Send className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>Contact</span>
-            </a>
+              <Command className="w-3 h-3" aria-hidden="true" />
+              <span>K</span>
+            </button>
+
+            <MagneticElement strength={0.25}>
+              <a
+                href="#contact"
+                className="group hidden sm:inline-flex items-center gap-2 px-4 py-2 min-h-[36px] text-xs font-semibold rounded-full bg-white text-[#05070D] hover:bg-[#38BDF8] hover:shadow-[0_0_24px_-4px_rgba(56,189,248,0.65)] transition-all whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
+              >
+                <Send
+                  className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  aria-hidden="true"
+                />
+                <span>Contact</span>
+              </a>
+            </MagneticElement>
 
             <button
               type="button"
@@ -128,16 +148,6 @@ export function FloatingNavbar() {
                 <span className="hamburger-line hamburger-line-bottom" />
               </span>
             </button>
-          </div>
-        </div>
-
-        {/* Subtle Top Scroll Progress Line */}
-        <div className="max-w-4xl mx-auto px-6">
-          <div className="h-[1px] w-full bg-transparent overflow-hidden">
-            <div
-              className="h-full bg-gradient-to-r from-[#38BDF8] via-[#A855F7] to-[#10B981] transition-transform duration-150 origin-left"
-              style={{ transform: `scaleX(${progress})` }}
-            />
           </div>
         </div>
       </header>
@@ -173,6 +183,22 @@ export function FloatingNavbar() {
                   </span>
                 </motion.a>
               ))}
+
+              <motion.button
+                type="button"
+                initial={{ opacity: 0, y: 14 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: 8 }}
+                transition={{ delay: MOBILE_LINKS.length * 0.04, duration: 0.25 }}
+                onClick={() => {
+                  setMobileOpen(false);
+                  onOpenCommandPalette();
+                }}
+                className="w-full flex items-center justify-between min-h-[48px] px-5 py-3 rounded-2xl bg-[#38BDF8]/10 border border-[#38BDF8]/30 text-base font-semibold text-[#38BDF8]"
+              >
+                <span>Open Command Palette</span>
+                <span className="font-mono text-xs">⌘K</span>
+              </motion.button>
             </nav>
           </motion.div>
         )}

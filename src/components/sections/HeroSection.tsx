@@ -1,6 +1,10 @@
 import { ArrowRight, Mail, MapPin } from 'lucide-react';
 import { PROFILE } from '../../data/profile';
 import { HeroParticleWave } from '../canvas/HeroParticleWave';
+import { MagneticElement } from '../ui/MagneticElement';
+import { TiltBentoCard } from '../ui/TiltBentoCard';
+
+const METRIC_ACCENTS = ['#38BDF8', '#A855F7', '#10B981', '#FBBF24'];
 
 export function HeroSection() {
   return (
@@ -20,7 +24,7 @@ export function HeroSection() {
       <div className="relative z-10 max-w-6xl mx-auto w-full text-center space-y-8">
         {/* Top Status Indicator Pill */}
         <div className="hero-reveal flex justify-center">
-          <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-[#0B0F19]/90 border border-white/12 text-xs font-mono text-slate-200 shadow-lg">
+          <div className="shimmer-badge inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-[#0B0F19]/90 border border-white/12 text-xs font-mono text-slate-200 shadow-lg">
             <span className="text-[#38BDF8] font-semibold">
               Founder @ IDAI Universe
             </span>
@@ -67,30 +71,42 @@ export function HeroSection() {
           </p>
         </div>
 
-        {/* Dual High-Contrast Pill CTAs */}
+        {/* Dual High-Contrast Magnetic Pill CTAs */}
         <div className="hero-reveal flex flex-wrap items-center justify-center gap-4 pt-2">
-          <a
-            href="#ecosystems"
-            className="min-h-[44px] inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-gradient-to-r from-[#38BDF8] via-blue-500 to-[#A855F7] text-[#05070D] font-bold text-sm hover:brightness-110 transition-all shadow-[0_0_30px_-6px_rgba(56,189,248,0.55)]"
-          >
-            <span>Explore Ecosystems</span>
-            <ArrowRight className="w-4 h-4" aria-hidden="true" />
-          </a>
-          <a
-            href="#contact"
-            className="min-h-[44px] inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-[#0B0F19]/90 border border-white/15 text-white font-semibold text-sm hover:border-[#38BDF8]/60 hover:text-[#38BDF8] transition-colors"
-          >
-            <Mail className="w-4 h-4 text-[#38BDF8]" aria-hidden="true" />
-            <span>Get In Touch</span>
-          </a>
+          <MagneticElement strength={0.28}>
+            <a
+              href="#ecosystems"
+              className="group min-h-[44px] inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-gradient-to-r from-[#38BDF8] via-blue-500 to-[#A855F7] text-[#05070D] font-bold text-sm hover:brightness-110 transition-all shadow-[0_0_30px_-6px_rgba(56,189,248,0.55)] hover:shadow-[0_0_42px_-2px_rgba(56,189,248,0.8)]"
+            >
+              <span>Explore Ecosystems</span>
+              <ArrowRight
+                className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1"
+                aria-hidden="true"
+              />
+            </a>
+          </MagneticElement>
+
+          <MagneticElement strength={0.28}>
+            <a
+              href="#contact"
+              className="group min-h-[44px] inline-flex items-center gap-2.5 px-7 py-3 rounded-full bg-[#0B0F19]/90 border border-white/15 text-white font-semibold text-sm hover:border-[#38BDF8]/60 hover:text-[#38BDF8] hover:shadow-[0_0_28px_-6px_rgba(56,189,248,0.45)] transition-all"
+            >
+              <Mail
+                className="w-4 h-4 text-[#38BDF8] transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:scale-110"
+                aria-hidden="true"
+              />
+              <span>Get In Touch</span>
+            </a>
+          </MagneticElement>
         </div>
 
-        {/* Integrated 4-Column Telemetry Bar */}
+        {/* Integrated 4-Column Spotlight Telemetry Bar */}
         <div className="hero-reveal grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 pt-6 max-w-4xl mx-auto">
-          {PROFILE.metrics.map((metric) => (
-            <div
+          {PROFILE.metrics.map((metric, idx) => (
+            <TiltBentoCard
               key={metric.label}
-              className="obsidian-glass rounded-2xl p-4 sm:p-5 text-center"
+              accentHex={METRIC_ACCENTS[idx % METRIC_ACCENTS.length]}
+              innerClassName="p-4 sm:p-5 text-center"
             >
               <div
                 className={`text-2xl sm:text-3xl font-extrabold font-mono tabular-nums ${metric.accentClass}`}
@@ -100,7 +116,7 @@ export function HeroSection() {
               <div className="text-[11px] sm:text-xs text-slate-400 mt-1 font-mono tracking-wide">
                 {metric.label}
               </div>
-            </div>
+            </TiltBentoCard>
           ))}
         </div>
       </div>

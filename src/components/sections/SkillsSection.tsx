@@ -19,6 +19,44 @@ import {
   type AdvancedConcept,
   type TechCategory,
 } from '../../data/skills';
+import { useSpotlightPointer } from '../../hooks/useSpotlightPointer';
+import { TiltBentoCard } from '../ui/TiltBentoCard';
+
+const gridContainerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.05,
+    },
+  },
+};
+
+const gridItemVariants = {
+  hidden: { opacity: 0, y: 18 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.4, ease: [0.16, 1, 0.3, 1] as const },
+  },
+};
+
+function getTechAccentHex(colorClass: string): string {
+  if (colorClass.includes('cyan')) return '#22D3EE';
+  if (colorClass.includes('sky')) return '#38BDF8';
+  if (colorClass.includes('purple')) return '#A855F7';
+  if (colorClass.includes('emerald') || colorClass.includes('green'))
+    return '#10B981';
+  if (colorClass.includes('orange')) return '#F97316';
+  if (colorClass.includes('yellow')) return '#FACC15';
+  if (colorClass.includes('red') || colorClass.includes('rose'))
+    return '#F43F5E';
+  if (colorClass.includes('pink')) return '#EC4899';
+  if (colorClass.includes('lime')) return '#84CC16';
+  if (colorClass.includes('teal')) return '#14B8A6';
+  if (colorClass.includes('blue')) return '#60A5FA';
+  return '#E2E8F0';
+}
 
 function ConceptIcon({ name }: { name: AdvancedConcept['iconName'] }) {
   switch (name) {
@@ -39,6 +77,41 @@ function ConceptIcon({ name }: { name: AdvancedConcept['iconName'] }) {
     case 'keyboard':
       return <Keyboard className="w-5 h-5" />;
   }
+}
+
+function TechDirectoryCard({
+  tool,
+}: {
+  tool: (typeof TECH_STACK_ITEMS)[number];
+}) {
+  const accentHex = getTechAccentHex(tool.colorClass);
+  const { onMouseMove, spotlightStyle } = useSpotlightPointer(accentHex);
+
+  return (
+    <motion.div
+      layout
+      initial={{ opacity: 0, scale: 0.92 }}
+      animate={{ opacity: 1, scale: 1 }}
+      exit={{ opacity: 0, scale: 0.9 }}
+      whileHover={{ scale: 1.05, y: -3 }}
+      transition={{ type: 'spring', stiffness: 400, damping: 24 }}
+      onMouseMove={onMouseMove}
+      style={spotlightStyle}
+      className="spotlight-card shimmer-badge obsidian-glass rounded-xl p-4 text-center space-y-2 border border-white/10 hover:border-white/25 transition-colors cursor-default"
+    >
+      <div
+        className={`relative z-10 w-8 h-8 mx-auto flex items-center justify-center ${tool.colorClass}`}
+      >
+        <Code2 className="w-6 h-6" />
+      </div>
+      <div className="relative z-10 text-sm font-bold text-white">
+        {tool.name}
+      </div>
+      <div className="relative z-10 text-[11px] font-mono text-slate-400">
+        {tool.role}
+      </div>
+    </motion.div>
+  );
 }
 
 export function SkillsSection() {
@@ -70,38 +143,73 @@ export function SkillsSection() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {SKILL_DISCIPLINES.map((discipline) => (
-              <article
-                key={discipline.number}
-                className={`obsidian-glass rounded-2xl p-6 flex flex-col justify-between space-y-4 ${
-                  discipline.wide ? 'md:col-span-2 lg:col-span-2' : ''
-                }`}
-              >
-                <div className="space-y-2.5">
-                  <span className="text-xs font-mono text-[#38BDF8]">
-                    {discipline.number}. {discipline.category}
-                  </span>
-                  <h3 className="text-lg font-bold text-white">
-                    {discipline.title}
-                  </h3>
-                  <div className="flex flex-wrap gap-1.5 pt-1">
-                    {discipline.tags.map((tag) => (
-                      <span
-                        key={tag.label}
-                        className={`px-2.5 py-0.5 rounded-md text-xs font-mono border ${tag.toneClass}`}
-                      >
-                        {tag.label}
+          <motion.div
+            variants={gridContainerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.08 }}
+            className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+          >
+            {SKILL_DISCIPLINES.map((discipline) => {
+              const cardAccent = getTechAccentHex(
+                discipline.tags[0]?.toneClass ?? '',
+              );
+              return (
+                <motion.div
+                  key={discipline.number}
+                  variants={gridItemVariants}
+                  className={
+                    discipline.wide ? 'md:col-span-2 lg:col-span-2' : ''
+                  }
+                >
+                  <TiltBentoCard
+                    accentHex={cardAccent}
+                    enableTilt={false}
+                    innerClassName="p-6 flex flex-col justify-between space-y-4"
+                  >
+                    <div className="space-y-2.5">
+                      <span className="text-xs font-mono text-[#38BDF8]">
+                        {discipline.number}. {discipline.category}
                       </span>
-                    ))}
-                  </div>
-                </div>
-                <blockquote className="text-xs text-slate-400 italic leading-relaxed pt-2 border-t border-white/6">
-                  {discipline.quote}
-                </blockquote>
-              </article>
-            ))}
-          </div>
+                      <h3 className="text-lg font-bold text-white">
+                        {discipline.title}
+                      </h3>
+                      <div className="flex flex-wrap gap-1.5 pt-1">
+                        {discipline.tags.map((tag) => {
+                          const hue = getTechAccentHex(tag.toneClass);
+                          return (
+                            <motion.span
+                              key={tag.label}
+                              whileHover={{ scale: 1.05 }}
+                              transition={{
+                                type: 'spring',
+                                stiffness: 420,
+                                damping: 20,
+                              }}
+                              onMouseEnter={(e) => {
+                                e.currentTarget.style.borderColor = hue;
+                                e.currentTarget.style.boxShadow = `0 0 14px -4px ${hue}88`;
+                              }}
+                              onMouseLeave={(e) => {
+                                e.currentTarget.style.borderColor = '';
+                                e.currentTarget.style.boxShadow = '';
+                              }}
+                              className={`shimmer-badge px-2.5 py-0.5 rounded-md text-xs font-mono border transition-colors cursor-default ${tag.toneClass}`}
+                            >
+                              {tag.label}
+                            </motion.span>
+                          );
+                        })}
+                      </div>
+                    </div>
+                    <blockquote className="text-xs text-slate-400 italic leading-relaxed pt-2 border-t border-white/6">
+                      {discipline.quote}
+                    </blockquote>
+                  </TiltBentoCard>
+                </motion.div>
+              );
+            })}
+          </motion.div>
         </div>
       </section>
 
@@ -124,24 +232,36 @@ export function SkillsSection() {
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {ADVANCED_CONCEPTS.map((concept) => (
-              <article
-                key={concept.title}
-                className="obsidian-glass rounded-2xl p-6 space-y-3 hover:border-white/20 transition-colors"
-              >
-                <div className={`p-3 rounded-xl w-fit ${concept.accentClass}`}>
-                  <ConceptIcon name={concept.iconName} />
-                </div>
-                <h3 className="text-base font-bold text-white">
-                  {concept.title}
-                </h3>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  {concept.description}
-                </p>
-              </article>
-            ))}
-          </div>
+          <motion.div
+            variants={gridContainerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.1 }}
+            className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"
+          >
+            {ADVANCED_CONCEPTS.map((concept) => {
+              const accent = getTechAccentHex(concept.accentClass);
+              return (
+                <motion.div key={concept.title} variants={gridItemVariants}>
+                  <TiltBentoCard
+                    accentHex={accent}
+                    enableTilt={false}
+                    innerClassName="p-6 space-y-3"
+                  >
+                    <div className={`p-3 rounded-xl w-fit ${concept.accentClass}`}>
+                      <ConceptIcon name={concept.iconName} />
+                    </div>
+                    <h3 className="text-base font-bold text-white">
+                      {concept.title}
+                    </h3>
+                    <p className="text-xs text-slate-400 leading-relaxed">
+                      {concept.description}
+                    </p>
+                  </TiltBentoCard>
+                </motion.div>
+              );
+            })}
+          </motion.div>
         </div>
       </section>
 
@@ -181,14 +301,14 @@ export function SkillsSection() {
                   className={`relative min-h-[40px] px-4 py-2 rounded-full text-xs font-mono transition-colors ${
                     isSelected
                       ? 'text-[#05070D] font-bold'
-                      : 'bg-[#0B0F19] border border-white/10 text-slate-300 hover:text-white'
+                      : 'bg-[#0B0F19] border border-white/10 text-slate-300 hover:text-white hover:border-white/25'
                   }`}
                 >
                   {isSelected && (
                     <motion.span
                       layoutId="tech-filter-pill"
                       transition={{ type: 'spring', stiffness: 380, damping: 30 }}
-                      className="absolute inset-0 rounded-full bg-[#38BDF8]"
+                      className="absolute inset-0 rounded-full bg-[#38BDF8] shadow-[0_0_24px_-4px_rgba(56,189,248,0.65)]"
                     />
                   )}
                   <span className="relative z-10">{tab.label}</span>
@@ -203,23 +323,7 @@ export function SkillsSection() {
           >
             <AnimatePresence mode="popLayout">
               {filteredTools.map((tool) => (
-                <motion.div
-                  layout
-                  key={tool.name}
-                  initial={{ opacity: 0, scale: 0.92 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.9 }}
-                  transition={{ duration: 0.2 }}
-                  className="obsidian-glass rounded-xl p-4 text-center space-y-2 hover:border-[#38BDF8]/40 transition-colors"
-                >
-                  <div className={`w-8 h-8 mx-auto flex items-center justify-center ${tool.colorClass}`}>
-                    <Code2 className="w-6 h-6" />
-                  </div>
-                  <div className="text-sm font-bold text-white">{tool.name}</div>
-                  <div className="text-[11px] font-mono text-slate-400">
-                    {tool.role}
-                  </div>
-                </motion.div>
+                <TechDirectoryCard key={tool.name} tool={tool} />
               ))}
             </AnimatePresence>
           </motion.div>

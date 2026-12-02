@@ -11,6 +11,9 @@ import { SummarySection } from './components/sections/SummarySection';
 import { TelemetrySection } from './components/sections/TelemetrySection';
 import { DomainMarquee } from './components/ui/DomainMarquee';
 import { EcosystemModal } from './components/ui/EcosystemModal';
+import { AmbientCursorSpotlight } from './components/ui/AmbientCursorSpotlight';
+import { ScrollProgressRibbon } from './components/ui/ScrollProgressRibbon';
+import { CommandPalette } from './components/ui/CommandPalette';
 import type { EcosystemItem } from './data/ecosystems';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -19,6 +22,18 @@ export function App() {
   const rootRef = useRef<HTMLDivElement | null>(null);
   const [selectedEcosystem, setSelectedEcosystem] =
     useState<EcosystemItem | null>(null);
+  const [cmdOpen, setCmdOpen] = useState(false);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setCmdOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia(
@@ -83,6 +98,12 @@ export function App() {
       ref={rootRef}
       className="relative min-h-screen bg-[#05070D] text-slate-200 selection:bg-[#38BDF8] selection:text-[#05070D]"
     >
+      {/* Scroll-Linked Progress Ribbon & Floating Section Dock */}
+      <ScrollProgressRibbon />
+
+      {/* GPU-Accelerated Ambient Cursor Spotlight */}
+      <AmbientCursorSpotlight />
+
       {/* Ambient Background Glows */}
       <div
         aria-hidden="true"
@@ -93,7 +114,7 @@ export function App() {
         className="ambient-orb-purple fixed bottom-1/4 right-1/6 w-96 h-96 bg-[#A855F7]/8 rounded-full blur-3xl pointer-events-none"
       />
 
-      <FloatingNavbar />
+      <FloatingNavbar onOpenCommandPalette={() => setCmdOpen(true)} />
 
       <main className="relative z-10 space-y-24">
         <HeroSection />
@@ -110,6 +131,12 @@ export function App() {
       <EcosystemModal
         ecosystem={selectedEcosystem}
         onClose={() => setSelectedEcosystem(null)}
+      />
+
+      <CommandPalette
+        open={cmdOpen}
+        onClose={() => setCmdOpen(false)}
+        onSelectEcosystem={setSelectedEcosystem}
       />
     </div>
   );

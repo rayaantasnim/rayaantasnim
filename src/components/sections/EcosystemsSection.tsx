@@ -10,7 +10,9 @@ import {
   Swords,
 } from 'lucide-react';
 import { ECOSYSTEMS, type EcosystemItem } from '../../data/ecosystems';
+import { useSpotlightPointer } from '../../hooks/useSpotlightPointer';
 import { EcosystemNodeVisualizer } from '../canvas/EcosystemNodeVisualizer';
+import { MagneticElement } from '../ui/MagneticElement';
 import { TiltBentoCard } from '../ui/TiltBentoCard';
 
 interface EcosystemsSectionProps {
@@ -47,6 +49,9 @@ export function EcosystemsSection({
   const [focusedEcosystem, setFocusedEcosystem] = useState<EcosystemItem>(
     ECOSYSTEMS[0],
   );
+  const { onMouseMove, spotlightStyle } = useSpotlightPointer(
+    focusedEcosystem.accentHex,
+  );
 
   return (
     <section
@@ -68,8 +73,12 @@ export function EcosystemsSection({
         </div>
 
         {/* Interactive 3D Wireframe / Icosahedron Node Visualizer Spotlight */}
-        <div className="obsidian-glass rounded-3xl p-6 sm:p-8 grid lg:grid-cols-12 gap-6 items-center">
-          <div className="lg:col-span-5 h-64 sm:h-80 w-full rounded-2xl bg-[#05070D]/90 border border-white/8 overflow-hidden relative">
+        <div
+          onMouseMove={onMouseMove}
+          style={spotlightStyle}
+          className="spotlight-card obsidian-glass rounded-3xl p-6 sm:p-8 grid lg:grid-cols-12 gap-6 items-center overflow-hidden"
+        >
+          <div className="relative z-10 lg:col-span-5 h-64 sm:h-80 w-full rounded-2xl bg-[#05070D]/90 border border-white/8 overflow-hidden">
             <EcosystemNodeVisualizer
               activeId={focusedEcosystem.id}
               accentHex={focusedEcosystem.accentHex}
@@ -82,7 +91,7 @@ export function EcosystemsSection({
             </div>
           </div>
 
-          <div className="lg:col-span-7 space-y-5">
+          <div className="relative z-10 lg:col-span-7 space-y-5">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span
                 className="font-mono text-xs font-semibold"
@@ -112,10 +121,10 @@ export function EcosystemsSection({
                     key={eco.id}
                     type="button"
                     onClick={() => setFocusedEcosystem(eco)}
-                    className={`min-h-[38px] px-3.5 py-1.5 rounded-lg text-xs font-mono transition-colors border ${
+                    className={`shimmer-badge min-h-[38px] px-3.5 py-1.5 rounded-lg text-xs font-mono transition-all border ${
                       active
-                        ? 'bg-white text-[#05070D] border-white font-bold'
-                        : 'bg-[#05070D] text-slate-300 border-white/10 hover:border-white/25 hover:text-white'
+                        ? 'bg-white text-[#05070D] border-white font-bold shadow-[0_0_20px_-4px_rgba(255,255,255,0.45)]'
+                        : 'bg-[#05070D] text-slate-300 border-white/10 hover:border-white/30 hover:text-white'
                     }`}
                   >
                     {eco.title}
@@ -125,15 +134,20 @@ export function EcosystemsSection({
             </div>
 
             <div className="pt-2">
-              <button
-                type="button"
-                onClick={() => onSelectEcosystem(focusedEcosystem)}
-                className="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-bold text-[#05070D] transition-transform active:scale-95"
-                style={{ backgroundColor: focusedEcosystem.accentHex }}
-              >
-                <span>{focusedEcosystem.ctaLabel}</span>
-                <ArrowRight className="w-4 h-4" />
-              </button>
+              <MagneticElement strength={0.25}>
+                <button
+                  type="button"
+                  onClick={() => onSelectEcosystem(focusedEcosystem)}
+                  className="group min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-bold text-[#05070D] transition-all hover:brightness-110 active:scale-95"
+                  style={{
+                    backgroundColor: focusedEcosystem.accentHex,
+                    boxShadow: `0 0 26px -6px ${focusedEcosystem.accentHex}99`,
+                  }}
+                >
+                  <span>{focusedEcosystem.ctaLabel}</span>
+                  <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
+                </button>
+              </MagneticElement>
             </div>
           </div>
         </div>
@@ -196,11 +210,11 @@ export function EcosystemsSection({
                     setFocusedEcosystem(eco);
                     onSelectEcosystem(eco);
                   }}
-                  className="min-h-[40px] inline-flex items-center gap-1.5 text-xs font-mono font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] rounded"
+                  className="group min-h-[40px] inline-flex items-center gap-1.5 text-xs font-mono font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] rounded"
                   style={{ color: eco.accentHex }}
                 >
                   <span>{eco.ctaLabel}</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
+                  <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
                 </button>
                 <span className="text-[11px] font-mono text-slate-500">
                   {eco.footerMeta}

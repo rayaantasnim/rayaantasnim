@@ -1,6 +1,27 @@
 import { useState } from 'react';
+import { motion } from 'framer-motion';
 import { Activity, Code2, Flame } from 'lucide-react';
 import { PROFILE } from '../../data/profile';
+import { TiltBentoCard } from '../ui/TiltBentoCard';
+
+const WIDGET_ACCENTS = ['#38BDF8', '#A855F7', '#10B981'];
+
+const telemetryGridVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: { staggerChildren: 0.08 },
+  },
+};
+
+const telemetryItemVariants = {
+  hidden: { opacity: 0, y: 18 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.42, ease: [0.16, 1, 0.3, 1] as const },
+  },
+};
 
 export function TelemetrySection() {
   const [failedWidgets, setFailedWidgets] = useState<Record<string, boolean>>(
@@ -25,54 +46,69 @@ export function TelemetrySection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <motion.div
+          variants={telemetryGridVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.12 }}
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
           {PROFILE.telemetryWidgets.map((widget, idx) => (
-            <div
+            <motion.div
               key={widget.title}
-              className={`obsidian-glass rounded-2xl p-6 flex flex-col items-center justify-center text-center space-y-4 ${
-                idx === 2 ? 'md:col-span-2 lg:col-span-1' : ''
-              }`}
+              variants={telemetryItemVariants}
+              className={idx === 2 ? 'md:col-span-2 lg:col-span-1' : ''}
             >
-              <h3
-                className={`text-sm font-mono flex items-center gap-2 ${widget.accentClass}`}
+              <TiltBentoCard
+                accentHex={WIDGET_ACCENTS[idx % WIDGET_ACCENTS.length]}
+                enableTilt={false}
+                innerClassName="p-6 flex flex-col items-center justify-center text-center space-y-4"
               >
-                {idx === 0 && <Activity className="w-4 h-4" />}
-                {idx === 1 && <Flame className="w-4 h-4" />}
-                {idx === 2 && <Code2 className="w-4 h-4" />}
-                <span>{widget.title}</span>
-              </h3>
+                <h3
+                  className={`text-sm font-mono flex items-center gap-2 ${widget.accentClass}`}
+                >
+                  {idx === 0 && <Activity className="w-4 h-4" />}
+                  {idx === 1 && <Flame className="w-4 h-4" />}
+                  {idx === 2 && <Code2 className="w-4 h-4" />}
+                  <span>{widget.title}</span>
+                </h3>
 
-              {failedWidgets[widget.title] ? (
-                <div className="w-full min-h-[160px] rounded-xl bg-[#05070D] border border-white/10 flex flex-col items-center justify-center p-4 space-y-2">
-                  <span
-                    className={`font-mono text-sm font-bold ${widget.accentClass}`}
-                  >
-                    {widget.fallbackTitle}
-                  </span>
-                  <span className="text-xs font-mono text-slate-400">
-                    github.com/rayaantasnim
-                  </span>
-                </div>
-              ) : (
-                <img
-                  src={widget.src}
-                  alt={widget.alt}
-                  loading="lazy"
-                  referrerPolicy="no-referrer"
-                  onError={() =>
-                    setFailedWidgets((prev) => ({
-                      ...prev,
-                      [widget.title]: true,
-                    }))
-                  }
-                  className="w-full rounded-xl"
-                />
-              )}
-            </div>
+                {failedWidgets[widget.title] ? (
+                  <div className="w-full min-h-[160px] rounded-xl bg-[#05070D] border border-white/10 flex flex-col items-center justify-center p-4 space-y-2">
+                    <span
+                      className={`font-mono text-sm font-bold ${widget.accentClass}`}
+                    >
+                      {widget.fallbackTitle}
+                    </span>
+                    <span className="text-xs font-mono text-slate-400">
+                      github.com/rayaantasnim
+                    </span>
+                  </div>
+                ) : (
+                  <img
+                    src={widget.src}
+                    alt={widget.alt}
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    onError={() =>
+                      setFailedWidgets((prev) => ({
+                        ...prev,
+                        [widget.title]: true,
+                      }))
+                    }
+                    className="w-full rounded-xl"
+                  />
+                )}
+              </TiltBentoCard>
+            </motion.div>
           ))}
-        </div>
+        </motion.div>
 
-        <div className="obsidian-glass rounded-2xl p-6 flex flex-wrap items-center justify-around gap-6 text-center">
+        <TiltBentoCard
+          accentHex="#38BDF8"
+          enableTilt={false}
+          innerClassName="p-6 flex flex-wrap items-center justify-around gap-6 text-center"
+        >
           <div>
             <div className="text-2xl font-bold text-white font-mono tabular-nums">
               150+
@@ -99,7 +135,7 @@ export function TelemetrySection() {
               Open Source Contributor
             </div>
           </div>
-        </div>
+        </TiltBentoCard>
       </div>
     </section>
   );

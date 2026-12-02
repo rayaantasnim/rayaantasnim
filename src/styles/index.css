@@ -74,6 +74,102 @@
   perspective: 1000px;
 }
 
+/* Cursor-Tracking Spotlight Border & Inner Glow */
+.spotlight-card {
+  --mouse-x: 50%;
+  --mouse-y: 50%;
+  --spotlight-color: rgba(56, 189, 248, 0.35);
+  position: relative;
+}
+
+.spotlight-card::before,
+.spotlight-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* 1px luminous border mask tracking --mouse-x / --mouse-y */
+.spotlight-card::before {
+  padding: 1px;
+  background: radial-gradient(
+    280px circle at var(--mouse-x) var(--mouse-y),
+    var(--spotlight-color),
+    transparent 65%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 2;
+}
+
+/* Subtle radial surface glow */
+.spotlight-card::after {
+  background: radial-gradient(
+    360px circle at var(--mouse-x) var(--mouse-y),
+    color-mix(in srgb, var(--spotlight-color) 28%, transparent),
+    transparent 70%
+  );
+  z-index: 0;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .spotlight-card:hover::before,
+  .spotlight-card:hover::after {
+    opacity: 1;
+  }
+}
+
+/* Skill Tag & Tech Badge Micro-Shimmer Sweep */
+.shimmer-badge {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-badge::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.22) 50%,
+    transparent 80%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .shimmer-badge:hover::after {
+    transform: translateX(120%);
+  }
+}
+
+/* Kernel Waveform Bar Animation (GPU compositor scaleY only) */
+@keyframes kernelWave {
+  0%,
+  100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.kernel-wave-bar {
+  transform-origin: bottom;
+  animation: kernelWave var(--wave-duration, 1.2s) ease-in-out infinite;
+  animation-delay: var(--wave-delay, 0s);
+}
+
 /* Animated 3-bar hamburger toggler morphing cleanly to X */
 .hamburger-box {
   position: relative;
@@ -126,7 +222,15 @@
     scroll-behavior: auto;
   }
 
-  .hamburger-line {
+  .hamburger-line,
+  .shimmer-badge::after,
+  .spotlight-card::before,
+  .spotlight-card::after {
     transition: none;
+  }
+
+  .kernel-wave-bar {
+    animation: none;
+    transform: scaleY(0.65);
   }
 }
