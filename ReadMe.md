@@ -225,7 +225,7 @@
 
 <p>
   <a href="https://github.com/rayaantasnim/Prime-Factorization-Web">
-    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Prime-Factorization-Web&show_owner=true&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Prime Factorization Web" />
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Prime-Factorization-Web&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Prime Factorization Web" />
   </a>
   <a href="https://github.com/rayaantasnim/Continnum-Arcadia-Amethyst">
     <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Continnum-Arcadia-Amethyst&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Continnum Arcadia Amethyst" />
