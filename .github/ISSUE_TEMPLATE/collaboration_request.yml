@@ -1,0 +1,17 @@
+name: Collaboration Request
+description: Propose a collaboration on IDAI Universe, Olympiad Edge, Arithmo Edge, or open-source math/AI tooling
+title: "[Collab]: "
+labels: ["collaboration"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Project / Idea Overview
+      description: Share details about the project, algorithmic domain, or open-source collaboration.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: GitHub Handle or Email
+      placeholder: "@username or email@example.com"

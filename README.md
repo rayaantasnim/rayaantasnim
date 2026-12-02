@@ -11,15 +11,15 @@
 <br /><br />
 
 <!-- Custom Animated Quantum Hero Banner -->
-<img src="assets/branding/banner.svg" alt="Rayaan Tasnim Quantum Banner" width="100%" />
+<img src="public/assets/branding/banner.svg" alt="Rayaan Tasnim Quantum Banner" width="100%" />
 
 <!-- Hanging Developer ID Card -->
-<img src="assets/branding/lanyard.svg" alt="Rayaan Tasnim ID Card" width="240" />
+<img src="public/assets/branding/lanyard.svg" alt="Rayaan Tasnim ID Card" width="240" />
 
 <br /><br />
 
 <!-- Live System Telemetry Strip -->
-<img src="assets/media/telemetry-bar.svg" alt="System Telemetry Bar" width="100%" />
+<img src="public/assets/media/telemetry-bar.svg" alt="System Telemetry Bar" width="100%" />
 
 <br /><br />
 
@@ -50,7 +50,7 @@
 
 </div>
 
-<img src="assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
+<img src="public/assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
 
 ## 🧬 Identity & Mission
 
@@ -79,7 +79,7 @@
 
 <br clear="both" />
 
-<img src="assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
+<img src="public/assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
 
 ## 🌐 Flagship Ecosystems
 
@@ -88,28 +88,28 @@
 <!-- Flagship Full-Width Hero Card -->
 <p>
   <a href="https://github.com/Arithmo-Edge/BluePrint" target="_blank">
-    <img src="assets/ecosystems/arithmo-edge.svg" alt="Arithmo Edge — Globally Federated Competitive Mathematics Colosseum" width="100%" />
+    <img src="public/assets/ecosystems/arithmo-edge.svg" alt="Arithmo Edge — Globally Federated Competitive Mathematics Colosseum" width="100%" />
   </a>
 </p>
 
 <!-- 2x2 Responsive Ecosystem Grid -->
 <p>
   <a href="https://github.com/rayaantasnim" target="_blank">
-    <img src="assets/ecosystems/idai-universe.svg" alt="IDAI Universe — Sovereign Digital Mothership & Distributed Systems Empire" width="48.5%" />
+    <img src="public/assets/ecosystems/idai-universe.svg" alt="IDAI Universe — Sovereign Digital Mothership & Distributed Systems Empire" width="48.5%" />
   </a>
   &nbsp;
   <a href="https://github.com/rayaantasnim/Olympiad-Edge-Router" target="_blank">
-    <img src="assets/ecosystems/olympiad-edge.svg" alt="Olympiad Edge — Sub-2ms Request Orchestration & Contest Routing Layer" width="48.5%" />
+    <img src="public/assets/ecosystems/olympiad-edge.svg" alt="Olympiad Edge — Sub-2ms Request Orchestration & Contest Routing Layer" width="48.5%" />
   </a>
 </p>
 
 <p>
   <a href="https://github.com/rayaantasnim/Prime-Factorization-Web" target="_blank">
-    <img src="assets/ecosystems/primefactor-app.svg" alt="PrimeFactor.app — Zero-Server-Overhead Prime & Math Training Lab" width="48.5%" />
+    <img src="public/assets/ecosystems/primefactor-app.svg" alt="PrimeFactor.app — Zero-Server-Overhead Prime & Math Training Lab" width="48.5%" />
   </a>
   &nbsp;
   <a href="https://github.com/rayaantasnim" target="_blank">
-    <img src="assets/ecosystems/plantipedia.svg" alt="Plantipedia (v5.2) — Digital Botanical Encyclopedia & Open Flora Archive" width="48.5%" />
+    <img src="public/assets/ecosystems/plantipedia.svg" alt="Plantipedia (v5.2) — Digital Botanical Encyclopedia & Open Flora Archive" width="48.5%" />
   </a>
 </p>
 
@@ -130,7 +130,7 @@
 
 </details>
 
-<img src="assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
+<img src="public/assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
 
 ## 🛠️ Tech Stack & Deep-Dive Skills
 
@@ -227,7 +227,7 @@
 
 </details>
 
-<img src="assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
+<img src="public/assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
 
 ## 📊 GitHub Analytics
 
@@ -245,36 +245,51 @@
 
 </div>
 
-<img src="assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
+<img src="public/assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
 
 ## 🚀 Featured Repositories
 
 <div align="center">
 
 <p>
-  <a href="https://github.com/rayaantasnim/rayaantasnim">
-    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=rayaantasnim&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Profile Repo" />
+  <a href="https://github.com/rayaantasnim/Botany">
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Botany&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Botany" />
   </a>
-  <a href="https://github.com/rayaantasnim/Olympiad-Edge-Router">
-    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Olympiad-Edge-Router&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Olympiad Edge Router" />
+  <a href="https://github.com/rayaantasnim/Artifact">
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Artifact&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Artifact" />
   </a>
-  <a href="https://github.com/Arithmo-Edge/BluePrint">
-    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Arithmo-Edge%2FBluePrint&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Arithmo Edge Blueprint" />
+  <a href="https://github.com/rayaantasnim/Prime-Factorization-Web">
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Prime-Factorization-Web&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Prime Factorization Web" />
   </a>
 </p>
 
 <p>
-  <a href="https://github.com/rayaantasnim/Prime-Factorization-Web">
-    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Prime-Factorization-Web&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Prime Factorization Web" />
+  <a href="https://github.com/rayaantasnim/IDAI-Earth">
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=IDAI-Earth&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="IDAI Earth" />
   </a>
-  <a href="https://github.com/rayaantasnim/Continnum-Arcadia-Amethyst">
-    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Continnum-Arcadia-Amethyst&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Continnum Arcadia Amethyst" />
+  <a href="https://github.com/rayaantasnim/Artificial-Intelligence">
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Artificial-Intelligence&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Artificial Intelligence" />
   </a>
-  <a href="https://github.com/rayaantasnim/Arithmatic-Complex-Mathematical-Python">
-    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Arithmatic-Complex-Mathematical-Python&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Arithmetic Complex Mathematical Python" />
+  <a href="https://github.com/rayaantasnim/SugarCoat">
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=SugarCoat&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="SugarCoat" />
+  </a>
+</p>
+
+<p>
+  <a href="https://github.com/rayaantasnim/For-the-newbie">
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=For-the-newbie&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="For the newbie" />
+  </a>
+  <a href="https://github.com/rayaantasnim/awesome-vibe-coding">
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=awesome-vibe-coding&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="awesome-vibe-coding" />
+  </a>
+  <a href="https://github.com/rayaantasnim/Islamic-Web">
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=rayaantasnim&repo=Islamic-Web&description_lines_count=3&theme=tokyonight&border_radius=12&disable_animations=false" width="31.5%" alt="Islamic Web" />
   </a>
 </p>
 
 <br />
+
+<!-- Automated GitHub Contribution Snake (generated via .github/workflows/snake-animation.yml) -->
+<img src="https://raw.githubusercontent.com/rayaantasnim/rayaantasnim/output/public/assets/media/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 
 </div>

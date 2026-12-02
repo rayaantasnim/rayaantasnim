@@ -1,0 +1,17 @@
+name: Bug Report
+description: Report an issue or visual regression in the portfolio or ecosystem documentation
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Provide a clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: input
+    id: viewport
+    attributes:
+      label: Browser & Viewport
+      placeholder: "e.g., Chrome 128 on 1440x900 / Safari iOS 390x844"

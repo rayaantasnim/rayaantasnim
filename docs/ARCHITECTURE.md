@@ -1,50 +1,46 @@
-# Architecture & Design System Specification
+# Enterprise Production Architecture & Design System
 
-## Directory Architecture
+## Directory Structure
 
 ```text
 ├── .github/
-│   └── workflows/
-│       └── ci.yml                 # Automated JS syntax & structural validation
-├── assets/
-│   ├── branding/                  # Core visual identity SVGs
-│   │   ├── banner.svg
-│   │   └── lanyard.svg
-│   ├── ecosystems/                # Animated ecosystem cards (dark neon theme)
-│   │   ├── arithmo-edge.svg
-│   │   ├── idai-universe.svg
-│   │   ├── olympiad-edge.svg
-│   │   ├── primefactor-app.svg
-│   │   └── plantipedia.svg
-│   └── media/                     # Animated dividers & telemetry bars
-│       ├── divider-cyber.svg
-│       └── telemetry-bar.svg
-├── src/                           # Portfolio styling & client runtime scripts
-│   ├── design.js
-│   ├── footer.css
-│   ├── script.js
-│   └── style.css
-├── docs/
-│   └── ARCHITECTURE.md            # Repository architecture specification
-├── index.html                     # Root GitHub Pages & Express portfolio entry
-├── server.js                      # Express static server (port 3000)
+│   ├── workflows/
+│   │   ├── deploy-portfolio.yml     # Automated Vite build & GitHub Pages deployment
+│   │   ├── snake-animation.yml      # Scheduled 12h contribution snake generator
+│   │   └── code-quality.yml         # TypeScript & production build CI check
+│   └── ISSUE_TEMPLATE/
+│       ├── bug_report.yml
+│       └── collaboration_request.yml
+├── public/
+│   ├── assets/
+│   │   ├── branding/                # Core identity SVGs (banner.svg, lanyard.svg)
+│   │   ├── ecosystems/              # 5 custom animated SVG ecosystem cards
+│   │   └── media/                   # Dividers, telemetry bar, favicon
+│   ├── favicon.ico
+│   └── googlef88d19b67a8f9099.html
+├── src/
+│   ├── components/
+│   │   ├── canvas/                  # Three.js WebGL hero particle wave & 3D node visualizer
+│   │   ├── layout/                  # Floating glass navbar, mobile X-toggler & footer
+│   │   ├── sections/                # Hero, Summary, Ecosystems, Skills, Telemetry, Contact
+│   │   └── ui/                      # Framer Motion modals, 3D tilt cards, GSAP marquee
+│   ├── data/                        # Structured ecosystems, skills, and profile data
+│   ├── hooks/                       # Media query & scroll progress hooks
+│   ├── styles/                      # Tailwind CSS v4 entry & glassmorphism utilities
+│   ├── App.tsx                      # Main application with GSAP ScrollTrigger context
+│   └── main.tsx                     # React root mount
+├── index.html
+├── vite.config.ts
+├── tsconfig.json
 ├── package.json
-└── README.md                      # GitHub Profile showcase
+├── server.js
+└── README.md
 ```
 
-## Design System Tokens
+## Tech Stack
 
-All vector assets in `assets/` adhere to a unified dark-mode cyberpunk design language:
-
-- **Background Surfaces**: `#070B14`, `#090D16`, `#0B0F17`, `#0F172A`
-- **Primary Accents**:
-  - Cyan: `#38BDF8`
-  - Purple: `#A855F7`
-  - Emerald: `#10B981`
-  - Amber: `#F59E0B`
-- **Typography**: System sans-serif display headings paired with `monospace` telemetry labels.
-
-## Deployment Compatibility
-
-- **GitHub Pages**: `index.html`, `favicon.ico`, and verification artifacts remain at repository root so static hosting serves `/` directly with zero path rewrites.
-- **Node.js / Express**: `server.js` serves the static root on `0.0.0.0:3000` with SPA fallback.
+- **React + TypeScript + Vite**: Modular component tree with `base: './'` for seamless GitHub Pages root or project-subpath deployment.
+- **Tailwind CSS v4**: Deep space obsidian design system (`#05070D` canvas, `#0B0F19` glass surfaces, `#38BDF8` cyan, `#A855F7` purple, `#10B981` emerald).
+- **Three.js / WebGL**: Interactive cursor/scroll-reactive particle wave background and interactive 3D icosahedron ecosystem visualizer with software WebGL guard and context-loss fallback.
+- **GSAP + ScrollTrigger**: Kinetic hero entrances, horizontal domain marquee ticker, staggered bento grid reveals, and scrubbed orb parallax.
+- **Framer Motion**: Shared `layoutId` pill transitions on navbar & tech stack filters, spring 3D tilt bento cards, and backdrop-blurred specification modals for all 6 ecosystems.
