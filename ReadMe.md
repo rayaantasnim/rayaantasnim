@@ -52,7 +52,9 @@
 
 > *"More than what you imagine."* — **Inspiring Trust Through Innovation**
 
-<img align="right" src="https://camo.githubusercontent.com/8c6c970d8d67f17e8a7df1c1c9db7744c77c647e18f8e4d034b6d49dc2d2274c/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f313136323037372f73637265656e73686f74732f333834383931342f70726f6772616d6d65722e676966" width="240" alt="Developer Coding Animation" />
+<a href="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" target="_blank">
+  <img align="right" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="240" alt="Developer Coding Animation">
+</a>
 
 ### 💫 About Me
 
