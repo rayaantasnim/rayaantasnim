@@ -289,7 +289,6 @@
 
 <br />
 
-<!-- Automated GitHub Contribution Snake (generated via .github/workflows/snake-animation.yml) -->
-<img src="https://raw.githubusercontent.com/rayaantasnim/rayaantasnim/output/public/assets/media/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
+
 
 </div>
