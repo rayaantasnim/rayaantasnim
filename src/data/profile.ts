@@ -80,7 +80,7 @@ export const PROFILE = {
     {
       title: 'Overall Activity',
       accentClass: 'text-[#38BDF8]',
-      src: 'https://github-readme-stats.shion.dev/api?username=rayaantasnim&theme=dark&hide_border=true&include_all_commits=true&count_private=true',
+      src: 'https://github-stats-extended.vercel.app/api?username=rayaantasnim&custom_title=Rayaan%20Tasnim%20%E2%80%A2%20GitHub%20Metrics&show_icons=true&include_all_commits=true&theme=tokyonight&border_radius=12',
       alt: 'GitHub Stats',
       fallbackTitle: '150+ Repositories · Full-Stack & C++',
     },
