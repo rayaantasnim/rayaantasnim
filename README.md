@@ -233,10 +233,9 @@
 
 <div align="center">
 
-<p>
-  <img src="https://github-stats-extended.vercel.app/api?username=rayaantasnim&custom_title=Rayaan%20Tasnim%20%E2%80%A2%20GitHub%20Metrics&show_icons=true&include_all_commits=true&theme=tokyonight&border_radius=12" height="195" alt="GitHub Stats" />
-  &nbsp;&nbsp;
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=rayaantasnim&layout=compact&langs_count=10&theme=tokyonight&border_radius=12&hide=html" height="195" alt="Top Languages" />
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=rayaantasnim&custom_title=Rayaan%20Tasnim%20%E2%80%A2%20GitHub%20Metrics&show_icons=true&include_all_commits=true&theme=tokyonight&border_radius=12" width="495" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=rayaantasnim&layout=compact&langs_count=10&theme=tokyonight&border_radius=12&hide=html" width="320" alt="Top Languages" />
 </p>
 
 <p>
