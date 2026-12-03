@@ -1,75 +1,444 @@
-<svg width="260" height="330" viewBox="0 0 260 330" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 475" width="100%" height="100%" style="max-width: 640px; display: block; margin: 0 auto; font-family: -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif;">
   <defs>
-    <linearGradient id="strapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="50%" stop-color="#A855F7"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="100%" stop-color="#1E1B4B"/>
-    </linearGradient>
-    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="130%">
-      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.5"/>
+    
+    <filter id="cardShadow" x="-22%" y="-15%" width="144%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="16" flood-color="#010409" flood-opacity="0.82" />
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#020617" flood-opacity="0.65" />
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#22d3ee" flood-opacity="0.14" />
     </filter>
+
+    
+    <filter id="lanyardShadow" x="-40%" y="-10%" width="180%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="5" flood-color="#010409" flood-opacity="0.65" />
+    </filter>
+
+    
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <filter id="scanGlow" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="blur1" />
+      <feGaussianBlur stdDeviation="1.5" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <pattern id="weavePattern" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#090f1d" />
+      <path d="M0 3 H6 M3 0 V6" stroke="#1e293b" stroke-width="0.75" opacity="0.68" />
+      <rect x="0" y="0" width="3" height="3" fill="#22d3ee" opacity="0.045" />
+      <rect x="3" y="3" width="3" height="3" fill="#818cf8" opacity="0.045" />
+    </pattern>
+
+    
+    <linearGradient id="lanyardBorderGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.75" />
+    </linearGradient>
+
+    
+    <linearGradient id="lanyardShadeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#020617" stop-opacity="0.42" />
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="50%" stop-color="#020617" stop-opacity="0.12" />
+      <stop offset="78%" stop-color="#ffffff" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="0.48" />
+    </linearGradient>
+
+    
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="22%" stop-color="#cbd5e1" />
+      <stop offset="45%" stop-color="#64748b" />
+      <stop offset="72%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+
+    
+    <linearGradient id="darkSteelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8" />
+      <stop offset="50%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.98" />
+      <stop offset="50%" stop-color="#0B1120" stop-opacity="0.99" />
+      <stop offset="100%" stop-color="#060b16" stop-opacity="1" />
+    </linearGradient>
+
+    
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07" />
+      <stop offset="35%" stop-color="#22d3ee" stop-opacity="0.02" />
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.04" />
+    </linearGradient>
+
+    
+    <linearGradient id="cardBorderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.7" />
+      <stop offset="48%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.65" />
+    </linearGradient>
+
+    
+    <linearGradient id="holoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="28%" stop-color="#a855f7" />
+      <stop offset="55%" stop-color="#34d399" />
+      <stop offset="78%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    
+    <linearGradient id="laserBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="45%" stop-color="#22d3ee" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#a5f3fc" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="280" rx="18" ry="18" />
+    </clipPath>
+
+    
+    <clipPath id="lanyardClip">
+      <rect x="-23" y="-162" width="46" height="164" rx="3" />
+    </clipPath>
+
+    
+    <g id="lanyardTextGroup">
+      <text x="0" y="-142" text-anchor="middle" font-size="6.5" font-weight="700" letter-spacing="1.4" fill="#67e8f9" opacity="0.72" transform="rotate(-90, 0, -142)">RAYAAN TASNIM • ARCHITECT</text>
+      <text x="0" y="-108" text-anchor="middle" font-size="6.5" font-weight="700" letter-spacing="1.4" fill="#a5f3fc" opacity="0.66" transform="rotate(-90, 0, -108)">RAYAAN TASNIM • ARCHITECT</text>
+      <text x="0" y="-74" text-anchor="middle" font-size="6.5" font-weight="700" letter-spacing="1.4" fill="#67e8f9" opacity="0.72" transform="rotate(-90, 0, -74)">RAYAAN TASNIM • ARCHITECT</text>
+      <text x="0" y="-40" text-anchor="middle" font-size="6.5" font-weight="700" letter-spacing="1.4" fill="#c4b5fd" opacity="0.74" transform="rotate(-90, 0, -40)">RAYAAN TASNIM • ARCHITECT</text>
+    </g>
   </defs>
 
-  <!-- Lanyard Ribbon -->
-  <rect x="116" y="0" width="28" height="65" fill="url(#strapGrad)"/>
-  <text x="130" y="32" fill="#070B14" font-family="monospace" font-size="8.5" font-weight="900" transform="rotate(90 130 32)" text-anchor="middle" letter-spacing="1">RAYAAN • DEV</text>
+  <style>
+    /* Primary pendulum swing anchored at top ceiling/neck mount (320, -10) */
+    .pendulum-assembly {
+      transform-origin: 320px -10px;
+      animation: pendulumSway 7.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+    }
 
-  <!-- Metal Clip -->
-  <rect x="112" y="60" width="36" height="14" rx="4" fill="#64748B" stroke="#94A3B8" stroke-width="1"/>
-  <circle cx="130" cy="67" r="3" fill="#0F172A"/>
+    @keyframes pendulumSway {
+      0%, 100% { transform: rotate(-3.1deg); }
+      50%      { transform: rotate(3.1deg); }
+    }
 
-  <!-- ID Card Body -->
-  <g filter="url(#dropShadow)">
-    <rect x="25" y="72" width="210" height="240" rx="16" fill="url(#cardBg)" stroke="#38BDF8" stroke-width="1.5"/>
+    /* Secondary slight lag &amp; gentle vertical gravity bob on the card body below the clip */
+    .card-hang-lag {
+      transform-origin: 320px 175px;
+      animation: cardHangLag 7.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+    }
+
+    @keyframes cardHangLag {
+      0%, 100% { transform: rotate(1.1deg) translateY(0px); }
+      25%      { transform: rotate(0deg) translateY(1.8px); }
+      50%      { transform: rotate(-1.1deg) translateY(0px); }
+      75%      { transform: rotate(0deg) translateY(1.8px); }
+    }
+
+    /* Subtle pulse on dynamic emblem */
+    .emblem-pulse {
+      transform-origin: 98px 84px;
+      animation: emblemBreath 4s ease-in-out infinite;
+    }
+
+    @keyframes emblemBreath {
+      0%, 100% { transform: scale(1); opacity: 0.92; }
+      50% { transform: scale(1.04); opacity: 1; }
+    }
+
+    /* Holographic sheen shift */
+    .holo-shimmer {
+      animation: holoShift 6s linear infinite;
+    }
+
+    @keyframes holoShift {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+
+    /* 12-second total loop = 3 roles x 4 seconds each */
+    .role-1 {
+      animation: role1Cycle 12s infinite;
+    }
+    .role-2 {
+      opacity: 0;
+      animation: role2Cycle 12s infinite;
+    }
+    .role-3 {
+      opacity: 0;
+      animation: role3Cycle 12s infinite;
+    }
+
+    @keyframes role1Cycle {
+      0%, 27%   { opacity: 1; transform: translateY(0px); }
+      31%, 94%  { opacity: 0; transform: translateY(-6px); }
+      97%, 100% { opacity: 1; transform: translateY(0px); }
+    }
+
+    @keyframes role2Cycle {
+      0%, 29%   { opacity: 0; transform: translateY(6px); }
+      33.5%, 60% { opacity: 1; transform: translateY(0px); }
+      64%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+
+    @keyframes role3Cycle {
+      0%, 62%   { opacity: 0; transform: translateY(6px); }
+      66.8%, 93% { opacity: 1; transform: translateY(0px); }
+      97%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+
+    /* Laser scanline sweeps across card right before each transition */
+    .laser-scanner {
+      animation: laserSweep 12s linear infinite;
+      opacity: 0;
+    }
+
+    @keyframes laserSweep {
+      0%, 26%   { opacity: 0; transform: translateX(-30px); }
+      28%       { opacity: 0.9; transform: translateX(60px); }
+      31.5%     { opacity: 0.95; transform: translateX(490px); }
+      33.5%, 59% { opacity: 0; transform: translateX(540px); }
+      61.5%     { opacity: 0.9; transform: translateX(60px); }
+      65%       { opacity: 0.95; transform: translateX(490px); }
+      67%, 92.5% { opacity: 0; transform: translateX(540px); }
+      95%       { opacity: 0.9; transform: translateX(60px); }
+      98.5%     { opacity: 0.95; transform: translateX(490px); }
+      100%      { opacity: 0; transform: translateX(540px); }
+    }
+
+    /* Slide Indicator Dots */
+    .dot-1 { animation: dot1Active 12s infinite; }
+    .dot-2 { animation: dot2Active 12s infinite; }
+    .dot-3 { animation: dot3Active 12s infinite; }
+
+    @keyframes dot1Active {
+      0%, 31%   { fill: #22d3ee; r: 3.6; }
+      33%, 95%  { fill: #334155; r: 2.6; }
+      97%, 100% { fill: #22d3ee; r: 3.6; }
+    }
+
+    @keyframes dot2Active {
+      0%, 31%   { fill: #334155; r: 2.6; }
+      33%, 64%  { fill: #22d3ee; r: 3.6; }
+      66%, 100% { fill: #334155; r: 2.6; }
+    }
+
+    @keyframes dot3Active {
+      0%, 64%   { fill: #334155; r: 2.6; }
+      66%, 95%  { fill: #22d3ee; r: 3.6; }
+      97%, 100% { fill: #334155; r: 2.6; }
+    }
+  </style>
+
+  
+  <g class="pendulum-assembly">
     
-    <!-- Card Slot Hole -->
-    <rect x="108" y="82" width="44" height="6" rx="3" fill="#070B14" stroke="#334155" stroke-width="1"/>
+    <circle cx="320" cy="-10" r="4.5" fill="#22d3ee" opacity="0.65" />
 
-    <!-- Stylized Cyber Avatar Circle -->
-    <circle cx="130" cy="135" r="36" fill="#0F172A" stroke="#A855F7" stroke-width="2.5"/>
-    <circle cx="130" cy="135" r="30" fill="#1E293B"/>
-    <text x="130" y="143" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="24" font-weight="900">&lt;RT/&gt;</text>
+    
+    <g transform="translate(320, 152)" filter="url(#lanyardShadow)">
+      <g clip-path="url(#lanyardClip)">
+        <rect x="-23" y="-162" width="46" height="164" fill="url(#weavePattern)" />
+        
+        <rect x="-23" y="-162" width="46" height="164" fill="url(#lanyardShadeGrad)" />
+        
+        <line x1="-19" y1="-162" x2="-19" y2="0" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.45" />
+        <line x1="19" y1="-162" x2="19" y2="0" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.45" />
+        
+        <use href="#lanyardTextGroup" />
+        
+        <line x1="0" y1="-162" x2="0" y2="0" stroke="#020617" stroke-width="1" opacity="0.35" />
+      </g>
+      
+      <rect x="-23" y="-162" width="46" height="162" rx="2" fill="none" stroke="url(#lanyardBorderGrad)" stroke-width="1.2" />
+    </g>
 
-    <!-- Live Status Dot -->
-    <circle cx="156" cy="158" r="6" fill="#10B981" stroke="#0B1120" stroke-width="2">
-      <animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite"/>
-    </circle>
+    
+    <g transform="translate(320, 152)" filter="url(#lanyardShadow)">
+      
+      <rect x="-25" y="-5" width="50" height="8" rx="2" fill="url(#metalGrad)" stroke="#1e293b" stroke-width="0.8" />
+      <circle cx="-16" cy="-1" r="1.2" fill="#1e293b" />
+      <circle cx="16" cy="-1" r="1.2" fill="#1e293b" />
 
-    <!-- Developer Details -->
-    <text x="130" y="194" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="800">Rayaan Tasnim</text>
-    <text x="130" y="212" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="bold">Founder @ IDAI Universe</text>
-    <text x="130" y="228" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="10.5">CF: 1655 • Age: 13 • BD</text>
+      
+      <ellipse cx="0" cy="7.5" rx="7" ry="4.5" fill="none" stroke="url(#metalGrad)" stroke-width="2.4" />
 
-    <!-- Divider Line -->
-    <line x1="45" y1="242" x2="215" y2="242" stroke="#334155" stroke-width="1"/>
+      
+      <path d="M-8 10.5 H8 L10 17.5 L6 23.5 H-6 L-10 17.5 Z" fill="url(#darkSteelGrad)" stroke="#0f172a" stroke-width="0.9" />
+      
+      <rect x="-2.5" y="12.5" width="5" height="9" rx="1.5" fill="url(#metalGrad)" />
+      
+      <path d="M-4 22.5 V33.5 C-4 37 4 37 4 33.5 V27.5" fill="none" stroke="url(#metalGrad)" stroke-width="3.2" stroke-linecap="round" />
+    </g>
 
-    <!-- Simulated Barcode -->
-    <g transform="translate(55, 254)">
-      <rect x="0" y="0" width="150" height="36" rx="4" fill="#F8FAFC"/>
-      <g fill="#0F172A">
-        <rect x="12" y="6" width="3" height="24"/>
-        <rect x="18" y="6" width="1.5" height="24"/>
-        <rect x="23" y="6" width="4" height="24"/>
-        <rect x="31" y="6" width="2" height="24"/>
-        <rect x="37" y="6" width="1.5" height="24"/>
-        <rect x="42" y="6" width="3.5" height="24"/>
-        <rect x="50" y="6" width="2" height="24"/>
-        <rect x="56" y="6" width="4" height="24"/>
-        <rect x="64" y="6" width="1.5" height="24"/>
-        <rect x="70" y="6" width="3" height="24"/>
-        <rect x="77" y="6" width="2" height="24"/>
-        <rect x="83" y="6" width="4" height="24"/>
-        <rect x="91" y="6" width="1.5" height="24"/>
-        <rect x="97" y="6" width="3" height="24"/>
-        <rect x="104" y="6" width="2" height="24"/>
-        <rect x="110" y="6" width="3.5" height="24"/>
-        <rect x="118" y="6" width="1.5" height="24"/>
-        <rect x="123" y="6" width="4" height="24"/>
-        <rect x="131" y="6" width="2.5" height="24"/>
+    
+    <g class="card-hang-lag">
+      
+      <g transform="translate(60, 164)" filter="url(#cardShadow)">
+        <g clip-path="url(#cardClip)">
+          
+          <rect x="0" y="0" width="520" height="280" fill="url(#cardBg)" />
+
+          
+          <g stroke="#1e293b" stroke-width="0.6" opacity="0.35">
+            <line x1="0" y1="70" x2="520" y2="70" />
+            <line x1="0" y1="140" x2="520" y2="140" />
+            <line x1="0" y1="210" x2="520" y2="210" />
+            <line x1="196" y1="0" x2="196" y2="280" />
+          </g>
+
+          
+          <circle cx="72" cy="80" r="95" fill="#22d3ee" opacity="0.06" />
+          <circle cx="445" cy="220" r="110" fill="#818cf8" opacity="0.06" />
+
+          
+          <rect x="234" y="13" width="52" height="10" rx="5" fill="#030712" stroke="#475569" stroke-width="1.2" />
+          <rect x="236" y="14.5" width="48" height="7" rx="3.5" fill="none" stroke="#22d3ee" stroke-width="0.5" opacity="0.45" />
+          
+          <path d="M242 26 Q260 30 278 26" fill="none" stroke="#38bdf8" stroke-width="0.8" opacity="0.35" />
+
+          
+          <line x1="196" y1="36" x2="196" y2="244" stroke="url(#cardBorderGrad)" stroke-width="1" opacity="0.4" />
+
+          
+          <g id="left-section">
+            
+            <g class="emblem-pulse" filter="url(#neonGlow)">
+              <polygon points="98,52 126,68 126,100 98,116 70,100 70,68" fill="#091122" stroke="#22d3ee" stroke-width="1.6" />
+              <polygon points="98,62 117,73 117,95 98,106 79,95 79,73" fill="none" stroke="#818cf8" stroke-width="1" opacity="0.85" />
+              <circle cx="98" cy="84" r="8" fill="none" stroke="#38bdf8" stroke-width="1.5" />
+              <circle cx="98" cy="84" r="3" fill="#22d3ee" />
+              <line x1="98" y1="62" x2="98" y2="76" stroke="#22d3ee" stroke-width="1.1" />
+              <line x1="98" y1="92" x2="98" y2="106" stroke="#22d3ee" stroke-width="1.1" />
+              <line x1="79" y1="84" x2="90" y2="84" stroke="#818cf8" stroke-width="1.1" />
+              <line x1="106" y1="84" x2="117" y2="84" stroke="#818cf8" stroke-width="1.1" />
+            </g>
+
+            
+            <text x="98" y="142" text-anchor="middle" font-size="17.5" font-weight="800" letter-spacing="0.4" fill="#f8fafc">Rayaan Tasnim</text>
+            <text x="98" y="159" text-anchor="middle" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#22d3ee" opacity="0.9">ID • 001-ARCH</text>
+
+            
+            <g class="holo-shimmer" transform="translate(36, 176)">
+              <rect x="0" y="0" width="124" height="30" rx="6" fill="#090e1a" stroke="url(#holoGrad)" stroke-width="1.4" />
+              <rect x="2" y="2" width="120" height="26" rx="4.5" fill="url(#holoGrad)" opacity="0.16" />
+              <circle cx="17" cy="15" r="7" fill="none" stroke="url(#holoGrad)" stroke-width="1.4" />
+              <path d="M14.5 15 L16.5 17 L20 13" fill="none" stroke="#67e8f9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+              <text x="30" y="13.5" font-size="7.5" font-weight="800" letter-spacing="1.1" fill="#e2e8f0">HOLO-VERIFIED</text>
+              <text x="30" y="23" font-size="6.5" font-weight="600" letter-spacing="0.8" fill="#a5f3fc" opacity="0.85">CLEARANCE • LVL ∞</text>
+            </g>
+
+            
+            <circle cx="52" cy="236" r="3.2" fill="#34d399" />
+            <text x="60" y="239" font-size="8.5" font-weight="600" letter-spacing="0.9" fill="#94a3b8">ACTIVE CREDENTIAL</text>
+          </g>
+
+          
+          <g id="right-section" transform="translate(218, 44)">
+            <rect x="0" y="0" width="108" height="19" rx="4" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="0.9" />
+            <text x="54" y="12.5" text-anchor="middle" font-size="8" font-weight="700" letter-spacing="1.4" fill="#22d3ee">ACTIVE PROFILE</text>
+
+            
+            <g class="role-1">
+              <text x="0" y="48" font-size="21" font-weight="800" letter-spacing="-0.2" fill="#f8fafc">Founder &amp; Chairman</text>
+              <text x="0" y="73" font-size="12.5" font-weight="700" letter-spacing="0.5" fill="#38bdf8">IDAI Universe</text>
+              <line x1="0" y1="88" x2="274" y2="88" stroke="#1e293b" stroke-width="1" />
+              <text x="0" y="108" font-size="8.5" font-weight="700" letter-spacing="1.3" fill="#64748b">CORE FOCUS</text>
+              <text x="0" y="127" font-size="12" font-weight="600" fill="#cbd5e1">Civilization Architecture &amp; AI</text>
+            </g>
+
+            
+            <g class="role-2">
+              <text x="0" y="48" font-size="21" font-weight="800" letter-spacing="-0.2" fill="#f8fafc">Competitive Programmer</text>
+              <text x="0" y="73" font-size="12.5" font-weight="700" letter-spacing="0.5" fill="#c084fc">Codeforces &amp; IOI Track</text>
+              <line x1="0" y1="88" x2="274" y2="88" stroke="#1e293b" stroke-width="1" />
+              <text x="0" y="108" font-size="8.5" font-weight="700" letter-spacing="1.3" fill="#64748b">CORE FOCUS</text>
+              <text x="0" y="127" font-size="12" font-weight="600" fill="#cbd5e1">Algorithms &amp; Data Structures</text>
+            </g>
+
+            
+            <g class="role-3">
+              <text x="0" y="48" font-size="21" font-weight="800" letter-spacing="-0.2" fill="#f8fafc">Systems Architect</text>
+              <text x="0" y="73" font-size="12.5" font-weight="700" letter-spacing="0.5" fill="#34d399">Zero-Dependency Systems</text>
+              <line x1="0" y1="88" x2="274" y2="88" stroke="#1e293b" stroke-width="1" />
+              <text x="0" y="108" font-size="8.5" font-weight="700" letter-spacing="1.3" fill="#64748b">CORE FOCUS</text>
+              <text x="0" y="127" font-size="12" font-weight="600" fill="#cbd5e1">Low-Latency &amp; Math Modeling</text>
+            </g>
+
+            
+            <g transform="translate(0, 162)">
+              <g fill="#e2e8f0" opacity="0.88">
+                <rect x="0" y="0" width="2.2" height="28" />
+                <rect x="4.5" y="0" width="1.1" height="28" />
+                <rect x="8" y="0" width="3.2" height="28" />
+                <rect x="13.5" y="0" width="1.2" height="28" />
+                <rect x="17" y="0" width="2.2" height="28" />
+                <rect x="22" y="0" width="1.1" height="28" />
+                <rect x="25" y="0" width="3.5" height="28" />
+                <rect x="31" y="0" width="1.2" height="28" />
+                <rect x="34.5" y="0" width="2" height="28" />
+                <rect x="39" y="0" width="3.2" height="28" />
+                <rect x="44.5" y="0" width="1.1" height="28" />
+                <rect x="48" y="0" width="2.2" height="28" />
+                <rect x="53" y="0" width="1.3" height="28" />
+                <rect x="56.5" y="0" width="3.2" height="28" />
+                <rect x="62" y="0" width="1.1" height="28" />
+                <rect x="65" y="0" width="2.4" height="28" />
+                <rect x="70" y="0" width="1.1" height="28" />
+                <rect x="73.5" y="0" width="3.2" height="28" />
+                <rect x="79" y="0" width="1.5" height="28" />
+                <rect x="82.5" y="0" width="2.2" height="28" />
+                <rect x="87" y="0" width="3" height="28" />
+                <rect x="92" y="0" width="1.2" height="28" />
+                <rect x="95.5" y="0" width="2.2" height="28" />
+                <rect x="100" y="0" width="1.1" height="28" />
+                <rect x="103" y="0" width="3.2" height="28" />
+                <rect x="108.5" y="0" width="1.2" height="28" />
+                <rect x="112" y="0" width="2.2" height="28" />
+              </g>
+              <text x="0" y="38" font-size="7" font-weight="600" letter-spacing="1.6" fill="#64748b">RT-IDAI-001 • 2026</text>
+
+              <g transform="translate(242, 18)">
+                <circle class="dot-1" cx="0" cy="0" r="3.6" fill="#22d3ee" />
+                <circle class="dot-2" cx="12" cy="0" r="2.6" fill="#334155" />
+                <circle class="dot-3" cx="24" cy="0" r="2.6" fill="#334155" />
+              </g>
+            </g>
+          </g>
+
+          
+          <g class="laser-scanner" filter="url(#scanGlow)">
+            <rect x="-12" y="0" width="24" height="280" fill="url(#laserBeam)" />
+            <line x1="0" y1="0" x2="0" y2="280" stroke="#ecfeff" stroke-width="1.4" opacity="0.9" />
+          </g>
+
+          
+          <rect x="0" y="0" width="520" height="280" fill="url(#glassSheen)" pointer-events="none" />
+        </g>
+
+        
+        <rect x="0.75" y="0.75" width="518.5" height="278.5" rx="17.5" ry="17.5" fill="none" stroke="url(#cardBorderGrad)" stroke-width="1.5" pointer-events="none" />
       </g>
     </g>
   </g>

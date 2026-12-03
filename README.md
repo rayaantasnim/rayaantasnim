@@ -5,7 +5,7 @@
 <img src="public/assets/branding/banner.svg" alt="Rayaan Tasnim Quantum Banner" width="100%" />
 
 <!-- Hanging Developer ID Card -->
-<img src="public/assets/branding/lanyard.svg" alt="Rayaan Tasnim ID Card" width="240" />
+<img src="public/assets/branding/lanyard.svg" alt="Rayaan Tasnim ID Card" width="600" />
 
 <!-- Live System Telemetry Strip -->
 <img src="public/assets/media/telemetry-bar.svg" alt="System Telemetry Bar" width="100%" />
