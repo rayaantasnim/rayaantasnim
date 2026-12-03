@@ -47,7 +47,7 @@ export function SummarySection() {
           <motion.div variants={cardVariants} className="h-full">
             <TiltBentoCard
               accentHex="#38BDF8"
-              innerClassName="p-7 sm:p-8 space-y-4"
+              innerClassName="p-7 sm:p-8 flex flex-col justify-start gap-4"
             >
               <div className="flex items-center gap-3.5">
                 <div className="p-3 rounded-xl bg-[#38BDF8]/10 text-[#38BDF8] border border-[#38BDF8]/20">
@@ -57,7 +57,7 @@ export function SummarySection() {
                   Architect Profile
                 </h3>
               </div>
-              <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
+              <p className="text-slate-300 leading-relaxed text-sm sm:text-base text-justify hyphens-auto">
                 Rayaan Tasnim is a{' '}
                 <strong className="text-[#38BDF8] font-semibold">
                   13-year-old full-stack programmer, math enthusiast, and tech
@@ -75,7 +75,7 @@ export function SummarySection() {
           <motion.div variants={cardVariants} className="h-full">
             <TiltBentoCard
               accentHex="#A855F7"
-              innerClassName="p-7 sm:p-8 space-y-4"
+              innerClassName="p-7 sm:p-8 flex flex-col justify-start gap-4"
             >
               <div className="flex items-center gap-3.5">
                 <div className="p-3 rounded-xl bg-[#A855F7]/10 text-[#A855F7] border border-[#A855F7]/20">
@@ -83,7 +83,7 @@ export function SummarySection() {
                 </div>
                 <h3 className="text-xl font-bold text-white">Core Mission</h3>
               </div>
-              <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
+              <p className="text-slate-300 leading-relaxed text-sm sm:text-base text-justify hyphens-auto">
                 To seamlessly blend{' '}
                 <span className="text-[#38BDF8] font-medium">science</span>,{' '}
                 <span className="text-[#A855F7] font-medium">creativity</span>,

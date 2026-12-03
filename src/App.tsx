@@ -100,7 +100,7 @@ export function App() {
   return (
     <div
       ref={rootRef}
-      className="relative min-h-screen bg-[#05070D] text-slate-200 selection:bg-[#38BDF8] selection:text-[#05070D]"
+      className="relative min-h-screen bg-[#05070D] text-slate-200 selection:bg-[#38BDF8] selection:text-[#05070D] overflow-x-clip"
     >
       {/* Scroll-Linked Progress Ribbon & Floating Section Dock */}
       <ScrollProgressRibbon />

@@ -211,7 +211,7 @@ export function SkillsSection() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.08 }}
-            className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+            className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch"
           >
             {SKILL_DISCIPLINES.map((discipline) => {
               const cardAccent = getTechAccentHex(
@@ -221,9 +221,9 @@ export function SkillsSection() {
                 <motion.div
                   key={discipline.number}
                   variants={gridItemVariants}
-                  className={
+                  className={`h-full ${
                     discipline.wide ? 'md:col-span-2 lg:col-span-2' : ''
-                  }
+                  }`}
                 >
                   <TiltBentoCard
                     accentHex={cardAccent}
@@ -300,24 +300,30 @@ export function SkillsSection() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.1 }}
-            className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"
+            className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch"
           >
             {ADVANCED_CONCEPTS.map((concept) => {
               const accent = getTechAccentHex(concept.accentClass);
               return (
-                <motion.div key={concept.title} variants={gridItemVariants}>
+                <motion.div
+                  key={concept.title}
+                  variants={gridItemVariants}
+                  className="h-full"
+                >
                   <TiltBentoCard
                     accentHex={accent}
                     enableTilt={false}
-                    innerClassName="p-6 space-y-3"
+                    innerClassName="p-6 sm:p-7 flex flex-col justify-start gap-3.5"
                   >
-                    <div className={`p-3 rounded-xl w-fit ${concept.accentClass}`}>
-                      <ConceptIcon name={concept.iconName} />
+                    <div className="flex items-center gap-3.5">
+                      <div className={`p-3 rounded-xl w-fit shrink-0 ${concept.accentClass}`}>
+                        <ConceptIcon name={concept.iconName} />
+                      </div>
+                      <h3 className="text-base sm:text-lg font-bold text-white">
+                        {concept.title}
+                      </h3>
                     </div>
-                    <h3 className="text-base font-bold text-white">
-                      {concept.title}
-                    </h3>
-                    <p className="text-xs text-slate-400 leading-relaxed">
+                    <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
                       {concept.description}
                     </p>
                   </TiltBentoCard>

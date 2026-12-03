@@ -106,38 +106,46 @@ export function TelemetrySection() {
           ))}
         </motion.div>
 
-        <TiltBentoCard
-          accentHex="#38BDF8"
-          enableTilt={false}
-          innerClassName="p-6 flex flex-wrap items-center justify-around gap-6 text-center"
-        >
-          <div>
-            <div className="text-2xl font-bold text-white font-mono tabular-nums">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <TiltBentoCard
+            accentHex="#38BDF8"
+            enableTilt={false}
+            innerClassName="p-6 flex flex-col items-center justify-center text-center gap-1.5"
+          >
+            <div className="text-2xl sm:text-3xl font-bold text-white font-mono tabular-nums">
               150+
             </div>
-            <div className="text-xs text-slate-400 font-mono mt-1">
+            <div className="text-xs text-slate-400 font-mono">
               Repositories
             </div>
-          </div>
-          <div className="w-px h-8 bg-white/10 hidden sm:block" />
-          <div>
-            <div className="text-2xl font-bold text-[#38BDF8] font-mono tabular-nums">
+          </TiltBentoCard>
+
+          <TiltBentoCard
+            accentHex="#A855F7"
+            enableTilt={false}
+            innerClassName="p-6 flex flex-col items-center justify-center text-center gap-1.5"
+          >
+            <div className="text-2xl sm:text-3xl font-bold text-[#38BDF8] font-mono tabular-nums">
               1655
             </div>
-            <div className="text-xs text-slate-400 font-mono mt-1">
+            <div className="text-xs text-slate-400 font-mono">
               Codeforces Rating (Expert)
             </div>
-          </div>
-          <div className="w-px h-8 bg-white/10 hidden sm:block" />
-          <div>
-            <div className="text-2xl font-bold text-[#A855F7] font-mono">
+          </TiltBentoCard>
+
+          <TiltBentoCard
+            accentHex="#10B981"
+            enableTilt={false}
+            innerClassName="p-6 flex flex-col items-center justify-center text-center gap-1.5"
+          >
+            <div className="text-2xl sm:text-3xl font-bold text-[#A855F7] font-mono">
               Active
             </div>
-            <div className="text-xs text-slate-400 font-mono mt-1">
+            <div className="text-xs text-slate-400 font-mono">
               Open Source Contributor
             </div>
-          </div>
-        </TiltBentoCard>
+          </TiltBentoCard>
+        </div>
       </div>
     </section>
   );

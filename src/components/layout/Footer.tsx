@@ -1,4 +1,4 @@
-import { Mail, Trophy } from 'lucide-react';
+import { Layers, Mail, Trophy } from 'lucide-react';
 import { PROFILE } from '../../data/profile';
 import { MagneticElement } from '../ui/MagneticElement';
 
@@ -53,9 +53,22 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Chess.com"
+              title="Chess.com"
               className="min-w-[44px] min-h-[44px] rounded-full bg-[#0B0F19] border border-white/10 text-slate-300 hover:text-[#10B981] hover:border-[#10B981]/50 hover:shadow-[0_0_20px_-4px_rgba(16,185,129,0.55)] flex items-center justify-center transition-all"
             >
               <Trophy className="w-4 h-4" />
+            </a>
+          </MagneticElement>
+          <MagneticElement strength={0.3}>
+            <a
+              href="https://rayaantasnim.github.io/Rayaan-Tasnim/Parts/Creations/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Creations Directory"
+              title="Creations Directory"
+              className="min-w-[44px] min-h-[44px] rounded-full bg-[#0B0F19] border border-white/10 text-slate-300 hover:text-amber-400 hover:border-amber-400/50 hover:shadow-[0_0_20px_-4px_rgba(251,191,36,0.55)] flex items-center justify-center transition-all"
+            >
+              <Layers className="w-4 h-4" />
             </a>
           </MagneticElement>
         </div>
