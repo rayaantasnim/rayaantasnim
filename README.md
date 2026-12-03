@@ -1,6 +1,4 @@
 <div align="center">
-<br /><br />
-
 <!-- Custom Animated Quantum Hero Banner -->
 <img src="public/assets/branding/banner.svg" alt="Rayaan Tasnim Quantum Banner" width="100%" />
 
