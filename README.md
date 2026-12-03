@@ -117,14 +117,13 @@
 
 <br />
 
-| Ecosystem                 | Role & Architecture                                       | Key Highlights                                                                                                                                                                                                                                |
-| :------------------------ | :-------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **⚡ Arithmo Edge**       | Globally federated competitive mathematics colosseum      | • Real-time **ELO matchmaking** across 5 Core Arenas & **1v1 Bullet Blitz**<br>• Live Codeforces-style rated contests & post-contest **peer-hacking**<br>• **42 hybrid AI engines** for symbolic verification across **14 federated portals** |
-| **🏔️ IDAI Universe**      | Sovereign digital mothership & distributed systems empire | • Rooted across Antarctica's 1,42,00,000 km² conceptual terrain<br>• Distributed state machines, serverless execution & cognitive pipelines<br>• Zero-trust cloud synchronization & unified persistence control                               |
-| **⚡ Olympiad Edge**      | Sub-2ms request orchestration & contest routing layer     | • **Amethyst** (L7 load balancing), **Sapphire** (sandbox dispatching)<br>• **Aquamarine** (Raft consensus), **Emerald** (zero-trust mTLS firewall)<br>• **Ruby** (telemetry streams) & **Topaz** (FPGA/GPU verification)                     |
-| **🧮 PrimeFactor.app**    | Zero-server-overhead prime & math training lab            | • Timed **10-question drills** with strict countdowns<br>• Client-side **Miller-Rabin** & **Pollard's Rho** via ECMAScript Modules<br>• Tracks ELO ratings, latency & unlocks _Grandmaster_ / _Sub-Second Lightning_                          |
-| **🌿 Plantipedia (v5.2)** | Digital botanical encyclopedia & open flora archive       | • **Autonomous Gardening AI** & **99% accuracy** Botanical Akinator<br>• **16M+ flora records**, offline-first PWA (50 monographs) & split comparison<br>• Live **Wikimedia & GBIF** pipeline; open-source with zero paywalls                 |
-
+| Ecosystem & Role | Key Highlights |
+| :--- | :--- |
+| **⚡ Arithmo Edge**<br>*Globally federated competitive mathematics colosseum* | • **Matchmaking:** Real-time **ELO matchmaking** across **5** Core Arenas & **1v1 Bullet Blitz**<br>• **Contests:** Live Codeforces-style rated contests & post-contest **peer-hacking**<br>• **Verification:** **42 hybrid AI engines** for symbolic verification across **14 federated portals** |
+| **🏔️ IDAI Universe**<br>*Sovereign digital mothership & distributed systems empire* | • **Scale:** Rooted across Antarctica's **1,42,00,000 km²** conceptual terrain<br>• **Execution:** Distributed state machines, serverless execution & cognitive pipelines<br>• **Synchronization:** Zero-trust cloud synchronization & unified persistence control |
+| **⚡ Olympiad Edge**<br>*Sub-2ms request orchestration & contest routing layer* | • **Routing:** **Amethyst** (**L7 load balancing**), **Sapphire** (sandbox dispatching)<br>• **Security:** **Aquamarine** (**Raft consensus**), **Emerald** (**zero-trust mTLS firewall**)<br>• **Hardware:** **Ruby** (telemetry streams) & **Topaz** (**FPGA/GPU verification**) |
+| **🧮 PrimeFactor.app**<br>*Zero-server-overhead prime & math training lab* | • **Drills:** Timed **10-question drills** with strict countdowns<br>• **Algorithms:** Client-side **Miller-Rabin** & **Pollard's Rho** via `ECMAScript Modules`<br>• **Progression:** Tracks **ELO ratings**, latency & unlocks _Grandmaster_ / _Sub-Second Lightning_ |
+| **🌿 Plantipedia (`v5.2`)**<br>*Digital botanical encyclopedia & open flora archive* | • **Intelligence:** **Autonomous Gardening AI** & **99% accuracy** Botanical Akinator<br>• **Archive:** **16M+ flora records**, offline-first `PWA` (**50 monographs**) & split comparison<br>• **Data:** Live **Wikimedia & GBIF** pipeline; open-source with zero paywalls |
 </details>
 
 <img src="public/assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
