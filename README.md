@@ -11,11 +11,6 @@
 <img src="public/assets/media/telemetry-bar.svg" alt="System Telemetry Bar" width="100%" />
 
 
-<!-- Animated Capsule Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:1e1b4b,80:0891b2,100:10b981&height=210&section=header&text=Rayaan%20Tasnim&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=More%20than%20what%20you%20imagine%20%E2%80%A2%20Inspiring%20Trust%20Through%20Innovation&descAlignY=60&descSize=16&animation=twinkling" width="100%" alt="Rayaan Tasnim Banner" />
-
-
-
 <!-- Social & Live GitHub Badges -->
 <br>
 <p>
