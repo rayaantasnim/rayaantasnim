@@ -256,26 +256,65 @@ export const TECH_FILTER_TABS: { id: TechCategory; label: string }[] = [
 ];
 
 export const TECH_STACK_ITEMS: TechItem[] = [
+  // Design & UI
   { name: 'Figma', role: 'UI/UX Prototyping', category: 'design', colorClass: 'text-orange-400' },
   { name: 'Photoshop', role: 'Image Manipulation', category: 'design', colorClass: 'text-blue-400' },
   { name: 'Illustrator', role: 'Vector Art', category: 'design', colorClass: 'text-orange-500' },
   { name: 'Canva', role: 'Creative Assets', category: 'design', colorClass: 'text-cyan-400' },
+
+  // Frontend & UI Motion
   { name: 'React', role: 'Component UI', category: 'frontend', colorClass: 'text-cyan-400' },
   { name: 'Next.js', role: 'Full-Stack SSR', category: 'frontend', colorClass: 'text-white' },
   { name: 'Vue.js', role: 'Reactive Framework', category: 'frontend', colorClass: 'text-emerald-400' },
   { name: 'Angular', role: 'Enterprise Apps', category: 'frontend', colorClass: 'text-red-500' },
   { name: 'JavaScript', role: 'ES6+ Core', category: 'frontend', colorClass: 'text-yellow-400' },
   { name: 'TypeScript', role: 'Typed JS', category: 'frontend', colorClass: 'text-blue-500' },
+  { name: 'HTML5', role: 'Semantic Markup', category: 'frontend', colorClass: 'text-orange-400' },
+  { name: 'CSS3', role: 'Modern Styling', category: 'frontend', colorClass: 'text-blue-400' },
   { name: 'Tailwind CSS', role: 'Utility Styling', category: 'frontend', colorClass: 'text-cyan-400' },
+  { name: 'Bootstrap', role: 'Responsive UI', category: 'frontend', colorClass: 'text-purple-400' },
   { name: 'Three.js', role: '3D WebGL', category: 'frontend', colorClass: 'text-purple-400' },
+  { name: 'WebGL', role: 'Graphics Pipeline', category: 'frontend', colorClass: 'text-sky-400' },
+  { name: 'GSAP', role: 'Motion & Animations', category: 'frontend', colorClass: 'text-lime-400' },
+  { name: 'P5.js', role: 'Creative Coding', category: 'frontend', colorClass: 'text-pink-400' },
+
+  // Backend, Cloud & Databases
   { name: 'C++', role: 'High Performance', category: 'backend', colorClass: 'text-blue-400' },
+  { name: 'Python', role: 'Core & Scripting', category: 'backend', colorClass: 'text-emerald-400' },
   { name: 'FastAPI', role: 'Async Python API', category: 'backend', colorClass: 'text-emerald-400' },
+  { name: 'Django', role: 'Full-Stack Framework', category: 'backend', colorClass: 'text-green-400' },
   { name: 'Node.js', role: 'JS Runtime', category: 'backend', colorClass: 'text-green-500' },
+  { name: 'Express', role: 'Node Web Framework', category: 'backend', colorClass: 'text-slate-200' },
+  { name: 'Uvicorn', role: 'ASGI Server', category: 'backend', colorClass: 'text-teal-400' },
   { name: 'PostgreSQL', role: 'Relational DB', category: 'backend', colorClass: 'text-blue-500' },
+  { name: 'MySQL', role: 'Relational DB', category: 'backend', colorClass: 'text-sky-400' },
+  { name: 'MongoDB', role: 'NoSQL Document DB', category: 'backend', colorClass: 'text-emerald-400' },
+  { name: 'Redis', role: 'In-Memory Cache', category: 'backend', colorClass: 'text-red-400' },
+  { name: 'SQLite', role: 'Embedded DB', category: 'backend', colorClass: 'text-cyan-300' },
+  { name: 'Supabase', role: 'BaaS & Auth', category: 'backend', colorClass: 'text-emerald-400' },
+  { name: 'Firebase', role: 'Cloud & Realtime DB', category: 'backend', colorClass: 'text-yellow-400' },
+  { name: 'Vercel', role: 'Edge Deployment', category: 'backend', colorClass: 'text-white' },
+
+  // AI, ML & Web Scraping
   { name: 'TensorFlow', role: 'Deep Learning', category: 'data', colorClass: 'text-orange-500' },
+  { name: 'TensorFlow.js', role: 'Client-Side ML', category: 'data', colorClass: 'text-red-400' },
+  { name: 'ML5.js', role: 'Creative ML', category: 'data', colorClass: 'text-pink-400' },
   { name: 'Gemini SDK', role: 'Generative AI', category: 'data', colorClass: 'text-blue-400' },
   { name: 'Pandas', role: 'Data Analysis', category: 'data', colorClass: 'text-purple-400' },
+  { name: 'NumPy', role: 'Numerical Computing', category: 'data', colorClass: 'text-sky-400' },
+  { name: 'Matplotlib', role: 'Data Visualization', category: 'data', colorClass: 'text-teal-400' },
+  { name: 'BeautifulSoup4', role: 'HTML Parsing & Scraping', category: 'data', colorClass: 'text-yellow-400' },
+  { name: 'Requests', role: 'HTTP Client', category: 'data', colorClass: 'text-blue-400' },
+  { name: 'NLP', role: 'Natural Language Processing', category: 'data', colorClass: 'text-cyan-400' },
+  { name: 'Computer Vision', role: 'Visual Telemetry', category: 'data', colorClass: 'text-emerald-400' },
+  { name: 'CocoSSD', role: 'Object Detection', category: 'data', colorClass: 'text-yellow-300' },
+  { name: 'Teachable Machine', role: 'Custom ML Models', category: 'data', colorClass: 'text-rose-400' },
+
+  // DevOps & Tooling
   { name: 'Git', role: 'Version Control', category: 'devops', colorClass: 'text-orange-500' },
-  { name: 'GitHub Actions', role: 'CI/CD Pipelines', category: 'devops', colorClass: 'text-white' },
+  { name: 'GitHub', role: 'Code Hosting', category: 'devops', colorClass: 'text-white' },
+  { name: 'GitHub Actions', role: 'CI/CD Pipelines', category: 'devops', colorClass: 'text-blue-400' },
   { name: 'Selenium', role: 'Web Automation', category: 'devops', colorClass: 'text-green-400' },
+  { name: 'Prettier', role: 'Code Formatting', category: 'devops', colorClass: 'text-pink-400' },
+  { name: 'VS Code', role: 'Dev Environment', category: 'devops', colorClass: 'text-sky-400' },
 ];

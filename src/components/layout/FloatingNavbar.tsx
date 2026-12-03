@@ -10,19 +10,23 @@ interface FloatingNavbarProps {
 
 const NAV_LINKS = [
   { id: 'identity', label: 'Identity' },
-  { id: 'overview', label: 'Overview' },
+  { id: 'ratings', label: 'Ratings' },
+  { id: 'achievements', label: 'Honors' },
   { id: 'ecosystems', label: 'Ecosystems' },
   { id: 'skills', label: 'Skills' },
-  { id: 'stats', label: 'Telemetry' },
 ];
 
 const MOBILE_LINKS = [
   { id: 'identity', label: 'Identity' },
-  { id: 'overview', label: 'Overview & About' },
+  { id: 'overview', label: 'Overview & Mission' },
+  { id: 'ratings', label: 'Competitive Ratings' },
+  { id: 'about', label: 'About Me' },
+  { id: 'achievements', label: 'Achievements & Honors' },
   { id: 'ecosystems', label: 'Ecosystems & Projects' },
   { id: 'skills', label: 'Skills & Concepts' },
   { id: 'techstack', label: 'Tech Stack Directory' },
   { id: 'stats', label: 'GitHub Telemetry' },
+  { id: 'philosophy', label: 'Philosophy & Ideology' },
   { id: 'contact', label: 'Transmission Channel' },
 ];
 
@@ -31,9 +35,13 @@ export function FloatingNavbar({ onOpenCommandPalette }: FloatingNavbarProps) {
   const { scrolled, activeSection } = useScrollProgress([
     'identity',
     'overview',
+    'ratings',
+    'about',
+    'achievements',
     'ecosystems',
     'skills',
     'stats',
+    'philosophy',
     'contact',
   ]);
 

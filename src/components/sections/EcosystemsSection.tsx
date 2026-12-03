@@ -61,7 +61,7 @@ export function EcosystemsSection({
       <div className="space-y-12">
         <div className="text-center max-w-3xl mx-auto space-y-2">
           <span className="text-xs font-mono tracking-widest text-[#38BDF8]">
-            03. Digital Infrastructure
+            05. Digital Infrastructure
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
             Platforms &amp; Ecosystems

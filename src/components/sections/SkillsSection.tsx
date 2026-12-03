@@ -1,15 +1,31 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
+  BarChart3,
   Binary,
-  Bot,
   BookOpen,
+  Bot,
+  Box,
+  Brain,
+  Cloud,
   CloudUpload,
   Code2,
   Cpu,
+  Database,
+  Eye,
   Gamepad2,
+  GitBranch,
+  Globe,
   Keyboard,
   Layers,
+  Layout,
+  Palette,
+  PenTool,
+  Server,
+  Sparkles,
+  Terminal,
+  Workflow,
+  Wrench,
 } from 'lucide-react';
 import {
   ADVANCED_CONCEPTS,
@@ -79,6 +95,53 @@ function ConceptIcon({ name }: { name: AdvancedConcept['iconName'] }) {
   }
 }
 
+function TechToolIcon({
+  tool,
+}: {
+  tool: (typeof TECH_STACK_ITEMS)[number];
+}) {
+  const n = tool.name.toLowerCase();
+  if (n.includes('figma') || n.includes('illustrator'))
+    return <PenTool className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('photoshop') || n.includes('canva'))
+    return <Palette className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('three') || n.includes('webgl'))
+    return <Box className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('gsap') || n.includes('p5'))
+    return <Sparkles className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('html') || n.includes('css') || n.includes('tailwind') || n.includes('bootstrap'))
+    return <Layout className="w-6 h-6" aria-hidden="true" />;
+  if (
+    n.includes('postgres') ||
+    n.includes('mysql') ||
+    n.includes('mongo') ||
+    n.includes('redis') ||
+    n.includes('sqlite')
+  )
+    return <Database className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('supabase') || n.includes('firebase') || n.includes('vercel'))
+    return <Cloud className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('fastapi') || n.includes('django') || n.includes('express') || n.includes('uvicorn') || n.includes('node'))
+    return <Server className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('vision') || n.includes('cocossd'))
+    return <Eye className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('matplotlib') || n.includes('pandas') || n.includes('numpy'))
+    return <BarChart3 className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('tensorflow') || n.includes('ml5') || n.includes('gemini') || n.includes('nlp') || n.includes('teachable'))
+    return <Brain className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('requests') || n.includes('beautifulsoup'))
+    return <Globe className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('github actions'))
+    return <Workflow className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('git'))
+    return <GitBranch className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('prettier') || n.includes('selenium'))
+    return <Wrench className="w-6 h-6" aria-hidden="true" />;
+  if (n.includes('vs code'))
+    return <Terminal className="w-6 h-6" aria-hidden="true" />;
+  return <Code2 className="w-6 h-6" aria-hidden="true" />;
+}
+
 function TechDirectoryCard({
   tool,
 }: {
@@ -102,7 +165,7 @@ function TechDirectoryCard({
       <div
         className={`relative z-10 w-8 h-8 mx-auto flex items-center justify-center ${tool.colorClass}`}
       >
-        <Code2 className="w-6 h-6" />
+        <TechToolIcon tool={tool} />
       </div>
       <div className="relative z-10 text-sm font-bold text-white">
         {tool.name}
@@ -132,7 +195,7 @@ export function SkillsSection() {
         <div className="space-y-10">
           <div className="text-center max-w-3xl mx-auto space-y-2">
             <span className="text-xs font-mono tracking-widest text-[#38BDF8]">
-              05. Core Competencies
+              06. Core Competencies
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
               Skills Breakdown
@@ -221,7 +284,7 @@ export function SkillsSection() {
         <div className="space-y-10">
           <div className="text-center max-w-3xl mx-auto space-y-2">
             <span className="text-xs font-mono tracking-widest text-[#A855F7]">
-              06. Specialized Methodologies
+              07. Specialized Methodologies
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
               Advanced Concepts
@@ -273,7 +336,7 @@ export function SkillsSection() {
         <div className="space-y-8">
           <div className="text-center max-w-3xl mx-auto space-y-2">
             <span className="text-xs font-mono tracking-widest text-[#38BDF8]">
-              07. Interactive Directory
+              08. Interactive Directory
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight">
               Tech Stack Showcase

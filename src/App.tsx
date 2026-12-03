@@ -3,9 +3,13 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Footer } from './components/layout/Footer';
 import { FloatingNavbar } from './components/layout/FloatingNavbar';
+import { AboutSection } from './components/sections/AboutSection';
+import { AchievementsSection } from './components/sections/AchievementsSection';
 import { ContactSection } from './components/sections/ContactSection';
 import { EcosystemsSection } from './components/sections/EcosystemsSection';
 import { HeroSection } from './components/sections/HeroSection';
+import { PhilosophySection } from './components/sections/PhilosophySection';
+import { RatingsSection } from './components/sections/RatingsSection';
 import { SkillsSection } from './components/sections/SkillsSection';
 import { SummarySection } from './components/sections/SummarySection';
 import { TelemetrySection } from './components/sections/TelemetrySection';
@@ -120,9 +124,13 @@ export function App() {
         <HeroSection />
         <DomainMarquee />
         <SummarySection />
+        <RatingsSection />
+        <AboutSection />
+        <AchievementsSection />
         <EcosystemsSection onSelectEcosystem={setSelectedEcosystem} />
         <SkillsSection />
         <TelemetrySection />
+        <PhilosophySection />
         <ContactSection />
       </main>
 

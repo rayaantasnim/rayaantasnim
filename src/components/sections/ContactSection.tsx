@@ -121,7 +121,7 @@ export function ContactSection() {
         <div className="relative z-10 grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
           <div className="space-y-6">
             <span className="text-xs font-mono tracking-widest text-[#38BDF8]">
-              09. Transmission Channel
+              11. Transmission Channel
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
               Let&apos;s Architect the Future Together

@@ -4,11 +4,14 @@ import { useScrollProgress } from '../../hooks/useScrollProgress';
 const DOCK_SECTIONS = [
   { id: 'identity', label: 'Identity' },
   { id: 'overview', label: 'Overview' },
-  { id: 'ecosystems', label: 'Ecosystems' },
+  { id: 'ratings', label: 'Ratings' },
   { id: 'about', label: 'About' },
+  { id: 'achievements', label: 'Honors' },
+  { id: 'ecosystems', label: 'Ecosystems' },
   { id: 'skills', label: 'Skills' },
   { id: 'techstack', label: 'Tech Stack' },
   { id: 'stats', label: 'Telemetry' },
+  { id: 'philosophy', label: 'Philosophy' },
   { id: 'contact', label: 'Contact' },
 ];
 
