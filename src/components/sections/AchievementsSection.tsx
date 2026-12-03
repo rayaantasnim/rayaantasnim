@@ -157,7 +157,7 @@ export function AchievementsSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.1 }}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch"
+          className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch"
         >
           {ACHIEVEMENTS.map((item) => (
             <motion.div
@@ -168,12 +168,13 @@ export function AchievementsSection() {
               <TiltBentoCard
                 accentHex={item.accentHex}
                 enableTilt={false}
-                innerClassName="p-6 flex flex-col justify-between gap-5"
+                className="h-full"
+                innerClassName="p-6 sm:p-7 flex flex-col justify-between gap-5 min-w-0"
               >
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between gap-2">
+                <div className="space-y-4 min-w-0">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <div
-                      className={`p-2.5 rounded-xl border ${item.toneClass}`}
+                      className={`p-2.5 rounded-xl border shrink-0 ${item.toneClass}`}
                     >
                       <AchievementIcon icon={item.icon} />
                     </div>
@@ -182,14 +183,14 @@ export function AchievementsSection() {
                     </span>
                   </div>
 
-                  <h3 className="text-base font-bold text-white leading-snug">
+                  <h3 className="text-base sm:text-lg font-bold text-white leading-snug">
                     {item.title}
                   </h3>
                 </div>
 
-                <div className="pt-3 border-t border-white/8">
+                <div className="pt-4 border-t border-white/8 min-w-0">
                   <p
-                    className="text-xs font-mono leading-relaxed"
+                    className="text-xs sm:text-sm font-mono leading-relaxed break-words"
                     style={{ color: item.accentHex }}
                   >
                     {item.recognition}
