@@ -24,15 +24,22 @@
 <br /><br />
 
 <!-- Social & Live GitHub Badges -->
+<br>
 <p>
   <a href="mailto:rayaantasnim@gmail.com">
     <img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=0B0F17" alt="Email" />
   </a>
+
   <a href="https://rayaantasnim.github.io/Rayaan-Tasnim/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-A855F7?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Website" />
+    <img src="https://img.shields.io/badge/Portfolio-A855F7?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio" />
   </a>
+
   <a href="https://github.com/rayaantasnim" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-10B981?style=for-the-badge&logo=github&logoColor=0B0F17" alt="GitHub" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/rayaan-tasnim/" target="_blank">
+    <img src="https://img.shields.io/badge/%F0%9F%92%BC_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
   </a>
 </p>
 
@@ -54,16 +61,16 @@
 
 ## 🧬 Identity & Mission
 
-| Attribute | Details |
-| :--- | :--- |
-| **Age** | 13 Years Old |
-| **Location** | Mymensingh, Bangladesh |
-| **Competitive Rating** | Codeforces `1655` |
-| **Academic Milestone** | 57th on National Merit List (Cadet College) |
-| **Core Mission** | Blending **science, creativity, and faith** into innovations that inspire humanity |
-| **Core Vision** | Engineering **sovereign ecosystems** where mathematics, programming, and innovation converge into a global digital empire |
+| Attribute              | Details                                                                                                                   |
+| :--------------------- | :------------------------------------------------------------------------------------------------------------------------ |
+| **Age**                | 13 Years Old                                                                                                              |
+| **Location**           | Mymensingh, Bangladesh                                                                                                    |
+| **Competitive Rating** | Codeforces `1655`                                                                                                         |
+| **Academic Milestone** | 57th on National Merit List (Cadet College)                                                                               |
+| **Core Mission**       | Blending **science, creativity, and faith** into innovations that inspire humanity                                        |
+| **Core Vision**        | Engineering **sovereign ecosystems** where mathematics, programming, and innovation converge into a global digital empire |
 
-> *"More than what you imagine."* — **Inspiring Trust Through Innovation**
+> _"More than what you imagine."_ — **Inspiring Trust Through Innovation**
 
 <a href="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" target="_blank">
   <img align="right" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="240" alt="Developer Coding Animation">
@@ -120,13 +127,13 @@
 
 <br />
 
-| Ecosystem | Role & Architecture | Key Highlights |
-| :--- | :--- | :--- |
-| **⚡ Arithmo Edge** | Globally federated competitive mathematics colosseum | • Real-time **ELO matchmaking** across 5 Core Arenas & **1v1 Bullet Blitz**<br>• Live Codeforces-style rated contests & post-contest **peer-hacking**<br>• **42 hybrid AI engines** for symbolic verification across **14 federated portals** |
-| **🏔️ IDAI Universe** | Sovereign digital mothership & distributed systems empire | • Rooted across Antarctica's 1,42,00,000 km² conceptual terrain<br>• Distributed state machines, serverless execution & cognitive pipelines<br>• Zero-trust cloud synchronization & unified persistence control |
-| **⚡ Olympiad Edge** | Sub-2ms request orchestration & contest routing layer | • **Amethyst** (L7 load balancing), **Sapphire** (sandbox dispatching)<br>• **Aquamarine** (Raft consensus), **Emerald** (zero-trust mTLS firewall)<br>• **Ruby** (telemetry streams) & **Topaz** (FPGA/GPU verification) |
-| **🧮 PrimeFactor.app** | Zero-server-overhead prime & math training lab | • Timed **10-question drills** with strict countdowns<br>• Client-side **Miller-Rabin** & **Pollard's Rho** via ECMAScript Modules<br>• Tracks ELO ratings, latency & unlocks *Grandmaster* / *Sub-Second Lightning* |
-| **🌿 Plantipedia (v5.2)** | Digital botanical encyclopedia & open flora archive | • **Autonomous Gardening AI** & **99% accuracy** Botanical Akinator<br>• **16M+ flora records**, offline-first PWA (50 monographs) & split comparison<br>• Live **Wikimedia & GBIF** pipeline; open-source with zero paywalls |
+| Ecosystem                 | Role & Architecture                                       | Key Highlights                                                                                                                                                                                                                                |
+| :------------------------ | :-------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **⚡ Arithmo Edge**       | Globally federated competitive mathematics colosseum      | • Real-time **ELO matchmaking** across 5 Core Arenas & **1v1 Bullet Blitz**<br>• Live Codeforces-style rated contests & post-contest **peer-hacking**<br>• **42 hybrid AI engines** for symbolic verification across **14 federated portals** |
+| **🏔️ IDAI Universe**      | Sovereign digital mothership & distributed systems empire | • Rooted across Antarctica's 1,42,00,000 km² conceptual terrain<br>• Distributed state machines, serverless execution & cognitive pipelines<br>• Zero-trust cloud synchronization & unified persistence control                               |
+| **⚡ Olympiad Edge**      | Sub-2ms request orchestration & contest routing layer     | • **Amethyst** (L7 load balancing), **Sapphire** (sandbox dispatching)<br>• **Aquamarine** (Raft consensus), **Emerald** (zero-trust mTLS firewall)<br>• **Ruby** (telemetry streams) & **Topaz** (FPGA/GPU verification)                     |
+| **🧮 PrimeFactor.app**    | Zero-server-overhead prime & math training lab            | • Timed **10-question drills** with strict countdowns<br>• Client-side **Miller-Rabin** & **Pollard's Rho** via ECMAScript Modules<br>• Tracks ELO ratings, latency & unlocks _Grandmaster_ / _Sub-Second Lightning_                          |
+| **🌿 Plantipedia (v5.2)** | Digital botanical encyclopedia & open flora archive       | • **Autonomous Gardening AI** & **99% accuracy** Botanical Akinator<br>• **16M+ flora records**, offline-first PWA (50 monographs) & split comparison<br>• Live **Wikimedia & GBIF** pipeline; open-source with zero paywalls                 |
 
 </details>
 
@@ -217,13 +224,13 @@
 - **AI, Browser ML & Scraping:** Voice recognition, speech synthesis, Teachable Machine, CocoSSD, NLP, computer vision, ML5.js, TensorFlow.js client-side inference, Selenium, Requests, Beautiful Soup (BS4), Pandas, NumPy, and Matplotlib.
 - **Design & Workflow:** Figma, Photoshop, Illustrator, Canva, Git, GitHub Actions, Prettier, and touch typing fluency.
 - **Advanced Concepts:**
-  - *Micro-Interactive Front-End Architecture:* Responsive UIs with fluid motion, WebGL visuals, and modular components.
-  - *Gamified State Engineering:* Deterministic state machines with event-driven reward loops.
-  - *Quantum-Scale JS Data Manipulation:* High-throughput client-side filtering and aggregation without DOM bottlenecks.
-  - *Applied Prompt Engineering & Generative AI Synergy:* Contextual LLM chains and automated AI workflows.
-  - *Dynamic Full-Stack Ideation & Cloud Deployment:* End-to-end cloud delivery across front-end, APIs, and databases.
-  - *Immersive Narrative Lore Crafting:* Multi-layered universe mythologies and interactive storytelling systems.
-  - *Algorithmic Math Olympiad Logical Architecture:* Optimization logic, discrete proofs, and Olympiad problem-solving patterns.
+  - _Micro-Interactive Front-End Architecture:_ Responsive UIs with fluid motion, WebGL visuals, and modular components.
+  - _Gamified State Engineering:_ Deterministic state machines with event-driven reward loops.
+  - _Quantum-Scale JS Data Manipulation:_ High-throughput client-side filtering and aggregation without DOM bottlenecks.
+  - _Applied Prompt Engineering & Generative AI Synergy:_ Contextual LLM chains and automated AI workflows.
+  - _Dynamic Full-Stack Ideation & Cloud Deployment:_ End-to-end cloud delivery across front-end, APIs, and databases.
+  - _Immersive Narrative Lore Crafting:_ Multi-layered universe mythologies and interactive storytelling systems.
+  - _Algorithmic Math Olympiad Logical Architecture:_ Optimization logic, discrete proofs, and Olympiad problem-solving patterns.
 
 </details>
 
@@ -287,7 +294,5 @@
 </p>
 
 <br />
-
-
 
 </div>
