@@ -78,13 +78,13 @@ export function EcosystemsSection({
           style={spotlightStyle}
           className="spotlight-card obsidian-glass rounded-3xl p-6 sm:p-8 grid lg:grid-cols-12 gap-6 items-center overflow-hidden"
         >
-          <div className="relative z-10 lg:col-span-5 h-64 sm:h-80 w-full rounded-2xl bg-[#05070D]/90 border border-white/8 overflow-hidden">
+          <div className="relative z-10 lg:col-span-5 h-72 sm:h-80 lg:h-[340px] w-full rounded-2xl bg-[#05070D]/90 border border-white/8 overflow-hidden">
             <EcosystemNodeVisualizer
               activeId={focusedEcosystem.id}
               accentHex={focusedEcosystem.accentHex}
             />
             <div className="pointer-events-none absolute bottom-3 left-3 right-3 flex items-center justify-between text-[11px] font-mono text-slate-400 px-3 py-1.5 rounded-lg bg-[#05070D]/80 border border-white/8">
-              <span>3D Icosahedron Node Core</span>
+              <span>Quantum Geodesic Core</span>
               <span style={{ color: focusedEcosystem.accentHex }}>
                 Drag to inspect
               </span>

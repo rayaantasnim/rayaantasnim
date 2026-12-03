@@ -133,13 +133,13 @@ export function SummarySection() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.15 }}
-            className="grid lg:grid-cols-3 gap-6 sm:gap-8"
+            className="grid lg:grid-cols-3 gap-6 sm:gap-8 items-stretch"
           >
-            <motion.div variants={cardVariants} className="lg:col-span-2">
+            <motion.div variants={cardVariants} className="lg:col-span-2 h-full">
               <TiltBentoCard
                 accentHex="#38BDF8"
                 enableTilt={false}
-                innerClassName="p-7 sm:p-8 space-y-6"
+                innerClassName="p-7 sm:p-8 flex flex-col justify-start gap-6"
               >
                 <h3 className="text-xl font-bold text-white flex items-center gap-2.5">
                   <Activity className="w-5 h-5 text-[#38BDF8]" />
@@ -165,14 +165,14 @@ export function SummarySection() {
               </TiltBentoCard>
             </motion.div>
 
-            <motion.div variants={cardVariants}>
+            <motion.div variants={cardVariants} className="h-full">
               <TiltBentoCard
                 accentHex="#10B981"
                 enableTilt={false}
-                innerClassName="p-7 sm:p-8 flex flex-col justify-between space-y-6"
+                innerClassName="p-7 sm:p-8 flex flex-col justify-between gap-6"
               >
-                <div>
-                  <h3 className="text-xl font-bold text-white flex items-center gap-2.5 mb-5">
+                <div className="space-y-5">
+                  <h3 className="text-xl font-bold text-white flex items-center gap-2.5">
                     <Sparkles className="w-5 h-5 text-amber-400" />
                     <span>Personal Highlights</span>
                   </h3>
@@ -189,11 +189,11 @@ export function SummarySection() {
                             <Keyboard className="w-4 h-4" />
                           )}
                         </div>
-                        <div>
-                          <span className="font-semibold text-white">
+                        <div className="min-w-0">
+                          <span className="font-semibold text-white block">
                             {item.title}
                           </span>
-                          <p className="text-xs text-slate-400 mt-0.5">
+                          <p className="text-xs text-slate-400 mt-1 leading-relaxed">
                             {item.detail}
                           </p>
                         </div>
@@ -202,11 +202,11 @@ export function SummarySection() {
                   </ul>
                 </div>
 
-                <div className="p-4 rounded-xl bg-[#38BDF8]/10 border border-[#38BDF8]/20 text-center">
-                  <span className="text-xs font-mono text-[#38BDF8]">
+                <div className="mt-2 p-4 rounded-xl bg-[#38BDF8]/10 border border-[#38BDF8]/20 text-center shrink-0">
+                  <p className="text-xs font-mono text-[#38BDF8] leading-relaxed">
                     Ask me about competitive programming, web development, or MIT
                     dreams!
-                  </span>
+                  </p>
                 </div>
               </TiltBentoCard>
             </motion.div>

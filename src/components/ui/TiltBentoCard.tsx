@@ -53,7 +53,7 @@ export function TiltBentoCard({
   } as CSSProperties;
 
   return (
-    <div className={`perspective-card ${className}`}>
+    <div className={`perspective-card h-full ${className}`}>
       <motion.div
         ref={cardRef}
         onMouseMove={handleMouseMove}
@@ -63,9 +63,9 @@ export function TiltBentoCard({
             ? { ...spotlightStyle, rotateX: springRotateX, rotateY: springRotateY }
             : spotlightStyle
         }
-        className={`spotlight-card relative h-full rounded-2xl bg-[#0B0F19]/90 border border-white/8 hover:border-white/20 transition-colors overflow-hidden shadow-[0_24px_60px_-20px_rgba(0,0,0,0.85)] ${innerClassName}`}
+        className="spotlight-card relative h-full rounded-2xl bg-[#0B0F19]/90 border border-white/8 hover:border-white/20 transition-colors overflow-hidden shadow-[0_24px_60px_-20px_rgba(0,0,0,0.85)]"
       >
-        <div className="relative z-10 h-full flex flex-col justify-between">
+        <div className={`relative z-10 h-full ${innerClassName}`}>
           {children}
         </div>
       </motion.div>
