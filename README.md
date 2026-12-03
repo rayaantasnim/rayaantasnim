@@ -1,6 +1,5 @@
 <div align="center">
 <!-- Custom Animated Quantum Hero Banner -->
-
 <img src="public/assets/branding/taglines.svg" alt="System Telemetry Bar" width="100%" />
 
 <img src="public/assets/branding/banner.svg" alt="Rayaan Tasnim Quantum Banner" width="100%" />

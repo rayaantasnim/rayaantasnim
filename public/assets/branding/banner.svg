@@ -1,131 +1,257 @@
-<svg width="1100" height="440" viewBox="0 0 1100 440" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="100%" height="100%" role="img" aria-label="Animated Developer Skills and Milestones Bento Dashboard">
   <defs>
-    <!-- Cyberpunk Space Gradient -->
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="50%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#1E1B4B"/>
-    </linearGradient>
     
-    <!-- Neon Accent Gradient -->
-    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#A855F7"/>
-      <stop offset="100%" stop-color="#10B981"/>
+    <linearGradient id="bg-navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#0D1529" />
+      <stop offset="100%" stop-color="#080D1A" />
     </linearGradient>
 
-    <!-- Glow Filter -->
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="25" result="blur"/>
-      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-purple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="bento-glass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131E36" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#0C1426" stop-opacity="0.86" />
+    </linearGradient>
+
+    
+    <linearGradient id="hex-outer-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+
+    <linearGradient id="hex-inner-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.93" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.97" />
+    </linearGradient>
+
+    <linearGradient id="rating-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="50%" stop-color="#E9D5FF" />
+      <stop offset="100%" stop-color="#6EE7B7" />
+    </linearGradient>
+
+    
+    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.75" stroke-opacity="0.45" />
+    </pattern>
+
+    
+    <filter id="neon-glow-cyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
     </filter>
 
-    <!-- Grid Pattern -->
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38BDF8" stroke-width="0.5" stroke-opacity="0.08"/>
-    </pattern>
+    <filter id="neon-glow-soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
 
-  <!-- Main Card Frame -->
-  <rect width="1100" height="420" rx="18" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="2"/>
-  <rect width="1100" height="420" rx="18" fill="url(#grid)"/>
+  
+  <rect x="0" y="0" width="1200" height="460" rx="22" fill="url(#bg-navy)" />
+  <rect x="0" y="0" width="1200" height="460" rx="22" fill="url(#grid-pattern)" />
+  <rect x="1" y="1" width="1198" height="458" rx="21" fill="none" stroke="#1E293B" stroke-width="1.2" />
 
-  <!-- Ambient Neon Orbs -->
-  <circle cx="220" cy="90" r="80" fill="#38BDF8" opacity="0.12" filter="url(#glow)"/>
-  <circle cx="920" cy="310" r="110" fill="#A855F7" opacity="0.15" filter="url(#glow)"/>
-  <circle cx="880" cy="110" r="70" fill="#10B981" opacity="0.12" filter="url(#glow)"/>
+  
+  <circle cx="230" cy="110" r="165" fill="url(#glow-cyan)" />
+  <circle cx="965" cy="320" r="190" fill="url(#glow-purple)" />
+  <circle cx="930" cy="120" r="130" fill="url(#glow-emerald)" />
 
-  <!-- Top Terminal Bar -->
-  <rect x="35" y="25" width="330" height="32" rx="16" fill="#0B1120" stroke="#334155" stroke-width="1"/>
-  <circle cx="55" cy="41" r="5" fill="#EF4444"/>
-  <circle cx="72" cy="41" r="5" fill="#F59E0B"/>
-  <circle cx="89" cy="41" r="5" fill="#10B981"/>
-  <text x="110" y="45" fill="#94A3B8" font-family="monospace" font-size="13" font-weight="bold">whoami@rayaantasnim ~</text>
-  <rect x="288" y="33" width="8" height="16" fill="#38BDF8">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-  </rect>
+  
 
-  <!-- Top Right Floating Status -->
-  <text x="1060" y="45" text-anchor="end" fill="#38BDF8" font-family="monospace" font-size="13" font-weight="bold" letter-spacing="2">
-    IDAI UNIVERSE • COMPETITIVE ARCHITECTURE
-  </text>
+  
+  <g transform="translate(28, 28)">
+    <rect x="0" y="0" width="396" height="192" rx="16" fill="url(#bento-glass)" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.2" />
+    <line x1="20" y1="0" x2="120" y2="0" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-cyan)" />
 
-  <!-- Hero Name & Subtitle -->
-  <text x="38" y="125" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">
-    Rayaan Tasnim
-  </text>
-  <text x="40" y="162" fill="#38BDF8" font-family="monospace" font-size="18" font-weight="bold">
-    |&gt; Full-Stack Prodigy • Mathematical &amp; Systems Architect
-  </text>
+    <circle cx="24" cy="28" r="4" fill="#38BDF8" />
+    <text x="36" y="32" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2">TECH STACK</text>
+    <text x="374" y="32" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">05</text>
 
-  <!-- Tagline Box -->
-  <rect x="38" y="182" width="490" height="34" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
-  <text x="54" y="204" fill="#CBD5E1" font-family="monospace" font-size="13">
-    “More than what you imagine.” — Inspiring Trust Through Innovation
-  </text>
-
-  <!-- Mini Tech Pills -->
-  <g font-family="monospace" font-size="11" font-weight="bold">
-    <rect x="38" y="230" width="60" height="22" rx="11" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
-    <text x="68" y="245" text-anchor="middle" fill="#38BDF8">C++</text>
-
-    <rect x="106" y="230" width="75" height="22" rx="11" fill="#1E293B" stroke="#A855F7" stroke-width="1"/>
-    <text x="143" y="245" text-anchor="middle" fill="#E9D5FF">Python</text>
-
-    <rect x="189" y="230" width="95" height="22" rx="11" fill="#1E293B" stroke="#10B981" stroke-width="1"/>
-    <text x="236" y="245" text-anchor="middle" fill="#A7F3D0">TypeScript</text>
-
-    <rect x="292" y="230" width="80" height="22" rx="11" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
-    <text x="332" y="245" text-anchor="middle" fill="#38BDF8">Next.js</text>
-
-    <rect x="380" y="230" width="95" height="22" rx="11" fill="#1E293B" stroke="#F59E0B" stroke-width="1"/>
-    <text x="427" y="245" text-anchor="middle" fill="#FDE68A">CF: 1655</text>
-  </g>
-
-  <!-- Code Snippet Window (Bottom Left) -->
-  <rect x="38" y="268" width="520" height="132" rx="12" fill="#060911" stroke="#334155" stroke-width="1.5"/>
-  <circle cx="56" cy="284" r="4" fill="#EF4444"/>
-  <circle cx="70" cy="284" r="4" fill="#F59E0B"/>
-  <circle cx="84" cy="284" r="4" fill="#10B981"/>
-  <text x="540" y="288" text-anchor="end" fill="#64748B" font-family="monospace" font-size="11">architect.cpp</text>
-
-  <g font-family="monospace" font-size="12.5">
-    <text x="54" y="312" fill="#C084FC">struct <tspan fill="#38BDF8">RayaanTasnim</tspan> <tspan fill="#94A3B8">{</tspan></text>
-    <text x="72" y="332" fill="#94A3B8">int age = <tspan fill="#F59E0B">13</tspan>; string city = <tspan fill="#34D399">"Mymensingh, BD"</tspan>;</text>
-    <text x="72" y="352" fill="#94A3B8">vector&lt;string&gt; core = <tspan fill="#34D399">{"IDAI Universe", "Olympiad Edge"}</tspan>;</text>
-    <text x="72" y="372" fill="#94A3B8">string target = <tspan fill="#34D399">"IOI • MIT • NASA JPL"</tspan>;</text>
-    <text x="54" y="390" fill="#94A3B8">};</text>
-  </g>
-
-  <!-- Right Side: Futuristic Quantum Core Graphic -->
-  <g transform="translate(830, 210)">
-    <!-- Outer Rotating Orbit -->
-    <circle cx="0" cy="0" r="145" fill="none" stroke="url(#neonGrad)" stroke-width="1.5" stroke-dasharray="14 8" opacity="0.7">
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite"/>
-    </circle>
-    <!-- Middle Counter-Rotating Orbit -->
-    <circle cx="0" cy="0" r="110" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="40 15 5 15" opacity="0.85">
-      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
-    </circle>
-    <!-- Inner Hexagon Core -->
-    <polygon points="0,-72 62,-36 62,36 0,72 -62,36 -62,-36" fill="#0F172A" stroke="#A855F7" stroke-width="2.5"/>
-    <polygon points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26" fill="#1E1B4B" stroke="#10B981" stroke-width="1.5"/>
     
-    <!-- Center Emblem Text -->
-    <text x="0" y="-6" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="22" font-weight="900" letter-spacing="2">IDAI</text>
-    <text x="0" y="16" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="3">NEXUS</text>
-    <text x="0" y="34" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="10">v5.2 ACTIVE</text>
+    <g transform="translate(20, 56)">
+      <rect x="0" y="0" width="84" height="38" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2" />
+      <circle cx="16" cy="19" r="3.5" fill="#38BDF8" />
+      <text x="27" y="23.5" fill="#E0F2FE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">C++</text>
+    </g>
 
-    <!-- Orbiting Satellite Nodes -->
-    <circle cx="145" cy="0" r="6" fill="#38BDF8">
-      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="-110" cy="0" r="5" fill="#10B981">
-      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="18s" repeatCount="indefinite"/>
-    </circle>
+    
+    <g transform="translate(114, 56)">
+      <rect x="0" y="0" width="104" height="38" rx="10" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.6" stroke-width="1.2" />
+      <circle cx="16" cy="19" r="3.5" fill="#FBBF24" />
+      <text x="27" y="23.5" fill="#FEF3C7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">Python</text>
+    </g>
+
+    
+    <g transform="translate(228, 56)">
+      <rect x="0" y="0" width="146" height="38" rx="10" fill="#0F172A" stroke="#60A5FA" stroke-opacity="0.6" stroke-width="1.2" />
+      <circle cx="16" cy="19" r="3.5" fill="#60A5FA" />
+      <text x="27" y="23.5" fill="#DBEAFE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">TypeScript</text>
+    </g>
+
+    
+    <g transform="translate(20, 108)">
+      <rect x="0" y="0" width="114" height="38" rx="10" fill="#0F172A" stroke="#C084FC" stroke-opacity="0.6" stroke-width="1.2" />
+      <circle cx="16" cy="19" r="3.5" fill="#C084FC" />
+      <text x="27" y="23.5" fill="#F3E8FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">Next.js</text>
+    </g>
+
+    
+    <g transform="translate(144, 108)">
+      <rect x="0" y="0" width="96" height="38" rx="10" fill="#0F172A" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.2" />
+      <circle cx="16" cy="19" r="3.5" fill="#34D399" />
+      <text x="27" y="23.5" fill="#D1FAE5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">Linux</text>
+    </g>
+
+    <text x="20" y="172" fill="#64748B" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">Systems, competitive tooling &amp; modern web stack</text>
   </g>
 
-  <!-- Hanging Lanyard Strap Extension at Bottom Center -->
-  <rect x="536" y="385" width="28" height="55" rx="4" fill="url(#neonGrad)"/>
-  <text x="550" y="412" fill="#070B14" font-family="monospace" font-size="8" font-weight="900" transform="rotate(90 550 412)" text-anchor="middle">IDAI</text>
+  
+  <g transform="translate(438, 28)">
+    <rect x="0" y="0" width="338" height="192" rx="16" fill="url(#bento-glass)" stroke="#A855F7" stroke-opacity="0.32" stroke-width="1.2" />
+    <line x1="20" y1="0" x2="112" y2="0" stroke="#A855F7" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-cyan)" />
+
+    <circle cx="24" cy="28" r="4" fill="#A855F7" />
+    <text x="36" y="32" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2">CORE FOCUS</text>
+    <text x="316" y="32" text-anchor="end" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">04</text>
+
+    
+    <g transform="translate(20, 56)">
+      <rect x="0" y="0" width="126" height="36" rx="18" fill="#1E1B4B" fill-opacity="0.75" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1" />
+      <text x="63" y="22.5" text-anchor="middle" fill="#E0E7FF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600">Algorithms</text>
+    </g>
+
+    
+    <g transform="translate(154, 56)">
+      <rect x="0" y="0" width="164" height="36" rx="18" fill="#0F172A" fill-opacity="0.85" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1" />
+      <text x="82" y="22.5" text-anchor="middle" fill="#CFFAFE" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600">Data Structures</text>
+    </g>
+
+    
+    <g transform="translate(20, 104)">
+      <rect x="0" y="0" width="194" height="36" rx="18" fill="#0F172A" fill-opacity="0.85" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1" />
+      <text x="97" y="22.5" text-anchor="middle" fill="#F3E8FF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600">Systems Architecture</text>
+    </g>
+
+    
+    <g transform="translate(222, 104)">
+      <rect x="0" y="0" width="96" height="36" rx="18" fill="#064E3B" fill-opacity="0.45" stroke="#34D399" stroke-opacity="0.55" stroke-width="1" />
+      <text x="48" y="22.5" text-anchor="middle" fill="#D1FAE5" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600">Math</text>
+    </g>
+
+    <text x="20" y="172" fill="#64748B" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">First-principles problem solving &amp; scalable design</text>
+  </g>
+
+  
+  <g transform="translate(28, 236)">
+    <rect x="0" y="0" width="748" height="196" rx="16" fill="url(#bento-glass)" stroke="#10B981" stroke-opacity="0.3" stroke-width="1.2" />
+    <line x1="20" y1="0" x2="145" y2="0" stroke="#10B981" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-cyan)" />
+
+    <circle cx="24" cy="28" r="4" fill="#10B981" />
+    <text x="36" y="32" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2">TARGET MILESTONES</text>
+    <text x="726" y="32" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">ROADMAP</text>
+
+    <line x1="120" y1="112" x2="628" y2="112" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 5" />
+
+    
+    <g transform="translate(20, 56)">
+      <rect x="0" y="0" width="224" height="114" rx="14" fill="#0B1324" stroke="#FBBF24" stroke-opacity="0.5" stroke-width="1.2" />
+      <text x="18" y="34" font-size="22">🥇</text>
+      <text x="50" y="28" fill="#FDE68A" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">IOI Gold Medal</text>
+      <text x="50" y="45" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">OLYMPIAD INFORMATICS</text>
+      <line x1="18" y1="62" x2="206" y2="62" stroke="#1E293B" stroke-width="1" />
+      <text x="18" y="84" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">Peak algorithmic mastery &amp;</text>
+      <text x="18" y="100" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">contest precision under pressure</text>
+    </g>
+
+    
+    <g transform="translate(262, 56)">
+      <rect x="0" y="0" width="224" height="114" rx="14" fill="#0B1324" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2" />
+      <text x="18" y="34" font-size="22">🎓</text>
+      <text x="50" y="28" fill="#BAE6FD" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">MIT</text>
+      <text x="50" y="45" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">COMPUTING &amp; RESEARCH</text>
+      <line x1="18" y1="62" x2="206" y2="62" stroke="#1E293B" stroke-width="1" />
+      <text x="18" y="84" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">Deep theoretical foundations,</text>
+      <text x="18" y="100" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">AI systems &amp; frontier labs</text>
+    </g>
+
+    
+    <g transform="translate(504, 56)">
+      <rect x="0" y="0" width="224" height="114" rx="14" fill="#0B1324" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1.2" />
+      <text x="18" y="34" font-size="22">🚀</text>
+      <text x="50" y="28" fill="#E9D5FF" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">NASA JPL</text>
+      <text x="50" y="45" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">MISSION-CRITICAL SYSTEMS</text>
+      <line x1="18" y1="62" x2="206" y2="62" stroke="#1E293B" stroke-width="1" />
+      <text x="18" y="84" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">Autonomous space engineering</text>
+      <text x="18" y="100" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="11.5">&amp; high-reliability software</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(985, 230)">
+    
+    <circle cx="0" cy="0" r="130" fill="url(#glow-purple)" filter="url(#neon-glow-soft)" />
+
+    
+    <g>
+      <circle cx="0" cy="0" r="166" fill="none" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="10 8" />
+      <circle cx="-166" cy="0" r="5" fill="#34D399" filter="url(#neon-glow-cyan)" />
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite" />
+    </g>
+
+    
+    <g>
+      <circle cx="0" cy="0" r="142" fill="none" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.8" stroke-dasharray="78 18 14 18" />
+      <circle cx="142" cy="0" r="5.5" fill="#38BDF8" filter="url(#neon-glow-cyan)" />
+      <circle cx="0" cy="-142" r="3.5" fill="#A855F7" />
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="24s" repeatCount="indefinite" />
+    </g>
+
+    
+    <g>
+      <circle cx="0" cy="0" r="122" fill="none" stroke="#34D399" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="4 7" />
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="48s" repeatCount="indefinite" />
+    </g>
+
+    
+    <polygon points="0,-104 90,-52 90,52 0,104 -90,52 -90,-52" fill="url(#hex-inner-grad)" />
+
+    
+    <g>
+      <polygon points="0,-104 90,-52 90,52 0,104 -90,52 -90,-52" fill="none" stroke="url(#hex-outer-grad)" stroke-width="3" filter="url(#neon-glow-cyan)" />
+      <polygon points="0,-90 78,-45 78,45 0,90 -78,45 -78,-45" fill="none" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="28 10" />
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="28s" repeatCount="indefinite" />
+    </g>
+
+    
+    <text x="0" y="-38" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2.6">CODEFORCES</text>
+
+    <line x1="-34" y1="-25" x2="34" y2="-25" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1" />
+
+    <text x="0" y="16" text-anchor="middle" fill="url(#rating-grad)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="44" font-weight="800" letter-spacing="1.5" filter="url(#neon-glow-cyan)">1655</text>
+
+    <text x="0" y="46" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="2">COMPETITIVE EDGE</text>
+  </g>
 </svg>
