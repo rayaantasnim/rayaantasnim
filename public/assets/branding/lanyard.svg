@@ -125,7 +125,7 @@
 
     
     <clipPath id="lanyardClip">
-      <rect x="-26" y="-212" width="52" height="214" />
+      <rect x="-26" y="-212" width="52" height="212" />
     </clipPath>
 
     
@@ -139,28 +139,28 @@
   </defs>
 
   <style>
-    /* Primary pendulum swing anchored at top center of the lanyard (320, 0) */
+    /* Speedy pendulum swing anchored flush at top center of the lanyard (320, 0) */
     .pendulum-assembly {
       transform-origin: 320px 0px;
-      animation: pendulumSway 7.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+      animation: pendulumSway 2.25s cubic-bezier(0.42, 0, 0.58, 1) infinite;
     }
 
     @keyframes pendulumSway {
-      0%, 100% { transform: rotate(-3.1deg); }
-      50%      { transform: rotate(3.1deg); }
+      0%, 100% { transform: rotate(-4.2deg); }
+      50%      { transform: rotate(4.2deg); }
     }
 
-    /* Secondary slight lag &amp; gentle vertical gravity bob on the card body below the clip */
+    /* Secondary slight lag &amp; gentle vertical gravity bob anchored right at the clip hook (320, 245.5) */
     .card-hang-lag {
-      transform-origin: 320px 223px;
-      animation: cardHangLag 7.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+      transform-origin: 320px 245.5px;
+      animation: cardHangLag 2.25s cubic-bezier(0.42, 0, 0.58, 1) infinite;
     }
 
     @keyframes cardHangLag {
-      0%, 100% { transform: rotate(1.1deg) translateY(0px); }
-      25%      { transform: rotate(0deg) translateY(1.8px); }
-      50%      { transform: rotate(-1.1deg) translateY(0px); }
-      75%      { transform: rotate(0deg) translateY(1.8px); }
+      0%, 100% { transform: rotate(1.5deg) translateY(0px); }
+      25%      { transform: rotate(0deg) translateY(2.2px); }
+      50%      { transform: rotate(-1.5deg) translateY(0px); }
+      75%      { transform: rotate(0deg) translateY(2.2px); }
     }
 
     /* Sequential pure-CSS fade/slide on the lanyard: strictly one phrase visible at a time */
@@ -302,14 +302,11 @@
   
   <g class="pendulum-assembly">
     
-    <circle cx="320" cy="0" r="4.5" fill="#22d3ee" opacity="0.65" />
-
-    
     <g transform="translate(320, 212)" filter="url(#lanyardShadow)">
       <g clip-path="url(#lanyardClip)">
-        <rect x="-26" y="-212" width="52" height="214" fill="url(#weavePattern)" />
+        <rect x="-26" y="-212" width="52" height="212" fill="url(#weavePattern)" />
         
-        <rect x="-26" y="-212" width="52" height="214" fill="url(#lanyardShadeGrad)" />
+        <rect x="-26" y="-212" width="52" height="212" fill="url(#lanyardShadeGrad)" />
         
         <line x1="-21.5" y1="-212" x2="-21.5" y2="0" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.45" />
         <line x1="21.5" y1="-212" x2="21.5" y2="0" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.45" />
@@ -325,19 +322,19 @@
     
     <g transform="translate(320, 212)" filter="url(#lanyardShadow)">
       
-      <rect x="-28" y="-5" width="56" height="8" rx="2" fill="url(#metalGrad)" stroke="#1e293b" stroke-width="0.8" />
-      <circle cx="-18" cy="-1" r="1.2" fill="#1e293b" />
-      <circle cx="18" cy="-1" r="1.2" fill="#1e293b" />
+      <rect x="-28" y="-3" width="56" height="8" rx="2" fill="url(#metalGrad)" stroke="#1e293b" stroke-width="0.8" />
+      <circle cx="-18" cy="1" r="1.2" fill="#1e293b" />
+      <circle cx="18" cy="1" r="1.2" fill="#1e293b" />
 
       
-      <ellipse cx="0" cy="7.5" rx="7" ry="4.5" fill="none" stroke="url(#metalGrad)" stroke-width="2.4" />
+      <ellipse cx="0" cy="9.5" rx="7" ry="4.5" fill="none" stroke="url(#metalGrad)" stroke-width="2.4" />
 
       
-      <path d="M-8 10.5 H8 L10 17.5 L6 23.5 H-6 L-10 17.5 Z" fill="url(#darkSteelGrad)" stroke="#0f172a" stroke-width="0.9" />
+      <path d="M-8 12.5 H8 L10 19.5 L6 25.5 H-6 L-10 19.5 Z" fill="url(#darkSteelGrad)" stroke="#0f172a" stroke-width="0.9" />
       
-      <rect x="-2.5" y="12.5" width="5" height="9" rx="1.5" fill="url(#metalGrad)" />
+      <rect x="-2.5" y="14.5" width="5" height="9" rx="1.5" fill="url(#metalGrad)" />
       
-      <path d="M-4 22.5 V33.5 C-4 37 4 37 4 33.5 V27.5" fill="none" stroke="url(#metalGrad)" stroke-width="3.2" stroke-linecap="round" />
+      <path d="M-4 24.5 V33.5 C-4 36.5 4 36.5 4 33.5 V28.5" fill="none" stroke="url(#metalGrad)" stroke-width="3.2" stroke-linecap="round" />
     </g>
 
     
