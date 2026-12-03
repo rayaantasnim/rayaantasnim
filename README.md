@@ -7,8 +7,6 @@
 <!-- Hanging Developer ID Card -->
 <img src="public/assets/branding/lanyard.svg" alt="Rayaan Tasnim ID Card" width="600" />
 
-<!-- Live System Telemetry Strip -->
-<img src="public/assets/media/telemetry-bar.svg" alt="System Telemetry Bar" width="100%" />
 
 <br><br>
 <!-- Social & Live GitHub Badges -->
@@ -74,8 +72,11 @@
 - 🥋 **Fun Fact:** 13-year-old Karate practitioner and Cadet College national merit achiever.
 
 <br clear="both" />
-
 <img src="public/assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
+<!-- Live System Telemetry Strip -->
+<img src="public/assets/media/telemetry-bar.svg" alt="System Telemetry Bar" width="100%" />
+<img src="public/assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
+<br clear="both" />
 
 ## 🌐 Flagship Ecosystems
 
