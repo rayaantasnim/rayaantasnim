@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" width="1400" height="420" role="img" aria-label="Rayaan Tasnim — Engineering Beyond Age">
+  <defs>
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="48%" stop-color="#071124" />
+      <stop offset="100%" stop-color="#040814" />
+    </linearGradient>
+
+    <radialGradient id="aura-cyan" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22" />
+      <stop offset="45%" stop-color="#0284C7" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="aura-indigo" cx="22%" cy="28%" r="45%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.20" />
+      <stop offset="60%" stop-color="#1D4ED8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="aura-violet" cx="78%" cy="32%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16" />
+      <stop offset="65%" stop-color="#4F46E5" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#030712" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="subtitle-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#67E8F9" />
+      <stop offset="100%" stop-color="#60A5FA" />
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.35 0; 0.35 0; -0.35 0" dur="8s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="streak-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.55" />
+      <stop offset="75%" stop-color="#818CF8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="wave-back" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.15" />
+    </linearGradient>
+
+    <linearGradient id="wave-mid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.20" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.18" />
+    </linearGradient>
+
+    <linearGradient id="wave-front" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.26" />
+    </linearGradient>
+
+    <linearGradient id="glass-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.065" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.32" />
+    </linearGradient>
+
+    <linearGradient id="glass-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.42" />
+    </linearGradient>
+
+    <linearGradient id="badge-glass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02" />
+    </linearGradient>
+
+    <pattern id="cyber-grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M 56 0 L 0 0 0 56" fill="none" stroke="#38BDF8" stroke-width="0.6" stroke-opacity="0.075" />
+      <circle cx="0" cy="0" r="1" fill="#67E8F9" fill-opacity="0.16" />
+    </pattern>
+
+    <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <mask id="grid-fade">
+      <rect width="1400" height="420" fill="url(#vignette)" />
+    </mask>
+
+    <filter id="title-glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur1" />
+      <feGaussianBlur stdDeviation="18" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="subtitle-glow" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="streak-blur" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="3.5" />
+    </filter>
+  </defs>
+
+  <rect width="1400" height="420" rx="18" fill="url(#bg-base)" />
+
+  <g>
+    <ellipse cx="700" cy="175" rx="640" ry="210" fill="url(#aura-cyan)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="rx" values="610;665;610" dur="9s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="310" cy="120" rx="420" ry="170" fill="url(#aura-indigo)">
+      <animate attributeName="opacity" values="0.65;0.95;0.65" dur="8.5s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="1090" cy="135" rx="430" ry="175" fill="url(#aura-violet)">
+      <animate attributeName="opacity" values="0.6;0.92;0.6" dur="10s" repeatCount="indefinite" />
+    </ellipse>
+  </g>
+
+  <rect width="1400" height="420" rx="18" fill="url(#cyber-grid)" mask="url(#grid-fade)" />
+
+  <g opacity="0.85">
+    <g filter="url(#streak-blur)">
+      <rect x="-420" y="76" width="380" height="2" rx="1" fill="url(#streak-grad)">
+        <animate attributeName="x" values="-440; 1460" dur="7.5s" repeatCount="indefinite" />
+      </rect>
+    </g>
+    <rect x="-420" y="76.5" width="380" height="1" rx="0.5" fill="url(#streak-grad)">
+      <animate attributeName="x" values="-440; 1460" dur="7.5s" repeatCount="indefinite" />
+    </rect>
+
+    <g filter="url(#streak-blur)" opacity="0.7">
+      <rect x="1450" y="292" width="340" height="1.8" rx="0.9" fill="url(#streak-grad)">
+        <animate attributeName="x" values="1460; -380" dur="9.5s" begin="1.5s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <rect x="-320" y="198" width="280" height="1.2" rx="0.6" fill="url(#streak-grad)" opacity="0.5">
+      <animate attributeName="x" values="-340; 1440" dur="11s" begin="3s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <g>
+    <circle cx="155" cy="88" r="2.2" fill="#67E8F9" filter="url(#soft-glow)">
+      <animate attributeName="cy" values="88; 70; 88" dur="5.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.35; 0.9; 0.35" dur="5.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="268" cy="235" r="1.6" fill="#60A5FA">
+      <animate attributeName="cy" values="235; 215; 235" dur="6.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.25; 0.75; 0.25" dur="6.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="412" cy="64" r="1.8" fill="#38BDF8">
+      <animate attributeName="cy" values="64; 82; 64" dur="7.1s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3; 0.8; 0.3" dur="7.1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="535" cy="268" r="1.4" fill="#A78BFA">
+      <animate attributeName="cy" values="268; 250; 268" dur="5.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2; 0.65; 0.2" dur="5.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="885" cy="62" r="2" fill="#22D3EE" filter="url(#soft-glow)">
+      <animate attributeName="cy" values="62; 45; 62" dur="6.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3; 0.85; 0.3" dur="6.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1015" cy="252" r="1.7" fill="#60A5FA">
+      <animate attributeName="cy" values="252; 270; 252" dur="7.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.25; 0.75; 0.25" dur="7.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1165" cy="96" r="2.4" fill="#67E8F9" filter="url(#soft-glow)">
+      <animate attributeName="cy" values="96; 76; 96" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.35; 0.95; 0.35" dur="5.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1258" cy="214" r="1.5" fill="#C084FC">
+      <animate attributeName="cy" values="214; 195; 214" dur="6.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2; 0.7; 0.2" dur="6.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <g>
+    <path d="M 0 332 Q 350 288 700 328 T 1400 318 L 1400 420 L 0 420 Z" fill="url(#wave-back)">
+      <animate attributeName="d" values="M 0 332 Q 350 288 700 328 T 1400 318 L 1400 420 L 0 420 Z;
+                M 0 320 Q 350 356 700 316 T 1400 334 L 1400 420 L 0 420 Z;
+                M 0 332 Q 350 288 700 328 T 1400 318 L 1400 420 L 0 420 Z" dur="11s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 0 352 Q 380 390 740 344 T 1400 356 L 1400 420 L 0 420 Z" fill="url(#wave-mid)">
+      <animate attributeName="d" values="M 0 352 Q 380 390 740 344 T 1400 356 L 1400 420 L 0 420 Z;
+                M 0 364 Q 380 326 740 362 T 1400 342 L 1400 420 L 0 420 Z;
+                M 0 352 Q 380 390 740 344 T 1400 356 L 1400 420 L 0 420 Z" dur="8.5s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 0 374 Q 340 342 680 378 T 1400 366 L 1400 420 L 0 420 Z" fill="url(#wave-front)">
+      <animate attributeName="d" values="M 0 374 Q 340 342 680 378 T 1400 366 L 1400 420 L 0 420 Z;
+                M 0 366 Q 340 394 680 362 T 1400 378 L 1400 420 L 0 420 Z;
+                M 0 374 Q 340 342 680 378 T 1400 366 L 1400 420 L 0 420 Z" dur="6.8s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 0 374 Q 340 342 680 378 T 1400 366" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.45">
+      <animate attributeName="d" values="M 0 374 Q 340 342 680 378 T 1400 366;
+                M 0 366 Q 340 394 680 362 T 1400 378;
+                M 0 374 Q 340 342 680 378 T 1400 366" dur="6.8s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <g>
+    <rect x="1" y="1" width="1398" height="418" rx="17" fill="none" stroke="url(#glass-border)" stroke-width="1.2" />
+
+    <rect x="572" y="28" width="256" height="28" rx="14" fill="url(#badge-glass)" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1" />
+    <circle cx="590" cy="42" r="3.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="706" y="46" text-anchor="middle" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="2.6" font-family="-apple-system, BlinkMacSystemFont, &#39;SF Pro Display&#39;, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+      AI CIVILIZATION · ARCHITECTURE
+    </text>
+  </g>
+
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &#39;SF Pro Display&#39;, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+    <ellipse cx="700" cy="134" rx="280" ry="36" fill="#38BDF8" opacity="0.10" filter="url(#title-glow)">
+      <animate attributeName="cx" values="640; 760; 640" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.07; 0.16; 0.07" dur="6s" repeatCount="indefinite" />
+    </ellipse>
+
+    <text x="700" y="146" fill="#FFFFFF" font-size="68" font-weight="700" letter-spacing="-1.2" filter="url(#title-glow)">
+      Rayaan Tasnim
+    </text>
+
+    <text x="700" y="192" fill="url(#subtitle-grad)" font-size="22" font-weight="500" letter-spacing="4.2" filter="url(#subtitle-glow)">
+      Engineering Beyond Age
+      <animate attributeName="opacity" values="0.84; 1; 0.84" dur="4.5s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <g>
+    <rect x="330" y="226" width="740" height="62" rx="31" fill="url(#glass-fill)" stroke="url(#glass-border)" stroke-width="1.2" />
+    <line x1="365" y1="227" x2="1035" y2="227" stroke="#E0F2FE" stroke-opacity="0.22" stroke-width="1" />
+
+    <g opacity="0" font-family="-apple-system, BlinkMacSystemFont, &#39;SF Pro Display&#39;, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+      <animate attributeName="opacity" values="0; 1; 1; 0; 0; 0" keyTimes="0; 0.04; 0.17; 0.21; 0.98; 1" dur="15s" repeatCount="indefinite" />
+      <text x="700" y="264" text-anchor="middle" fill="#60A5FA" font-size="21" font-weight="600" letter-spacing="0.4">
+        🚀 Founder &amp; Chairman │ IDAI Universe
+      </text>
+    </g>
+
+    <g opacity="0" font-family="-apple-system, BlinkMacSystemFont, &#39;SF Pro Display&#39;, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+      <animate attributeName="opacity" values="0; 0; 1; 1; 0; 0" keyTimes="0; 0.19; 0.23; 0.37; 0.41; 1" dur="15s" repeatCount="indefinite" />
+      <text x="700" y="264" text-anchor="middle" fill="#22D3EE" font-size="21" font-weight="600" letter-spacing="0.4">
+        🌐 Building Digital Civilizations
+      </text>
+    </g>
+
+    <g opacity="0" font-family="-apple-system, BlinkMacSystemFont, &#39;SF Pro Display&#39;, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+      <animate attributeName="opacity" values="0; 0; 1; 1; 0; 0" keyTimes="0; 0.39; 0.43; 0.57; 0.61; 1" dur="15s" repeatCount="indefinite" />
+      <text x="700" y="264" text-anchor="middle" fill="#34D399" font-size="21" font-weight="600" letter-spacing="0.4">
+        🏆 Competitive Programmer │ CF 1655
+      </text>
+    </g>
+
+    <g opacity="0" font-family="-apple-system, BlinkMacSystemFont, &#39;SF Pro Display&#39;, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+      <animate attributeName="opacity" values="0; 0; 1; 1; 0; 0" keyTimes="0; 0.59; 0.63; 0.77; 0.81; 1" dur="15s" repeatCount="indefinite" />
+      <text x="700" y="264" text-anchor="middle" fill="#FB923C" font-size="21" font-weight="600" letter-spacing="0.4">
+        📚 NHSPC &amp; IOI Aspirant
+      </text>
+    </g>
+
+    <g opacity="0" font-family="-apple-system, BlinkMacSystemFont, &#39;SF Pro Display&#39;, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
+      <animate attributeName="opacity" values="0; 0; 1; 1; 0" keyTimes="0; 0.79; 0.83; 0.96; 1" dur="15s" repeatCount="indefinite" />
+      <text x="700" y="264" text-anchor="middle" fill="#C084FC" font-size="21" font-weight="600" letter-spacing="0.4">
+        🔷 Inspiring Trust Through Innovation
+      </text>
+    </g>
+  </g>
+
+  <g transform="translate(0, 304)">
+    <rect x="646" y="0" width="16" height="3" rx="1.5" fill="#60A5FA" opacity="0.25">
+      <animate attributeName="opacity" values="0.25; 1; 1; 0.25; 0.25; 0.25" keyTimes="0; 0.04; 0.17; 0.21; 0.98; 1" dur="15s" repeatCount="indefinite" />
+    </rect>
+    <rect x="669" y="0" width="16" height="3" rx="1.5" fill="#22D3EE" opacity="0.25">
+      <animate attributeName="opacity" values="0.25; 0.25; 1; 1; 0.25; 0.25" keyTimes="0; 0.19; 0.23; 0.37; 0.41; 1" dur="15s" repeatCount="indefinite" />
+    </rect>
+    <rect x="692" y="0" width="16" height="3" rx="1.5" fill="#34D399" opacity="0.25">
+      <animate attributeName="opacity" values="0.25; 0.25; 1; 1; 0.25; 0.25" keyTimes="0; 0.39; 0.43; 0.57; 0.61; 1" dur="15s" repeatCount="indefinite" />
+    </rect>
+    <rect x="715" y="0" width="16" height="3" rx="1.5" fill="#FB923C" opacity="0.25">
+      <animate attributeName="opacity" values="0.25; 0.25; 1; 1; 0.25; 0.25" keyTimes="0; 0.59; 0.63; 0.77; 0.81; 1" dur="15s" repeatCount="indefinite" />
+    </rect>
+    <rect x="738" y="0" width="16" height="3" rx="1.5" fill="#C084FC" opacity="0.25">
+      <animate attributeName="opacity" values="0.25; 0.25; 1; 1; 0.25" keyTimes="0; 0.79; 0.83; 0.96; 1" dur="15s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>

@@ -1,13 +1,4 @@
 <div align="center">
-
-<!-- Animated Capsule Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:1e1b4b,80:0891b2,100:10b981&height=210&section=header&text=Rayaan%20Tasnim&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=More%20than%20what%20you%20imagine%20%E2%80%A2%20Inspiring%20Trust%20Through%20Innovation&descAlignY=60&descSize=16&animation=twinkling" width="100%" alt="Rayaan Tasnim Banner" />
-
-<!-- Dynamic Typing SVG -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=13-Year-Old+Full-Stack+Prodigy;Founder+%40+IDAI+Universe;Competitive+Programmer+%7C+CF+1655;Mathematical+%26+Systems+Architect;NHSPC+%26+IOI+Aspirant+%E2%80%A2+Karate+Practitioner" alt="Typing SVG" />
-</a>
-
 <br /><br />
 
 <!-- Custom Animated Quantum Hero Banner -->
@@ -16,12 +7,16 @@
 <!-- Hanging Developer ID Card -->
 <img src="public/assets/branding/lanyard.svg" alt="Rayaan Tasnim ID Card" width="240" />
 
-<br /><br />
+<img src="public/assets/branding/taglines.svg" alt="System Telemetry Bar" width="100%" />
 
 <!-- Live System Telemetry Strip -->
 <img src="public/assets/media/telemetry-bar.svg" alt="System Telemetry Bar" width="100%" />
 
-<br /><br />
+
+<!-- Animated Capsule Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:1e1b4b,80:0891b2,100:10b981&height=210&section=header&text=Rayaan%20Tasnim&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=More%20than%20what%20you%20imagine%20%E2%80%A2%20Inspiring%20Trust%20Through%20Innovation&descAlignY=60&descSize=16&animation=twinkling" width="100%" alt="Rayaan Tasnim Banner" />
+
+
 
 <!-- Social & Live GitHub Badges -->
 <br>
@@ -42,6 +37,7 @@
     <img src="https://img.shields.io/badge/%F0%9F%92%BC_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
   </a>
 </p>
+
 
 <p>
   <a href="https://github.com/rayaantasnim">
@@ -236,6 +232,7 @@
 
 <img src="public/assets/media/divider-cyber.svg" width="100%" alt="Section Divider" />
 
+
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -296,3 +293,4 @@
 <br />
 
 </div>
+
