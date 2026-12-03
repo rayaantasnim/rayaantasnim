@@ -1,16 +1,17 @@
 <div align="center">
 <!-- Custom Animated Quantum Hero Banner -->
+
+<img src="public/assets/branding/taglines.svg" alt="System Telemetry Bar" width="100%" />
+
 <img src="public/assets/branding/banner.svg" alt="Rayaan Tasnim Quantum Banner" width="100%" />
 
 <!-- Hanging Developer ID Card -->
 <img src="public/assets/branding/lanyard.svg" alt="Rayaan Tasnim ID Card" width="240" />
 
-<img src="public/assets/branding/taglines.svg" alt="System Telemetry Bar" width="100%" />
-
 <!-- Live System Telemetry Strip -->
 <img src="public/assets/media/telemetry-bar.svg" alt="System Telemetry Bar" width="100%" />
 
-
+<br><br>
 <!-- Social & Live GitHub Badges -->
 <br>
 <p>
