@@ -119,22 +119,23 @@
 
     
     <clipPath id="lanyardClip">
-      <rect x="-23" y="-162" width="46" height="164" rx="3" />
+      <rect x="-23" y="-152" width="46" height="154" />
     </clipPath>
 
     
     <g id="lanyardTextGroup">
-      <text x="0" y="-142" text-anchor="middle" font-size="6.5" font-weight="700" letter-spacing="1.4" fill="#67e8f9" opacity="0.72" transform="rotate(-90, 0, -142)">RAYAAN TASNIM • ARCHITECT</text>
-      <text x="0" y="-108" text-anchor="middle" font-size="6.5" font-weight="700" letter-spacing="1.4" fill="#a5f3fc" opacity="0.66" transform="rotate(-90, 0, -108)">RAYAAN TASNIM • ARCHITECT</text>
-      <text x="0" y="-74" text-anchor="middle" font-size="6.5" font-weight="700" letter-spacing="1.4" fill="#67e8f9" opacity="0.72" transform="rotate(-90, 0, -74)">RAYAAN TASNIM • ARCHITECT</text>
-      <text x="0" y="-40" text-anchor="middle" font-size="6.5" font-weight="700" letter-spacing="1.4" fill="#c4b5fd" opacity="0.74" transform="rotate(-90, 0, -40)">RAYAAN TASNIM • ARCHITECT</text>
+      <g transform="translate(0, -76) rotate(-90)">
+        <text class="lanyard-brand lanyard-brand-1" x="0" y="0" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#e0f2fe">Arithmo Edge</text>
+        <text class="lanyard-brand lanyard-brand-2" x="0" y="0" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#e0f2fe">IDAI Universe</text>
+        <text class="lanyard-brand lanyard-brand-3" x="0" y="0" text-anchor="middle" dominant-baseline="central" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#e0f2fe">Olympiad Edge</text>
+      </g>
     </g>
   </defs>
 
   <style>
-    /* Primary pendulum swing anchored at top ceiling/neck mount (320, -10) */
+    /* Primary pendulum swing anchored at top center of the lanyard (320, 0) */
     .pendulum-assembly {
-      transform-origin: 320px -10px;
+      transform-origin: 320px 0px;
       animation: pendulumSway 7.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
     }
 
@@ -145,7 +146,7 @@
 
     /* Secondary slight lag &amp; gentle vertical gravity bob on the card body below the clip */
     .card-hang-lag {
-      transform-origin: 320px 175px;
+      transform-origin: 320px 163px;
       animation: cardHangLag 7.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
     }
 
@@ -154,6 +155,47 @@
       25%      { transform: rotate(0deg) translateY(1.8px); }
       50%      { transform: rotate(-1.1deg) translateY(0px); }
       75%      { transform: rotate(0deg) translateY(1.8px); }
+    }
+
+    /* Sequential pure-CSS fade/slide on the lanyard: only one label visible at a time */
+    .lanyard-brand {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      text-rendering: geometricPrecision;
+    }
+
+    .lanyard-brand-1 {
+      animation: lanyardBrand1 12s ease-in-out infinite;
+    }
+
+    .lanyard-brand-2 {
+      animation: lanyardBrand2 12s ease-in-out infinite;
+    }
+
+    .lanyard-brand-3 {
+      animation: lanyardBrand3 12s ease-in-out infinite;
+    }
+
+    /* Slot 1 (0% - 31%): visible during 2% - 28%, completely hidden before 31% */
+    @keyframes lanyardBrand1 {
+      0%, 1.5%   { opacity: 0; transform: translateY(4px); }
+      3.5%, 28%  { opacity: 1; transform: translateY(0px); }
+      30.5%, 100%{ opacity: 0; transform: translateY(-4px); }
+    }
+
+    /* Slot 2 (33% - 64%): starts only after brand 1 has reached opacity 0 */
+    @keyframes lanyardBrand2 {
+      0%, 32.5%  { opacity: 0; transform: translateY(4px); }
+      35%, 61%   { opacity: 1; transform: translateY(0px); }
+      63.5%, 100%{ opacity: 0; transform: translateY(-4px); }
+    }
+
+    /* Slot 3 (66% - 97%): starts only after brand 2 has reached opacity 0 */
+    @keyframes lanyardBrand3 {
+      0%, 65.5%  { opacity: 0; transform: translateY(4px); }
+      68%, 94%   { opacity: 1; transform: translateY(0px); }
+      96.5%, 100%{ opacity: 0; transform: translateY(-4px); }
     }
 
     /* Subtle pulse on dynamic emblem */
@@ -254,24 +296,24 @@
   
   <g class="pendulum-assembly">
     
-    <circle cx="320" cy="-10" r="4.5" fill="#22d3ee" opacity="0.65" />
+    <circle cx="320" cy="0" r="4.5" fill="#22d3ee" opacity="0.65" />
 
     
     <g transform="translate(320, 152)" filter="url(#lanyardShadow)">
       <g clip-path="url(#lanyardClip)">
-        <rect x="-23" y="-162" width="46" height="164" fill="url(#weavePattern)" />
+        <rect x="-23" y="-152" width="46" height="154" fill="url(#weavePattern)" />
         
-        <rect x="-23" y="-162" width="46" height="164" fill="url(#lanyardShadeGrad)" />
+        <rect x="-23" y="-152" width="46" height="154" fill="url(#lanyardShadeGrad)" />
         
-        <line x1="-19" y1="-162" x2="-19" y2="0" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.45" />
-        <line x1="19" y1="-162" x2="19" y2="0" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.45" />
+        <line x1="-19" y1="-152" x2="-19" y2="0" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.45" />
+        <line x1="19" y1="-152" x2="19" y2="0" stroke="#94a3b8" stroke-width="0.6" stroke-dasharray="3 2" opacity="0.45" />
         
         <use href="#lanyardTextGroup" />
         
-        <line x1="0" y1="-162" x2="0" y2="0" stroke="#020617" stroke-width="1" opacity="0.35" />
+        <line x1="0" y1="-152" x2="0" y2="0" stroke="#020617" stroke-width="1" opacity="0.35" />
       </g>
       
-      <rect x="-23" y="-162" width="46" height="162" rx="2" fill="none" stroke="url(#lanyardBorderGrad)" stroke-width="1.2" />
+      <rect x="-23" y="-152" width="46" height="152" fill="none" stroke="url(#lanyardBorderGrad)" stroke-width="1.2" />
     </g>
 
     
